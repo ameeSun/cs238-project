@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atari-policy-switching"
+version = "0.1.0"
+description = "Reproducible frozen-policy Atari handoff evaluation"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["mypy==1.19.1"]
+plots = ["matplotlib==3.7.5", "contourpy==1.1.1", "numpy==1.22.3", "imageio[ffmpeg]==2.34.2"]
+
+[project.scripts]
+switching = "switching.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["switching*"]
+
+[tool.mypy]
+python_version = "3.9"
+files = ["switching"]
+check_untyped_defs = true
+disallow_untyped_defs = true
+ignore_missing_imports = true
+warn_unused_ignores = true
+

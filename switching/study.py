@@ -1,0 +1,67 @@
+"""Freeze final-run choices and reject calibration/final leakage."""
+
+import hashlib
+import json
+import math
+from pathlib import Path
+from typing import Any, Dict, Mapping
+
+from .config import Checkpoint, Experiment
+
+
+def file_hash(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def validate_plan(plan: Dict[str, Any], experiment: Experiment,
+                  checkpoints: Mapping[str, Checkpoint], validation: Dict[str, Any]) -> None:
+    if experiment.digest() not in plan["experiment_sha256"]:
+        raise ValueError("Final configuration was not frozen in the study plan")
+    if experiment.game != plan["game"]:
+        raise ValueError("Plan and experiment game differ")
+    calibration = set(plan["selection"]["calibration_environment_seeds"])
+    final = {seed.environment for seed in experiment.seeds}
+    if calibration & final:
+        raise ValueError("Calibration and final environment seeds overlap")
+    chosen = plan["selection"]["selected_agents"]
+    if len(chosen) < 2 or len({checkpoints[name].training_seed for name in chosen}) != len(chosen):
+        raise ValueError("Selected agents must come from distinct training runs")
+    allowed = set(chosen) | set(plan.get("identical_policy_aliases", {}))
+    for alias, original in plan.get("identical_policy_aliases", {}).items():
+        if original not in chosen or checkpoints[alias].sha256 != checkpoints[original].sha256:
+            raise ValueError("Identical-policy aliases must have identical checkpoint hashes")
+    if not {a for condition in experiment.conditions for a in condition.agents}.issubset(allowed):
+        raise ValueError("Final conditions contain unselected policies")
+    for name in allowed:
+        if checkpoints[name].game != experiment.game:
+            raise ValueError("Checkpoint game differs from the plan")
+    for key in ("practical_loss", "runtime_budget_seconds", "storage_budget_bytes", "target_ci_half_width"):
+        value = plan[key]
+        if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value) or value <= 0:
+            raise ValueError(f"Study plan requires a positive finite {key}")
+    if plan["branch_randomness"] != "restore-common-starting-rng":
+        raise ValueError("Only common starting RNG coupling is implemented")
+    if plan["interval_scope"] != "pointwise-descriptive":
+        raise ValueError("Confirmatory multiplicity-adjusted inference is not implemented")
+    if not validation.get("passed") or not validation.get("dependencies", {}).get("compatible"):
+        raise ValueError("Real-ALE validation under the original dependency versions is required")
+    if validation["environment"]["game"] != experiment.game:
+        raise ValueError("Validation game differs from experiment")
+    if validation["environment"]["max_frames"] != experiment.max_frames:
+        raise ValueError("Validation episode frame limit differs")
+    for identity in allowed:
+        if validation["checkpoint_hashes"].get(identity) != checkpoints[identity].sha256:
+            raise ValueError(f"Checkpoint not covered by validation: {identity}")
+    if experiment.epsilon not in validation["validated_epsilons"]:
+        raise ValueError("Exploration setting has not passed validation")
+
+
+def load_frozen_plan(path: Path, experiment: Experiment, checkpoints: Mapping[str, Checkpoint],
+                     manifest_path: Path, validation_path: Path) -> Dict[str, Any]:
+    plan = json.loads(path.read_text())
+    if plan["checkpoint_manifest_sha256"] != file_hash(manifest_path):
+        raise ValueError("Checkpoint manifest changed after the plan was frozen")
+    if plan["validation_sha256"] != file_hash(validation_path):
+        raise ValueError("Validation report changed after the plan was frozen")
+    validate_plan(plan, experiment, checkpoints, json.loads(validation_path.read_text()))
+    return plan

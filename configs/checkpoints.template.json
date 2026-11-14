@@ -1,0 +1,23 @@
+{
+  "checkpoints": [
+    {
+      "identity": "seed0", "game": "Breakout", "training_seed": 0,
+      "path": "checkpoints/Breakout/0/model.gz", "step": null,
+      "sha256": "REPLACE_WITH_RETRIEVED_CHECKPOINT_SHA256",
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Breakout/0.tar"
+    },
+    {
+      "identity": "seed1", "game": "Breakout", "training_seed": 1,
+      "path": "checkpoints/Breakout/1/model.gz", "step": null,
+      "sha256": "REPLACE_WITH_RETRIEVED_CHECKPOINT_SHA256",
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Breakout/1.tar"
+    },
+    {
+      "identity": "seed2", "game": "Breakout", "training_seed": 2,
+      "path": "checkpoints/Breakout/2/model.gz", "step": null,
+      "sha256": "REPLACE_WITH_RETRIEVED_CHECKPOINT_SHA256",
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Breakout/2.tar"
+    }
+  ],
+  "identical_policy_aliases": {"seed0-copy": "seed0", "seed1-copy": "seed1", "seed2-copy": "seed2"}
+}

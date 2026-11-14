@@ -1,0 +1,35 @@
+{
+  "breakout_rom": null,
+  "compatible": false,
+  "expected": {
+    "AutoROM": "0.4.2",
+    "ale-py": "0.7.4",
+    "gym": "0.23.1",
+    "numpy": "1.22.3",
+    "opencv-python": "4.5.3.56",
+    "torch": "1.11.0"
+  },
+  "host": "macOS-26.6-arm64-arm-64bit",
+  "installed": {
+    "AutoROM": "0.4.2",
+    "ale-py": "0.7.4",
+    "gym": "0.23.1",
+    "numpy": "1.22.3",
+    "opencv-python": "4.5.3.56",
+    "torch": "1.11.0"
+  },
+  "matches": {
+    "AutoROM": true,
+    "ale-py": true,
+    "gym": true,
+    "numpy": true,
+    "opencv-python": true,
+    "torch": true
+  },
+  "matches_original_versions": true,
+  "note": "Version equality alone does not verify ALE build, inference, or snapshot fidelity.",
+  "python": "3.9.6 (default, Oct 19 2026, 19:18:13) \n[Clang 21.0.0 (clang-2100.4.1.1)]",
+  "runtime_import_errors": {
+    "cv2": "dlopen(/Users/amyqk/cs238-project/.venv/lib/python3.9/site-packages/cv2/cv2.cpython-39-darwin.so, 0x0002): Library not loaded: /opt/homebrew/opt/ffmpeg/lib/libavcodec.58.dylib\n  Referenced from: <5066EC51-2BC1-37AE-9BDC-A1F0C65A405B> /Users/amyqk/cs238-project/.venv/lib/python3.9/site-packages/cv2/cv2.cpython-39-darwin.so\n  Reason: tried: '/opt/homebrew/opt/ffmpeg/lib/libavcodec.58.dylib' (no such file), '/System/Volumes/Preboot/Cryptexes/OS/opt/homebrew/opt/ffmpeg/lib/libavcodec.58.dylib' (no such file), '/opt/homebrew/opt/ffmpeg/lib/libavcodec.58.dylib' (no such file), '/usr/local/lib/libavcodec.58.dylib' (no such file), '/usr/lib/libavcodec.58.dylib' (no such file, not in dyld cache)"
+  }
+}

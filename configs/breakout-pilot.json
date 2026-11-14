@@ -1,0 +1,11 @@
+{
+  "game": "Breakout", "split": "pilot", "epsilon": 0.001,
+  "tau": 1000, "horizon": 1000, "max_frames": 108000,
+  "event_window": 10, "trace": true, "observation_stride": 100,
+  "seeds": [
+    {"environment": 100, "exploration": 1000100, "schedule": 2000100},
+    {"environment": 101, "exploration": 1000101, "schedule": 2000101},
+    {"environment": 102, "exploration": 1000102, "schedule": 2000102}
+  ],
+  "conditions": [{"name": "seed0-baseline", "kind": "solo", "agents": ["seed0"]}]
+}

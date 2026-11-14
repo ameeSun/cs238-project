@@ -1,0 +1,8 @@
+# Original upstream versions. Install in Python 3.9 on a compatible host.
+# Upstream's exact ALE build was 0.7.4+e2923c8; verify build identity separately.
+torch==1.11.0
+numpy==1.22.3
+opencv-python==4.5.3.56
+gym==0.23.1
+ale-py==0.7.4
+AutoROM==0.4.2

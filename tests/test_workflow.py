@@ -14,6 +14,52 @@ from tests.fixtures import Game, MemorySink, Policy
 
 
 class WorkflowTests(unittest.TestCase):
+    def test_directional_scope_freezes_without_claiming_score_matching(self) -> None:
+        exp = Experiment("Breakout", "final", (EpisodeSeed(10, 20, 30),),
+                         (Condition("pair", "paired", ("a", "b")),), tau=3, horizon=4)
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            manifest = {"checkpoints": [{"identity": identity, "training_seed": seed,
+                "game": "Breakout", "path": "synthetic-weight", "sha256": "0" * 64,
+                "source": "synthetic-workflow-fixture"} for identity, seed in (("a", 0), ("b", 1))]}
+            (root / "manifest.json").write_text(json.dumps(manifest))
+            (root / "final.json").write_text(json.dumps(asdict(exp)))
+            selection = {"selected_agents": ["a", "b"], "calibration_environment_seeds": [0],
+                         "checkpoint_manifest_sha256": file_hash(root / "manifest.json"),
+                         "selection_basis": "all existing agents; score matching not asserted",
+                         "score_matching_asserted": False}
+            (root / "selection.json").write_text(json.dumps(selection))
+            validation = {"passed": True, "uninterrupted_reference": True,
+                "dependencies": {"compatible": True}, "environment": {"game": "Breakout", "max_frames": 108000},
+                "checkpoint_hashes": {name: "0" * 64 for name in ("a", "b")}, "validated_epsilons": [0.001]}
+            (root / "validation.json").write_text(json.dumps(validation))
+            main(["freeze", "--scope", "directional-handoff", "--manifest", str(root / "manifest.json"),
+                  "--selection", str(root / "selection.json"), "--validation", str(root / "validation.json"),
+                  "--configs", str(root / "final.json"), "--max-seconds", "100", "--max-bytes", "100000",
+                  "--output", str(root / "plan.json")])
+            plan = json.loads((root / "plan.json").read_text())
+            self.assertEqual(plan["scope"], "directional-handoff")
+            self.assertIsNone(plan["practical_loss"])
+            self.assertIsNone(plan["target_ci_half_width"])
+            results = root / "run"
+            results.mkdir()
+            sink = JsonlSink(results / "records.jsonl", metadata={
+                "checkpoint_set_sha256": "fixture", "environment_sha256": "fixture"})
+            try:
+                EvaluationRunner(Game, {"a": Policy(1), "b": Policy(0)}, sink).run(exp)
+            finally:
+                sink.close()
+            (results / "run.json").write_text(json.dumps({"status": "complete", "plan": plan,
+                "records_sha256": file_hash(results / "records.jsonl"), "configuration": asdict(exp),
+                "configuration_sha256": exp.digest(), "checkpoint_set_sha256": "fixture",
+                "environment_sha256": "fixture"}))
+            main(["analyze", "--records", str(results / "records.jsonl"),
+                  "--output", str(root / "analysis")])
+            summary = json.loads((root / "analysis" / "summary.json").read_text())[0]
+            self.assertIsNone(summary["practical_loss"])
+            self.assertIn("interval_vs_zero", summary)
+            self.assertNotIn("interval_vs_negative_practical_loss", summary)
+
     def test_freezing_pair_fallback_ignores_aliases_for_unselected_third_agent(self) -> None:
         exp = Experiment("Breakout", "final", (EpisodeSeed(10, 20, 30),),
                          (Condition("pair", "paired", ("a", "b")),))

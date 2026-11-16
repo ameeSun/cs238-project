@@ -1,0 +1,37 @@
+{
+  "calibration_environment_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1023,
+    1024
+  ],
+  "checkpoint_manifest_sha256": "af6483e2cb60e0180a441d92b4b6236d8419fbcd7897c7ec53a8db2968177030",
+  "score_matching_asserted": false,
+  "selected_agents": [
+    "seed0",
+    "seed1",
+    "seed2"
+  ],
+  "selection_basis": "all existing independent training seeds, not selected for handoff outcomes"
+}

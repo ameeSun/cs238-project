@@ -1,0 +1,95 @@
+{
+  "conditions": [
+    {
+      "agents": [
+        "seed0",
+        "seed0-copy"
+      ],
+      "balanced": false,
+      "interval": 1000,
+      "kind": "paired",
+      "name": "control-seed0"
+    },
+    {
+      "agents": [
+        "seed1",
+        "seed1-copy"
+      ],
+      "balanced": false,
+      "interval": 1000,
+      "kind": "paired",
+      "name": "control-seed1"
+    },
+    {
+      "agents": [
+        "seed2",
+        "seed2-copy"
+      ],
+      "balanced": false,
+      "interval": 1000,
+      "kind": "paired",
+      "name": "control-seed2"
+    }
+  ],
+  "epsilon": 0.001,
+  "event_window": 10,
+  "game": "Breakout",
+  "horizon": 1000,
+  "max_frames": 108000,
+  "observation_stride": 100,
+  "seeds": [
+    {
+      "environment": 20000,
+      "exploration": 1020000,
+      "schedule": 2020000
+    },
+    {
+      "environment": 20001,
+      "exploration": 1020001,
+      "schedule": 2020001
+    },
+    {
+      "environment": 20002,
+      "exploration": 1020002,
+      "schedule": 2020002
+    },
+    {
+      "environment": 20003,
+      "exploration": 1020003,
+      "schedule": 2020003
+    },
+    {
+      "environment": 20004,
+      "exploration": 1020004,
+      "schedule": 2020004
+    },
+    {
+      "environment": 20005,
+      "exploration": 1020005,
+      "schedule": 2020005
+    },
+    {
+      "environment": 20006,
+      "exploration": 1020006,
+      "schedule": 2020006
+    },
+    {
+      "environment": 20007,
+      "exploration": 1020007,
+      "schedule": 2020007
+    },
+    {
+      "environment": 20008,
+      "exploration": 1020008,
+      "schedule": 2020008
+    },
+    {
+      "environment": 20009,
+      "exploration": 1020009,
+      "schedule": 2020009
+    }
+  ],
+  "split": "final",
+  "tau": 1000,
+  "trace": true
+}

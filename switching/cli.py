@@ -169,7 +169,7 @@ def freeze(args: argparse.Namespace) -> None:
     if not selection["selected_agents"]:
         raise ValueError("No suitable pair exists; report selection failure")
     entries = load_checkpoints(args.manifest)
-    plan = {"game": entries[selection["selected_agents"][0]].game, "selection": selection,
+    plan = {"scope": args.scope, "game": entries[selection["selected_agents"][0]].game, "selection": selection,
             "experiment_sha256": [Experiment.load(path).digest() for path in args.configs],
             "checkpoint_manifest_sha256": file_hash(args.manifest),
             "validation_sha256": file_hash(args.validation),
@@ -238,7 +238,10 @@ def analyze(args: argparse.Namespace) -> None:
         if row["metric"] == "delta" and Panel.from_record(row) in plans:
             loss = plans[Panel.from_record(row)]["practical_loss"]
             row["practical_loss"] = loss
-            for label, threshold in (("zero", 0), ("negative_practical_loss", -loss)):
+            thresholds = [("zero", 0)]
+            if loss is not None:
+                thresholds.append(("negative_practical_loss", -loss))
+            for label, threshold in thresholds:
                 location = "unavailable"
                 if row["ci_low"] is not None:
                     location = "below" if row["ci_high"] < threshold else "above" if row["ci_low"] > threshold else "overlaps"
@@ -290,12 +293,13 @@ def parser() -> argparse.ArgumentParser:
     selection.add_argument("--rule", type=Path, required=True)
     selection.add_argument("--output", type=Path, required=True)
     frozen = commands.add_parser("freeze")
+    frozen.add_argument("--scope", choices=("score-matched", "directional-handoff"), default="score-matched")
     frozen.add_argument("--manifest", type=Path, required=True)
     frozen.add_argument("--selection", type=Path, required=True)
     frozen.add_argument("--validation", type=Path, required=True)
     frozen.add_argument("--configs", type=Path, nargs="+", required=True)
-    frozen.add_argument("--practical-loss", type=float, required=True)
-    frozen.add_argument("--target-ci", type=float, required=True)
+    frozen.add_argument("--practical-loss", type=float)
+    frozen.add_argument("--target-ci", type=float)
     frozen.add_argument("--max-seconds", type=float, required=True)
     frozen.add_argument("--max-bytes", type=int, required=True)
     frozen.add_argument("--output", type=Path, required=True)

@@ -19,6 +19,14 @@ def file_hash(path: Path) -> str:
 
 def validate_plan(plan: Dict[str, Any], experiment: Experiment,
                   checkpoints: Mapping[str, Checkpoint], validation: Dict[str, Any]) -> None:
+    scope = plan.get("scope", "score-matched")
+    if scope not in {"score-matched", "directional-handoff"}:
+        raise ValueError("Unknown study scope")
+    if scope == "directional-handoff":
+        if plan["selection"].get("score_matching_asserted") is not False:
+            raise ValueError("Directional scope must explicitly disclaim score matching")
+        if any(condition.kind != "paired" for condition in experiment.conditions):
+            raise ValueError("Directional scope supports paired handoffs and identical-copy controls only")
     if experiment.epsilon not in (0, 0.001):
         raise ValueError("Final study supports epsilon 0.001 and the epsilon-zero diagnostic")
     if experiment.digest() not in plan["experiment_sha256"]:
@@ -43,6 +51,8 @@ def validate_plan(plan: Dict[str, Any], experiment: Experiment,
             raise ValueError("Checkpoint game differs from the plan")
     for key in ("practical_loss", "runtime_budget_seconds", "storage_budget_bytes", "target_ci_half_width"):
         value = plan[key]
+        if scope == "directional-handoff" and key in {"practical_loss", "target_ci_half_width"} and value is None:
+            continue
         if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value) or value <= 0:
             raise ValueError(f"Study plan requires a positive finite {key}")
     if plan["branch_randomness"] != "restore-common-starting-rng":

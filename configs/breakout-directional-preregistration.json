@@ -1,0 +1,31 @@
+{
+  "comparison_threshold": 0,
+  "control_attempts": 30,
+  "files_sha256": {
+    "configs/breakout-directional-agents.json": "4b84502f5b4c73af93127121ac0887c37ed6e99924cb004769e37418dc5a05a3",
+    "configs/breakout-directional-analysis.json": "b9cce063e6654d8b692220a0ff7ab97eb53e037cce9533dc9b43520c6e679d1b",
+    "configs/breakout-directional-controls-plan.json": "d7c376f6478f090de2165b157565ed933ef2f75fa79c416b8e5c8d643af2123b",
+    "configs/breakout-directional-controls.json": "eee69ecc2841d0646c6bce44c44c8001a2283c697ae9cd11d66767ea35634e56",
+    "configs/breakout-directional-plan.json": "7af73b356192100e9b2a30a0d62a68fe2e1f9c0b938dbd6b125441eda715f170",
+    "configs/breakout-directional.json": "ee381edd3414f44ba29236bce2743f6a95eaa6c69c07bf8195665fa670907539",
+    "configs/checkpoints.json": "af6483e2cb60e0180a441d92b4b6236d8419fbcd7897c7ec53a8db2968177030",
+    "docs/breakout-validation.json": "e87c5b4908bd56461764cd177244c8ae2314990342282f21b84108cd60299178"
+  },
+  "fresh_environment_seeds": [
+    20000,
+    20099
+  ],
+  "limitations": [
+    "single handoff and finite horizon, not repeated-switching episode performance",
+    "existing three policies, not proven equally skilled",
+    "conditional on reaching tau",
+    "three training seeds limit policy-population generalization"
+  ],
+  "main_attempts": 600,
+  "practical_importance_threshold": null,
+  "question": "Does replacing the source policy with another existing policy reduce 1000-decision continuation return?",
+  "score_matching_asserted": false,
+  "status": "frozen before any directional handoff outcomes",
+  "total_execution_budget_seconds": 3600,
+  "total_trace_budget_bytes": 4294967296
+}

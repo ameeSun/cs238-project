@@ -5,14 +5,14 @@ import hashlib
 import importlib.util
 import importlib
 import sys
-from collections import deque
 from importlib import metadata
 from pathlib import Path
 from types import ModuleType
-from typing import Any, Dict, Optional
+from typing import Any, Dict, List, Optional
 
 from .config import Checkpoint
 from .upstream import REVISION, verify
+from .snapshots import RESTORE_METHOD
 
 
 def load_upstream(root: Path) -> ModuleType:
@@ -64,15 +64,22 @@ class TorchPolicy:
 
 
 class ALEEnvironment:
+    snapshot_method = RESTORE_METHOD
+
     def __init__(self, upstream: ModuleType, game: str, seed: int, max_frames: int = 108000) -> None:
-        self.wrapped = upstream.ALEModern(game, seed, device="cpu", sdl=False,
-                                          clip_rewards_val=False,
-                                          max_episode_length=max_frames)
+        self.upstream, self.game, self.seed = upstream, game, seed
         self.max_frames = max_frames
+        self.wrapped = self._make_environment()
         self.decisions = 0
+        self.action_history: List[int] = []
+
+    def _make_environment(self) -> Any:
+        return self.upstream.ALEModern(self.game, self.seed, device="cpu", sdl=False,
+                                       clip_rewards_val=False, max_episode_length=self.max_frames)
 
     def reset(self) -> Any:
         self.decisions = 0
+        self.action_history = []
         return self.wrapped.reset()
 
     def step(self, action: int) -> Any:
@@ -80,22 +87,43 @@ class ALEEnvironment:
             raise ValueError(f"Invalid requested action: {action}")
         result = self.wrapped.step(action)
         self.decisions += 1
+        self.action_history.append(action)
         return result
 
     def capture(self) -> Dict[str, Any]:
-        # cloneSystemState includes ALE RNG and sticky-action history.
-        # The wrapper's deque is Python-side and is NOT part of that clone.
+        # ALE 0.7.4 clones RNG but omits StellaEnvironment's previous sticky
+        # actions. Keep its clone only as a state-equality check, not a restore.
         return {"ale": self.wrapped.ale.cloneSystemState(),
                 "buffer": [frame.clone() for frame in self.wrapped.state_buffer],
+                "actions": tuple(self.action_history),
                 "decisions": self.decisions, "status": copy.deepcopy(self.status())}
 
     def restore(self, state: Dict[str, Any]) -> None:
-        self.wrapped.ale.restoreSystemState(state["ale"])
-        self.wrapped.state_buffer = deque((frame.clone() for frame in state["buffer"]),
-                                          maxlen=self.wrapped.window)
+        import torch
+        self.wrapped.close()
+        self.wrapped = self._make_environment()
+        self.wrapped.reset()
+        actions = state["actions"]
+        # Emulate the exact history to reconstruct sticky actions and ALE RNG.
+        # Observation reads have no effect on emulation; only the final window
+        # needs the original resize/max-pool/stack work to rebuild the deque.
+        split = max(0, len(actions) - self.wrapped.window)
+        for action in actions[:split]:
+            for _ in range(4):
+                self.wrapped.ale.act(self.wrapped.actions[action])
+                if self.wrapped.ale.game_over():
+                    raise RuntimeError("Reconstruction ended before the captured state")
+        for action in actions[split:]:
+            self.wrapped.step(action)
+        self.action_history = list(actions)
         self.decisions = state["decisions"]
+        if self.wrapped.ale.cloneSystemState() != state["ale"]:
+            raise RuntimeError("Reconstruction did not reproduce emulator/RNG state")
+        if (len(self.wrapped.state_buffer) != len(state["buffer"])
+                or not all(torch.equal(a, b) for a, b in zip(self.wrapped.state_buffer, state["buffer"]))):
+            raise RuntimeError("Reconstruction did not reproduce observation history")
         if self.status() != state["status"]:
-            raise RuntimeError("ALE clone did not restore counters, lives, or termination state")
+            raise RuntimeError("Reconstruction did not restore counters, lives, or termination state")
 
     def status(self) -> Dict[str, Any]:
         ale = self.wrapped.ale

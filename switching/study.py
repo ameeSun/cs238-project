@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Any, Dict, Mapping
 
 from .config import Checkpoint, Experiment
+from .snapshots import RESTORE_METHOD
 
 
 def file_hash(path: Path) -> str:
@@ -63,6 +64,8 @@ def validate_plan(plan: Dict[str, Any], experiment: Experiment,
         raise ValueError("Real-ALE validation under the original dependency versions is required")
     if not validation.get("uninterrupted_reference"):
         raise ValueError("Validation must compare restoration and self-switching against uninterrupted control")
+    if validation.get("snapshot_restore_method") != RESTORE_METHOD:
+        raise ValueError("Validation used a superseded snapshot restoration method")
     if validation["environment"]["game"] != experiment.game:
         raise ValueError("Validation game differs from experiment")
     if validation["environment"]["max_frames"] != experiment.max_frames:

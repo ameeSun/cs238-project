@@ -1,0 +1,23 @@
+{
+  "invalid_for_handoff_inference": true,
+  "run_directory": "results/breakout-directional-controls",
+  "eligible_controls": 28,
+  "nonzero_reward_differences": 0,
+  "trajectory_mismatches": 4,
+  "failing_episodes": [
+    "control-seed0:20002:0",
+    "control-seed0:20008:0",
+    "control-seed1:20008:0",
+    "control-seed2:20006:0"
+  ],
+  "symptom": "Same requested action but different emulator RAM and last observation frame after restore",
+  "cause": "ALE 0.7.4 native clone omits StellaEnvironment previous sticky actions",
+  "fix": "Seed/action reconstruction with native-state, stack, lives, and counter equality assertions",
+  "main_different_policy_comparisons_started": false,
+  "solo_calibration_affected": false,
+  "revision_reason": "Replace failed controls and old validation before observing any different-policy effect",
+  "replacement_seed_range": [
+    30000,
+    30099
+  ]
+}

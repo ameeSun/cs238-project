@@ -7,6 +7,9 @@ from dataclasses import dataclass
 from typing import Any, Dict, Protocol
 
 
+RESTORE_METHOD = "seed-action-replay-v1"
+
+
 class Environment(Protocol):
     def reset(self) -> Any: ...
     def step(self, action: int) -> Any: ...

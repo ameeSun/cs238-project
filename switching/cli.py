@@ -77,6 +77,7 @@ def run(args: argparse.Namespace) -> None:
                 "environment": environment, "dependencies": dependency_report(),
                 "project": revision(), "host": platform.platform(),
                 "upstream_source_hashes": upstream.verify(args.upstream),
+                "snapshot_restore_method": ALEEnvironment.snapshot_method,
                 "plan": plan, "started_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     if plan:
         manifest["study_plan_sha256"] = file_hash(args.plan)
@@ -136,6 +137,7 @@ def validate(args: argparse.Namespace) -> None:
         report = verify(lambda seed: ALEEnvironment(original, exp.game, seed), policies, sink,
                         args.game, exp.seeds[0])
         report.update(dependencies=dependency_report(), environment=metadata,
+                      snapshot_restore_method=ALEEnvironment.snapshot_method,
                       checkpoint_hashes={name: entries[name].sha256 for name in policies},
                       upstream_source_hashes=upstream.verify(args.upstream), project=revision())
     except BaseException as error:

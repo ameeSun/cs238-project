@@ -10,6 +10,7 @@ from switching.cli import main
 from switching.config import Condition, EpisodeSeed, Experiment
 from switching.runner import EvaluationRunner, JsonlSink
 from switching.study import file_hash
+from switching.snapshots import RESTORE_METHOD
 from tests.fixtures import Game, MemorySink, Policy
 
 
@@ -29,7 +30,7 @@ class WorkflowTests(unittest.TestCase):
                          "selection_basis": "all existing agents; score matching not asserted",
                          "score_matching_asserted": False}
             (root / "selection.json").write_text(json.dumps(selection))
-            validation = {"passed": True, "uninterrupted_reference": True,
+            validation = {"passed": True, "uninterrupted_reference": True, "snapshot_restore_method": RESTORE_METHOD,
                 "dependencies": {"compatible": True}, "environment": {"game": "Breakout", "max_frames": 108000},
                 "checkpoint_hashes": {name: "0" * 64 for name in ("a", "b")}, "validated_epsilons": [0.001]}
             (root / "validation.json").write_text(json.dumps(validation))
@@ -74,7 +75,7 @@ class WorkflowTests(unittest.TestCase):
             selection = {"selected_agents": ["a", "b"], "calibration_environment_seeds": [0],
                          "checkpoint_manifest_sha256": file_hash(root / "manifest.json")}
             (root / "selection.json").write_text(json.dumps(selection))
-            validation = {"passed": True, "uninterrupted_reference": True,
+            validation = {"passed": True, "uninterrupted_reference": True, "snapshot_restore_method": RESTORE_METHOD,
                 "dependencies": {"compatible": True}, "environment": {"game": "Breakout", "max_frames": 108000},
                 "checkpoint_hashes": {name: "0" * 64 for name in ("a", "b", "a-copy", "b-copy")},
                 "validated_epsilons": [0.001]}

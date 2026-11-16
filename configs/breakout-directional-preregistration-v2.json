@@ -1,0 +1,35 @@
+{
+  "comparison_threshold": 0,
+  "control_attempts": 30,
+  "files_sha256": {
+    "configs/breakout-directional-agents.json": "4b84502f5b4c73af93127121ac0887c37ed6e99924cb004769e37418dc5a05a3",
+    "configs/breakout-directional-analysis.json": "b9cce063e6654d8b692220a0ff7ab97eb53e037cce9533dc9b43520c6e679d1b",
+    "configs/breakout-directional-controls-plan-v2.json": "c8f54eaceba9f925142623ece8e20f81911a7a4862da9e9dbdbefcc3645010ac",
+    "configs/breakout-directional-controls-v2.json": "2153feece05a14403843a4448d72368e5b591f41732cdd9d44465d27ff229f0b",
+    "configs/breakout-directional-plan-v2.json": "898106f90adb080a13dc948e4e78d3c0ac6e06ce818a6dbb55ab53a99023dfd1",
+    "configs/breakout-directional-v2.json": "41d4240a7dc162c36a3a4fef5bceade7d795fa8c97d2806614d0d2f41d15a9d4",
+    "configs/checkpoints.json": "af6483e2cb60e0180a441d92b4b6236d8419fbcd7897c7ec53a8db2968177030",
+    "docs/breakout-validation-replay.json": "5bb5ae9089dff45120af738a35737a8a44a86c3ce006345820c70c8c1b753503"
+  },
+  "fresh_environment_seeds": [
+    30000,
+    30099
+  ],
+  "limitations": [
+    "single handoff and finite horizon, not repeated-switching episode performance",
+    "existing three policies, not proven equally skilled",
+    "conditional on reaching tau",
+    "three training seeds limit policy-population generalization"
+  ],
+  "main_attempts": 600,
+  "practical_importance_threshold": null,
+  "protocol_version": 2,
+  "question": "Does replacing the source policy with another existing policy reduce 1000-decision continuation return?",
+  "revision_reason": "Native ALE clone failed identical-copy trajectory checks; reconstruct complete seeded state and replace seed batch before main experiment",
+  "score_matching_asserted": false,
+  "snapshot_restore_method": "seed-action-replay-v1",
+  "status": "revised and frozen before any different-policy outcomes",
+  "supersedes_sha256": "0cf4cbd393d06f40e6d01f2d6bb61e437ae615c5c71eac0a4c85ce41851f39d8",
+  "total_execution_budget_seconds": 3600,
+  "total_trace_budget_bytes": 4294967296
+}

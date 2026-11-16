@@ -43,4 +43,4 @@ def verify(factory: Callable[[int], Environment], policies: Mapping[str, Policy]
                            "replay": replay, "uninterrupted_self_switch": self_switch,
                            "continuation_decisions": len(traces["continue"])})
     return {"passed": True, "uninterrupted_reference": True, "checks": checks, "validated_epsilons": [0.001, 0.0, 1.0],
-            "clone_api": "cloneSystemState/restoreSystemState", "tau": tau, "horizon": horizon}
+            "state_validation": "untouched continuation and identical-policy trajectory checks", "tau": tau, "horizon": horizon}

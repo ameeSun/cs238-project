@@ -1,0 +1,7 @@
+# Reconstruct sticky-action state instead of using native ALE restore
+
+Broader identical-copy controls found four observation-trajectory mismatches among 28 eligible cases despite zero return differences. A deterministic mid-game regression fails on its first post-restore action. ALE 0.7.4 stores previous sticky actions in StellaEnvironment outside the serialized ALEState; disabling stickiness at environment construction removes the failure. Earlier limited validation cases did not cover this state.
+
+Keep the original emulator version and forward dynamics, and restore by recreating the environment with its original seed and replaying the exact requested-action history. Earlier prefix decisions use raw emulator steps; the final four decisions use the original wrapper to rebuild its observation deque. Assert equality of captured native emulator/RNG state, observation history, lives, and counters. Restore external RNG state afterward. This costs additional emulation but preserves hidden sticky history without changing the training/evaluation protocol.
+
+Final plans now require validation from this restoration method. Retain the failed control batch as invalid diagnostic evidence; it supplies no different-policy effect estimates. The solo calibration remains valid because it never used restoration. Freeze a replacement seed batch, unchanged sample counts and comparisons, and new validation hashes before any different-policy outcomes. The recorded regression covers both the first post-restore step and a 1,000-decision continuation.

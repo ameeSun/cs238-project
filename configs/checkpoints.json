@@ -1,0 +1,40 @@
+{
+  "checkpoints": [
+    {
+      "identity": "seed0",
+      "game": "Breakout",
+      "training_seed": 0,
+      "path": "checkpoints/Breakout/0/model_50000000.gz",
+      "sha256": "728ecfcf0c41f9b2da289861af01fa80f28080ec7ca947ca71c448c4c8342ba9",
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Breakout/0.tar#DQN_modern/Breakout/0/model_50000000.gz",
+      "step": 50000000
+    },
+    {
+      "identity": "seed1",
+      "game": "Breakout",
+      "training_seed": 1,
+      "path": "checkpoints/Breakout/1/model_50000000.gz",
+      "sha256": "e4c1b9bb80ec335e17c495e8d25b4be8c88cf08f7319aac6a92f49354023a955",
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Breakout/1.tar#DQN_modern/Breakout/1/model_50000000.gz",
+      "step": 50000000
+    },
+    {
+      "identity": "seed2",
+      "game": "Breakout",
+      "training_seed": 2,
+      "path": "checkpoints/Breakout/2/model_50000000.gz",
+      "sha256": "47ee766e4d701c1f7ca1de7dd1c99c9058b93b455df011e28c98b696e53e8cc4",
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Breakout/2.tar#DQN_modern/Breakout/2/model_50000000.gz",
+      "step": 50000000
+    }
+  ],
+  "identical_policy_aliases": {
+    "seed0-copy": "seed0",
+    "seed1-copy": "seed1",
+    "seed2-copy": "seed2"
+  },
+  "candidate_selection": {
+    "rule": "Use the final checkpoint step 50000000 from each distinct modern DQN training seed before observing any calibration returns",
+    "status": "candidates; baseline performance and matching not yet established"
+  }
+}

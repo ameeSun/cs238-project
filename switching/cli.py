@@ -13,9 +13,11 @@ from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 from . import analysis, checkpoints, upstream
 from .config import Checkpoint, Experiment, load_checkpoints
-from .policies import ALEEnvironment, TorchPolicy, dependency_report, load_upstream, shared_representation
+from .policies import ALEEnvironment, TorchPolicy, dependency_report, load_upstream
+from .diagnostics import DISTANCE, REPRESENTATION, shared_representation
 from .runner import EvaluationRunner, JsonlSink
 from .study import file_hash, load_frozen_plan
+from .provenance import Panel
 
 
 def write_json(path: Path, value: Any) -> None:
@@ -78,11 +80,14 @@ def run(args: argparse.Namespace) -> None:
                 "plan": plan, "started_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     if plan:
         manifest["study_plan_sha256"] = file_hash(args.plan)
-    write_json(args.output / "run.json", manifest)
     checkpoint_set = hashlib.sha256(json.dumps(manifest["checkpoint_hashes"], sort_keys=True).encode()).hexdigest()
+    environment_hash = hashlib.sha256(json.dumps(environment, sort_keys=True).encode()).hexdigest()
+    manifest.update(checkpoint_set_sha256=checkpoint_set, environment_sha256=environment_hash)
+    write_json(args.output / "run.json", manifest)
     sink = JsonlSink(args.output / "records.jsonl",
                      max_bytes=int(plan["storage_budget_bytes"]) if plan else args.max_bytes,
                      metadata={"checkpoint_set_sha256": checkpoint_set,
+                               "environment_sha256": environment_hash, "representation": REPRESENTATION,
                                "checkpoint_hashes": manifest["checkpoint_hashes"]})
     start = time.monotonic()
     seconds = float(plan["runtime_budget_seconds"]) if plan else args.max_seconds
@@ -148,7 +153,8 @@ def select(args: argparse.Namespace) -> None:
     selected_candidates = {name: entries[name] for name in rule["candidates"]}
     result = analysis.select_checkpoints(verified_records(args.records), selected_candidates,
         reference=rule["reference_score"], matching_fraction=rule["matching_fraction"],
-        minimum_score=rule["minimum_score"], minimum_episodes=rule["minimum_episodes"])
+        minimum_score=rule["minimum_score"], minimum_episodes=rule["minimum_episodes"],
+        epsilon=rule["epsilon"])
     result.update(checkpoint_manifest_sha256=file_hash(args.manifest),
                   selection_rule_sha256=file_hash(args.rule),
                   calibration_inputs={str(path): file_hash(path) for path in args.records})
@@ -167,11 +173,12 @@ def freeze(args: argparse.Namespace) -> None:
             "experiment_sha256": [Experiment.load(path).digest() for path in args.configs],
             "checkpoint_manifest_sha256": file_hash(args.manifest),
             "validation_sha256": file_hash(args.validation),
-            "identical_policy_aliases": {name: entry.copy_of for name, entry in entries.items() if entry.copy_of},
+            "identical_policy_aliases": {name: entry.copy_of for name, entry in entries.items()
+                                         if entry.copy_of in selection["selected_agents"]},
             "practical_loss": args.practical_loss, "runtime_budget_seconds": args.max_seconds,
             "storage_budget_bytes": args.max_bytes, "target_ci_half_width": args.target_ci,
             "branch_randomness": "restore-common-starting-rng", "interval_scope": "pointwise-descriptive",
-            "diagnostics": {"representation": "last-frame-7x7-mean-pool-v1", "distance": "nearest-calibration-solo-euclidean"},
+            "diagnostics": {"representation": REPRESENTATION, "distance": DISTANCE},
             "video_selection": "largest-negative-and-largest-positive-delta-per-direction; lexicographic-episode-ties"}
     from .study import validate_plan
     for path in args.configs:
@@ -226,10 +233,10 @@ def analyze(args: argparse.Namespace) -> None:
     for path in args.records:
         manifest = json.loads((path.parent / "run.json").read_text())
         if manifest.get("plan"):
-            plans[manifest["configuration_sha256"]] = manifest["plan"]
+            plans[Panel.from_run_manifest(manifest)] = manifest["plan"]
     for row in rows:
-        if row["metric"] == "delta" and row["config_sha256"] in plans:
-            loss = plans[row["config_sha256"]]["practical_loss"]
+        if row["metric"] == "delta" and Panel.from_record(row) in plans:
+            loss = plans[Panel.from_record(row)]["practical_loss"]
             row["practical_loss"] = loss
             for label, threshold in (("zero", 0), ("negative_practical_loss", -loss)):
                 location = "unavailable"

@@ -3,7 +3,9 @@
 from collections import defaultdict
 import os
 from pathlib import Path
-from typing import Any, Dict, List, Sequence, Tuple
+from typing import Any, Dict, List, Sequence
+
+from .provenance import Panel
 
 
 def plot(rows: Sequence[Dict[str, Any]], destination: Path) -> None:
@@ -13,11 +15,12 @@ def plot(rows: Sequence[Dict[str, Any]], destination: Path) -> None:
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     import numpy as np
-    panels: Dict[Tuple[Any, ...], List[Dict[str, Any]]] = defaultdict(list)
+    panels: Dict[Panel, List[Dict[str, Any]]] = defaultdict(list)
     for row in rows:
-        panels[(row["game"], row["split"], row["epsilon"], row["config_sha256"])].append(row)
-    for (game, split, epsilon, digest), panel in panels.items():
-        prefix = f"{game}-{split}-eps{epsilon}-{digest[:8]}"
+        panels[Panel.from_record(row)].append(row)
+    for identity, panel in panels.items():
+        game, epsilon = identity.game, identity.epsilon
+        prefix = identity.filename()
         solos = {row["controllers"][0]: row["mean"] for row in panel
                  if row["schedule_kind"] == "solo" and row["mean"] is not None}
         pairs = sorted({tuple(row["controllers"]) for row in panel

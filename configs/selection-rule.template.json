@@ -1,5 +1,6 @@
 {
   "candidates": ["seed0", "seed1", "seed2"],
+  "epsilon": 0.001,
   "reference_score": null,
   "matching_fraction": 0.1,
   "minimum_score": null,

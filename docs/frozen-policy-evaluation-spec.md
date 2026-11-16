@@ -128,4 +128,3 @@ Read-only inspection identified [atari-agents](https://github.com/floringogianu/
 2. **Week 2 — Handoff infrastructure:** implement schedules, complete snapshots, and identical-policy controls. Complete when replay fidelity, handoff history preservation, schedule boundaries, and unclipped returns pass behavioral validation.
 3. **Week 3 — Primary evaluation:** run paired continuations and the feasible secondary switching-frequency experiments after selection and analysis settings are fixed. Complete when primary results include confidence intervals and eligibility accounting.
 4. **Week 4 — Analysis and report:** analyze failure cases, generate reproducible figures and selected videos, and verify the reproduction procedure. Complete when the report answers whether handoffs reduce performance, whether direction matters, and how frequency affects performance, within the tested scope and uncertainty.
-

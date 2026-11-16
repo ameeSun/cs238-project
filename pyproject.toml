@@ -26,4 +26,3 @@ check_untyped_defs = true
 disallow_untyped_defs = true
 ignore_missing_imports = true
 warn_unused_ignores = true
-

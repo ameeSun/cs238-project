@@ -1,5 +1,4 @@
 import unittest
-from dataclasses import replace
 
 from switching.analysis import summarize
 
@@ -9,6 +8,26 @@ from tests.fixtures import Game, MemorySink, Policy
 
 
 class RunnerTests(unittest.TestCase):
+    def test_self_switch_validation_compares_with_uninterrupted_policy_control(self) -> None:
+        exp = Experiment("Breakout", "pilot", (EpisodeSeed(7, 8, 9),),
+                         (Condition("solo", "solo", ("a",)),), epsilon=0.6)
+        report = EvaluationRunner(Game, {"a": Policy(1), "copy": Policy(1)}, MemorySink()).verify_self_switch(
+            exp, "a", "copy", interval=3, horizon=4)
+        self.assertTrue(report["passed"])
+        self.assertEqual(report["compared_decisions"], 7)
+        with self.assertRaisesRegex(RuntimeError, "Uninterrupted"):
+            EvaluationRunner(Game, {"a": Policy(1), "bad-copy": Policy(0)}, MemorySink()).verify_self_switch(
+                exp, "a", "bad-copy", interval=3, horizon=4)
+
+    def test_repeatably_wrong_restore_cannot_pass_against_untouched_continuation(self) -> None:
+        class AlwaysZeros(Game):
+            def restore(self, state):
+                super().restore(state)
+                self.history = [0, 0, 0, 0]
+
+        with self.assertRaisesRegex(RuntimeError, "diverged"):
+            EvaluationRunner(AlwaysZeros, {}, MemorySink()).verify_replay(7, 8, [1, 1, 1], [0])
+
     def test_directional_paired_effect_uses_raw_rewards_and_common_start(self) -> None:
         sink = MemorySink()
         exp = Experiment("Breakout", "pilot", (EpisodeSeed(7, 8, 9),),

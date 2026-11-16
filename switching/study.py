@@ -15,6 +15,8 @@ def file_hash(path: Path) -> str:
 
 def validate_plan(plan: Dict[str, Any], experiment: Experiment,
                   checkpoints: Mapping[str, Checkpoint], validation: Dict[str, Any]) -> None:
+    if experiment.epsilon not in (0, 0.001):
+        raise ValueError("Final study supports epsilon 0.001 and the epsilon-zero diagnostic")
     if experiment.digest() not in plan["experiment_sha256"]:
         raise ValueError("Final configuration was not frozen in the study plan")
     if experiment.game != plan["game"]:
@@ -45,6 +47,8 @@ def validate_plan(plan: Dict[str, Any], experiment: Experiment,
         raise ValueError("Confirmatory multiplicity-adjusted inference is not implemented")
     if not validation.get("passed") or not validation.get("dependencies", {}).get("compatible"):
         raise ValueError("Real-ALE validation under the original dependency versions is required")
+    if not validation.get("uninterrupted_reference"):
+        raise ValueError("Validation must compare restoration and self-switching against uninterrupted control")
     if validation["environment"]["game"] != experiment.game:
         raise ValueError("Validation game differs from experiment")
     if validation["environment"]["max_frames"] != experiment.max_frames:

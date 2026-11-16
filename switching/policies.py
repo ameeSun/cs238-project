@@ -9,7 +9,7 @@ from collections import deque
 from importlib import metadata
 from pathlib import Path
 from types import ModuleType
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, Optional
 
 from .config import Checkpoint
 from .upstream import REVISION, verify
@@ -121,14 +121,6 @@ class ALEEnvironment:
 
     def close(self) -> None:
         self.wrapped.close()
-
-
-def shared_representation(observation: Any) -> List[float]:
-    """Fixed 7x7 mean-pooled last grayscale frame, normalized to [0,1]; no fitting."""
-    import torch
-    with torch.inference_mode():
-        frame = observation[:, -1:, :, :].float().div(255)
-        return list(torch.nn.functional.avg_pool2d(frame, 12).flatten().tolist())
 
 
 def dependency_report() -> Dict[str, Any]:

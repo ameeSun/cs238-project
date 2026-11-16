@@ -1,0 +1,167 @@
+{
+  "conditions": [
+    {
+      "agents": [
+        "seed0"
+      ],
+      "balanced": false,
+      "interval": 1000,
+      "kind": "solo",
+      "name": "seed0"
+    },
+    {
+      "agents": [
+        "seed1"
+      ],
+      "balanced": false,
+      "interval": 1000,
+      "kind": "solo",
+      "name": "seed1"
+    },
+    {
+      "agents": [
+        "seed2"
+      ],
+      "balanced": false,
+      "interval": 1000,
+      "kind": "solo",
+      "name": "seed2"
+    }
+  ],
+  "epsilon": 0.001,
+  "event_window": 10,
+  "game": "Breakout",
+  "horizon": 1000,
+  "max_frames": 108000,
+  "observation_stride": 100,
+  "seeds": [
+    {
+      "environment": 1000,
+      "exploration": 1001000,
+      "schedule": 2001000
+    },
+    {
+      "environment": 1001,
+      "exploration": 1001001,
+      "schedule": 2001001
+    },
+    {
+      "environment": 1002,
+      "exploration": 1001002,
+      "schedule": 2001002
+    },
+    {
+      "environment": 1003,
+      "exploration": 1001003,
+      "schedule": 2001003
+    },
+    {
+      "environment": 1004,
+      "exploration": 1001004,
+      "schedule": 2001004
+    },
+    {
+      "environment": 1005,
+      "exploration": 1001005,
+      "schedule": 2001005
+    },
+    {
+      "environment": 1006,
+      "exploration": 1001006,
+      "schedule": 2001006
+    },
+    {
+      "environment": 1007,
+      "exploration": 1001007,
+      "schedule": 2001007
+    },
+    {
+      "environment": 1008,
+      "exploration": 1001008,
+      "schedule": 2001008
+    },
+    {
+      "environment": 1009,
+      "exploration": 1001009,
+      "schedule": 2001009
+    },
+    {
+      "environment": 1010,
+      "exploration": 1001010,
+      "schedule": 2001010
+    },
+    {
+      "environment": 1011,
+      "exploration": 1001011,
+      "schedule": 2001011
+    },
+    {
+      "environment": 1012,
+      "exploration": 1001012,
+      "schedule": 2001012
+    },
+    {
+      "environment": 1013,
+      "exploration": 1001013,
+      "schedule": 2001013
+    },
+    {
+      "environment": 1014,
+      "exploration": 1001014,
+      "schedule": 2001014
+    },
+    {
+      "environment": 1015,
+      "exploration": 1001015,
+      "schedule": 2001015
+    },
+    {
+      "environment": 1016,
+      "exploration": 1001016,
+      "schedule": 2001016
+    },
+    {
+      "environment": 1017,
+      "exploration": 1001017,
+      "schedule": 2001017
+    },
+    {
+      "environment": 1018,
+      "exploration": 1001018,
+      "schedule": 2001018
+    },
+    {
+      "environment": 1019,
+      "exploration": 1001019,
+      "schedule": 2001019
+    },
+    {
+      "environment": 1020,
+      "exploration": 1001020,
+      "schedule": 2001020
+    },
+    {
+      "environment": 1021,
+      "exploration": 1001021,
+      "schedule": 2001021
+    },
+    {
+      "environment": 1022,
+      "exploration": 1001022,
+      "schedule": 2001022
+    },
+    {
+      "environment": 1023,
+      "exploration": 1001023,
+      "schedule": 2001023
+    },
+    {
+      "environment": 1024,
+      "exploration": 1001024,
+      "schedule": 2001024
+    }
+  ],
+  "split": "calibration",
+  "tau": 1000,
+  "trace": true
+}

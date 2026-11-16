@@ -10,6 +10,9 @@ from collections import defaultdict
 from pathlib import Path
 from typing import Any, Dict, List, Sequence, Tuple
 
+from .diagnostics import REPRESENTATION
+from .provenance import Panel
+
 
 def read_records(paths: Sequence[Path]) -> List[Dict[str, Any]]:
     records = []
@@ -65,14 +68,14 @@ def summarize(records: Sequence[Dict[str, Any]], bootstrap_seed: int = 0,
             continue
         if kind == "episode" and row["phase"] != "full":
             continue
-        identity = (row["config_sha256"], row.get("checkpoint_set_sha256"), row["episode_id"], kind)
+        identity = (Panel.from_record(row), row["episode_id"], kind)
         if identity in seen:
             raise ValueError("Duplicate episode records; do not count a repeated run as new data")
         seen.add(identity)
-        key = (row["game"], row["split"], row["config_sha256"], row["condition"],
+        key = (Panel.from_record(row), row["condition"],
                row["schedule_kind"], row["interval"], row.get("source", ""),
-               row.get("target", ""), row["epsilon"], tuple(sorted(row.get("controllers", []))),
-               row.get("tau"), row.get("horizon"), row.get("checkpoint_set_sha256", "unrecorded"))
+               row.get("target", ""), tuple(sorted(row.get("controllers", []))),
+               row.get("tau"), row.get("horizon"))
         if kind == "eligibility":
             eligibility[key].append(row["eligible"])
         else:
@@ -81,10 +84,9 @@ def summarize(records: Sequence[Dict[str, Any]], bootstrap_seed: int = 0,
             groups[key].append((cluster, row["delta"] if kind == "paired" else row["return_"]))
     output = []
     for key in sorted(set(groups) | set(eligibility)):
-        names = ("game", "split", "config_sha256", "condition", "schedule_kind", "interval",
-                 "source", "target", "epsilon", "controllers", "tau", "horizon", "checkpoint_set_sha256")
-        result: Dict[str, Any] = dict(zip(names, key))
-        result["metric"] = "delta" if key[4] == "paired" else "return"
+        names = ("condition", "schedule_kind", "interval", "source", "target", "controllers", "tau", "horizon")
+        result: Dict[str, Any] = dict(key[0].fields(), **dict(zip(names, key[1:])))
+        result["metric"] = "delta" if result["schedule_kind"] == "paired" else "return"
         if groups[key]:
             result.update(clustered_mean_ci(groups[key], bootstrap_seed, repetitions, alpha))
         else:
@@ -100,7 +102,7 @@ def summarize(records: Sequence[Dict[str, Any]], bootstrap_seed: int = 0,
         if result["schedule_kind"] not in {"single", "periodic", "random"}:
             continue
         same_panel = [row for row in output if all(row[key] == result[key] for key in
-                      ("game", "split", "epsilon", "config_sha256", "checkpoint_set_sha256"))]
+                      ("game", "split", "epsilon", "config_sha256", "checkpoint_set_sha256", "environment_sha256"))]
         references = {row["controllers"][0]: row["mean"] for row in same_panel
                       if row["schedule_kind"] == "solo"}
         values = [references[name] for name in result["controllers"] if name in references]
@@ -124,7 +126,8 @@ def write_tables(rows: Sequence[Dict[str, Any]], destination: Path) -> None:
 
 def select_checkpoints(records: Sequence[Dict[str, Any]], candidates: Dict[str, Any],
                        reference: float, matching_fraction: float,
-                       minimum_score: float, minimum_episodes: int = 20) -> Dict[str, Any]:
+                       minimum_score: float, minimum_episodes: int = 20,
+                       epsilon: float = 0.001) -> Dict[str, Any]:
     if (type(reference) not in (int, float) or type(matching_fraction) not in (int, float)
             or not math.isfinite(reference) or reference <= 0 or not 0 < matching_fraction < 1):
         raise ValueError("A positive fixed reference and matching fraction in (0,1) are required")
@@ -138,11 +141,22 @@ def select_checkpoints(records: Sequence[Dict[str, Any]], candidates: Dict[str, 
     grouped: Dict[str, List[float]] = defaultdict(list)
     seeds = set()
     observed = set()
+    environments = set()
     for row in records:
         if row["type"] == "episode" and row["split"] == "calibration" and row["schedule_kind"] == "solo":
             identity = row["controller"] if "controller" in row else row["condition"]
             if identity not in candidates:
                 raise ValueError(f"Solo condition must identify a manifest candidate: {identity}")
+            candidate = candidates[identity]
+            if row.get("checkpoint_hashes", {}).get(identity) != candidate.sha256:
+                raise ValueError(f"Calibration evidence does not match current checkpoint: {identity}")
+            if row["game"] != candidate.game or row["epsilon"] != epsilon:
+                raise ValueError("Calibration game/exploration settings differ from the selection rule")
+            if candidate.algorithm != "DQN" or candidate.protocol != "modern":
+                raise ValueError("Primary selection requires modern DQN")
+            environments.add(row.get("environment_sha256", "unrecorded"))
+            if len(environments) > 1:
+                raise ValueError("Calibration candidates were evaluated under different environment settings")
             episode = (identity, row["seeds"]["environment"])
             if episode in observed:
                 raise ValueError("Duplicate calibration episode")
@@ -177,30 +191,34 @@ def select_checkpoints(records: Sequence[Dict[str, Any]], candidates: Dict[str, 
 
 def diagnostics(records: Sequence[Dict[str, Any]]) -> List[Dict[str, Any]]:
     observations = [r for r in records if r["type"] == "observation"]
-    baseline: Dict[Tuple[str, str], List[List[float]]] = defaultdict(list)
+    baseline: Dict[Tuple[Any, ...], List[List[float]]] = defaultdict(list)
+    def reference_key(row: Dict[str, Any], controller: str) -> Tuple[Any, ...]:
+        return (row["game"], controller, row.get("checkpoint_hashes", {}).get(controller, "unrecorded"),
+                row.get("environment_sha256", "unrecorded"), row["epsilon"],
+                row.get("representation", REPRESENTATION))
     for row in observations:
         if row["split"] == "calibration" and row["schedule_kind"] == "solo" and "features" in row:
-            baseline[(row["game"], row["controller"])].append(row["features"])
+            baseline[reference_key(row, row["controller"])].append(row["features"])
     output = []
     for row in observations:
         actions = row["greedy_actions"]
         for a, b in itertools.combinations(sorted(actions), 2):
-            output.append({"metric": "action_disagreement", "episode_id": row["episode_id"],
+            output.append({**Panel.from_record(row).fields(), "metric": "action_disagreement", "episode_id": row["episode_id"],
                            "game": row["game"], "split": row["split"], "condition": row["condition"],
                            "decision": row["decision"], "agents": [a, b],
                            "value": int(actions[a] != actions[b])})
         if row.get("handoff_observation", False) and "features" in row:
-            references = baseline[(row["game"], row["target"])]
+            references = baseline[reference_key(row, row["target"])]
             value = None
             if references:
                 x = row["features"]
                 value = min(math.sqrt(sum((a - b) ** 2 for a, b in zip(x, reference)))
                             for reference in references)
-            output.append({"metric": "visitation_mismatch", "game": row["game"],
+            output.append({**Panel.from_record(row).fields(), "metric": "visitation_mismatch", "game": row["game"],
                            "episode_id": row["episode_id"], "condition": row["condition"],
                            "source": row["source"], "target": row["target"], "value": value,
                            "reference_observations": len(references),
-                           "representation": "last-frame-7x7-mean-pool-v1"})
+                           "representation": row.get("representation", REPRESENTATION)})
     return output
 
 

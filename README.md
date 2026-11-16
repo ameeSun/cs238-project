@@ -4,6 +4,24 @@ Evaluate whether approximately score-matched modern DQN policies lose performanc
 
 Implementation and methods are in [the spec](docs/frozen-policy-evaluation-spec.md) and [methods/status](docs/methods-and-status.md). **No Atari study results exist yet.** A licensed Breakout ROM, checkpoint selection, real-ALE validation, and a frozen resource/sample-size plan are still required.
 
+## Prepared Linux runtime
+
+The local `atari-study` Colima profile runs an isolated Linux VM using 2 CPUs and 4 GiB RAM. Its Docker context is `colima-atari-study`; the default context is unchanged. The image `cs238-atari:modern` uses Linux/amd64 under existing Rosetta support and passes the dependency import checks, including OpenCV. Python is 3.9.25 and Torch is the 1.11.0 CPU build; this is compatible with the original version families, not a reproduction of the original Python patch level or CUDA build. See [the Linux compatibility report](docs/compatibility-linux.json).
+
+The three final step-50000000 Breakout checkpoints have been retrieved and hash-verified; [the candidate manifest](configs/checkpoints.json) records their provenance. They are candidates, not yet score-matched agents. Binary weights and ROMs are ignored by Git and excluded from Docker builds.
+
+```sh
+# Start the prepared profile if it is stopped.
+colima start atari-study
+bash scripts/linux.sh doctor
+bash scripts/linux.sh validate --manifest configs/checkpoints.json --output results/validation
+bash scripts/linux.sh run --manifest configs/checkpoints.json --config configs/breakout-pilot.json --output results/pilot
+```
+
+Place a licensed ROM at `roms/breakout.bin`; ALE discovers that local directory through `ALE_PY_ROM_DIR`. AutoROM requires you to confirm ownership of the ROM license and agreement not to distribute it. Installing AutoROM alone does not satisfy that confirmation. Real-game validation, benchmarking, and calibration remain pending until a ROM is supplied.
+
+To rebuild on another compatible Docker host, run `docker build --platform linux/amd64 -t cs238-atari:modern .`. The Linux launcher is offline and limits each evaluation container to 2 CPUs and 3 GiB RAM. Set `ATARI_DOCKER_CONTEXT` if using another Docker context. Stop the local VM with `colima stop atari-study` when finished.
+
 ## Environment and checks
 
 Use Python 3.9. The original dependency versions are pinned; their CUDA-specific upstream build is not assumed equivalent to this CPU execution environment. The core runner/statistics require only the standard library. Real inference requires the optional original environment.

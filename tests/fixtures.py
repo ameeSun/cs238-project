@@ -53,8 +53,9 @@ class Policy:
 
 
 class MemorySink:
-    def __init__(self) -> None:
+    def __init__(self, metadata=None) -> None:
         self.records: List[Dict[str, Any]] = []
+        self.metadata = metadata or {}
 
     def emit(self, record: Dict[str, Any]) -> None:
-        self.records.append(copy.deepcopy(record))
+        self.records.append(copy.deepcopy(dict(self.metadata, **record)))

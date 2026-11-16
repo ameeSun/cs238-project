@@ -106,6 +106,12 @@ class Checkpoint:
     protocol: str = "modern"
     copy_of: Optional[str] = None
 
+    def __post_init__(self) -> None:
+        if type(self.training_seed) is not int or self.training_seed < 0:
+            raise ValueError("Training seeds must be nonnegative integers identifying distinct runs")
+        if self.step is not None and (type(self.step) is not int or self.step < 0):
+            raise ValueError("Checkpoint steps must be nonnegative integers")
+
     def verify(self) -> str:
         if self.algorithm != "DQN" or self.protocol != "modern":
             raise ValueError("Primary evaluation requires modern DQN checkpoints")

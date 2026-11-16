@@ -1,0 +1,10 @@
+.git
+.venv
+__pycache__
+**/__pycache__
+.mypy_cache
+*.egg-info
+checkpoints
+roms
+results
+third_party

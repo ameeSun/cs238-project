@@ -14,6 +14,32 @@ from tests.fixtures import Game, MemorySink, Policy
 
 
 class WorkflowTests(unittest.TestCase):
+    def test_freezing_pair_fallback_ignores_aliases_for_unselected_third_agent(self) -> None:
+        exp = Experiment("Breakout", "final", (EpisodeSeed(10, 20, 30),),
+                         (Condition("pair", "paired", ("a", "b")),))
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            manifest = {"checkpoints": [{"identity": identity, "training_seed": seed,
+                "game": "Breakout", "path": "synthetic-weight", "sha256": "0" * 64,
+                "source": "synthetic-workflow-fixture"} for identity, seed in (("a", 0), ("b", 1), ("c", 2))],
+                "identical_policy_aliases": {"a-copy": "a", "b-copy": "b", "c-copy": "c"}}
+            (root / "manifest.json").write_text(json.dumps(manifest))
+            (root / "final.json").write_text(json.dumps(asdict(exp)))
+            selection = {"selected_agents": ["a", "b"], "calibration_environment_seeds": [0],
+                         "checkpoint_manifest_sha256": file_hash(root / "manifest.json")}
+            (root / "selection.json").write_text(json.dumps(selection))
+            validation = {"passed": True, "uninterrupted_reference": True,
+                "dependencies": {"compatible": True}, "environment": {"game": "Breakout", "max_frames": 108000},
+                "checkpoint_hashes": {name: "0" * 64 for name in ("a", "b", "a-copy", "b-copy")},
+                "validated_epsilons": [0.001]}
+            (root / "validation.json").write_text(json.dumps(validation))
+            main(["freeze", "--manifest", str(root / "manifest.json"), "--selection", str(root / "selection.json"),
+                  "--validation", str(root / "validation.json"), "--configs", str(root / "final.json"),
+                  "--practical-loss", "5", "--target-ci", "10", "--max-seconds", "100", "--max-bytes", "100000",
+                  "--output", str(root / "plan.json")])
+            plan = json.loads((root / "plan.json").read_text())
+            self.assertEqual(plan["identical_policy_aliases"], {"a-copy": "a", "b-copy": "b"})
+
     def test_runner_configuration_rejects_string_boolean_flags(self) -> None:
         with self.assertRaisesRegex(ValueError, "trace.*boolean"):
             exp = Experiment.from_dict({"game": "Breakout", "split": "pilot", "trace": "false",

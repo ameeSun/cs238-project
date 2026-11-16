@@ -1,0 +1,36 @@
+{
+  "kind": "checkpoint_loading_smoke_check_not_game_evaluation",
+  "input": "synthetic zero-valued uint8 stack, shape 1x4x84x84",
+  "checkpoints": [
+    {
+      "identity": "seed0",
+      "sha256": "728ecfcf0c41f9b2da289861af01fa80f28080ec7ca947ca71c448c4c8342ba9",
+      "output_shape": [
+        1,
+        4
+      ],
+      "finite_output": true,
+      "evaluation_mode": true
+    },
+    {
+      "identity": "seed1",
+      "sha256": "e4c1b9bb80ec335e17c495e8d25b4be8c88cf08f7319aac6a92f49354023a955",
+      "output_shape": [
+        1,
+        4
+      ],
+      "finite_output": true,
+      "evaluation_mode": true
+    },
+    {
+      "identity": "seed2",
+      "sha256": "47ee766e4d701c1f7ca1de7dd1c99c9058b93b455df011e28c98b696e53e8cc4",
+      "output_shape": [
+        1,
+        4
+      ],
+      "finite_output": true,
+      "evaluation_mode": true
+    }
+  ]
+}

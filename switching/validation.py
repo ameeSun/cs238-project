@@ -1,21 +1,11 @@
 """Real-environment checks exercised through the same public evaluation runner."""
 
 import copy
-from typing import Any, Callable, Dict, List, Mapping
+from typing import Any, Callable, Dict, Mapping
 
 from .config import Condition, EpisodeSeed, Experiment
-from .runner import EvaluationRunner, Policy, Sink
+from .runner import EvaluationRunner, Policy, RecordingSink, Sink
 from .snapshots import Environment
-
-
-class Collector:
-    def __init__(self, downstream: Sink) -> None:
-        self.records: List[Dict[str, Any]] = []
-        self.downstream = downstream
-
-    def emit(self, record: Dict[str, Any]) -> None:
-        self.records.append(record)
-        self.downstream.emit(record)
 
 
 def verify(factory: Callable[[int], Environment], policies: Mapping[str, Policy],
@@ -26,7 +16,7 @@ def verify(factory: Callable[[int], Environment], policies: Mapping[str, Policy]
         alias = identity + "__identical_control"
         identical = policy.identical_copy() if hasattr(policy, "identical_copy") else copy.deepcopy(policy)
         selected = {identity: policy, alias: identical}
-        collected = Collector(sink)
+        collected = RecordingSink(sink)
         runner = EvaluationRunner(factory, selected, collected)
         replay = runner.verify_replay(seed.environment, seed.exploration,
                                       prefix_actions=[0] * tau, replay_actions=[0, 1] * (horizon // 2))
@@ -36,6 +26,7 @@ def verify(factory: Callable[[int], Environment], policies: Mapping[str, Policy]
             exp = Experiment(game, "pilot", (seed,), (
                 Condition("continue", "paired", (identity, alias)),),
                 epsilon=epsilon, tau=tau, horizon=horizon, max_frames=max_frames)
+            self_switch = runner.verify_self_switch(exp, identity, alias, tau, horizon)
             start = len(collected.records)
             result = runner.run(exp)[0]
             if not result.get("eligible") or result.get("delta") != 0:
@@ -49,6 +40,7 @@ def verify(factory: Callable[[int], Environment], policies: Mapping[str, Policy]
             if traces["continue"] != traces["handoff"]:
                 raise RuntimeError("Identical-policy continuation trajectories diverged")
             checks.append({"checkpoint": identity, "epsilon": epsilon, "paired": True,
-                           "replay": replay, "continuation_decisions": len(traces["continue"])})
-    return {"passed": True, "checks": checks, "validated_epsilons": [0.001, 0.0, 1.0],
+                           "replay": replay, "uninterrupted_self_switch": self_switch,
+                           "continuation_decisions": len(traces["continue"])})
+    return {"passed": True, "uninterrupted_reference": True, "checks": checks, "validated_epsilons": [0.001, 0.0, 1.0],
             "clone_api": "cloneSystemState/restoreSystemState", "tau": tau, "horizon": horizon}

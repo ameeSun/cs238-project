@@ -3,11 +3,11 @@
 import hashlib
 import json
 import time
-from dataclasses import asdict
+from dataclasses import asdict, replace
 from pathlib import Path
 from typing import Any, Callable, Dict, List, Mapping, Optional, Protocol
 
-from .config import Condition, EpisodeSeed, Experiment
+from .config import Condition, Experiment
 from .schedules import Schedule
 from .snapshots import Environment, Snapshot, seed_external
 
@@ -38,6 +38,16 @@ class JsonlSink:
 
     def close(self) -> None:
         self.file.close()
+
+
+class RecordingSink:
+    def __init__(self, downstream: Sink) -> None:
+        self.records: List[Dict[str, Any]] = []
+        self.downstream = downstream
+
+    def emit(self, record: Dict[str, Any]) -> None:
+        self.records.append(record)
+        self.downstream.emit(record)
 
 
 def observation_hash(observation: Any) -> str:
@@ -81,8 +91,11 @@ class EvaluationRunner:
                     raise ValueError("Validation prefix ended the episode")
             saved = Snapshot.capture(env, observation, len(prefix_actions))
             branches = []
-            for _ in range(2):
-                observation = saved.restore(env)
+            for branch in range(2):
+                # The reference runs on the untouched emulator after capture. Restoring
+                # both sides would let a repeatably incorrect restoration pass.
+                if branch:
+                    observation = saved.restore(env)
                 trace = [{"observation": observation_hash(observation), **env.status()}]
                 for action in replay_actions:
                     observation, reward, done, info = env.step(action)
@@ -99,6 +112,37 @@ class EvaluationRunner:
                     "environment_seed": environment_seed, "exploration_seed": exploration_seed}
         finally:
             env.close()
+
+    def verify_self_switch(self, experiment: Experiment, source: str, identical: str,
+                           interval: int, horizon: int) -> Dict[str, Any]:
+        exp = replace(experiment, trace=True)
+        seed = exp.seeds[0]
+        recording = RecordingSink(self.sink)
+        checker = EvaluationRunner(self.environment_factory, self.policies, recording)
+        traces = []
+        for kind, agents in (("solo", (source,)), ("single", (source, identical))):
+            condition = Condition("validation-" + source + "-" + kind, kind, agents, interval)
+            env = self.environment_factory(seed.environment)
+            start = len(recording.records)
+            try:
+                observation = env.reset()
+                seed_external(seed.exploration)
+                context = {"game": exp.game, "split": "pilot", "epsilon": exp.epsilon,
+                           "config_sha256": exp.digest(), "condition": condition.name,
+                           "schedule_kind": kind, "interval": interval, "controllers": list(agents),
+                           "seeds": asdict(seed), "episode_id": condition.name}
+                checker._rollout(env, observation, exp, context,
+                                 schedule=Schedule(condition, seed.schedule),
+                                 horizon=interval + horizon, phase="validation")
+            finally:
+                env.close()
+            traces.append([(r["action"], r["reward"], r["observation_sha256"], r["frames"], r["lives"], r["done"])
+                           for r in recording.records[start:] if r["type"] == "step"])
+        if len(traces[0]) <= interval:
+            raise RuntimeError("Uninterrupted control ended before the validation handoff")
+        if traces[0] != traces[1]:
+            raise RuntimeError("Uninterrupted control and identical-copy handoff diverged")
+        return {"passed": True, "compared_decisions": len(traces[0]), "interval": interval}
 
     def run(self, experiment: Experiment) -> List[Dict[str, Any]]:
         required = {a for c in experiment.conditions for a in c.agents}

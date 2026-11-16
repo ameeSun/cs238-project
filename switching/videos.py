@@ -9,13 +9,14 @@ from .config import Experiment
 from .policies import ALEEnvironment, load_upstream
 from .runner import observation_hash
 from .study import file_hash
+from .provenance import Panel
 
 
 def examples(records: Sequence[Dict[str, Any]]) -> List[Dict[str, Any]]:
     groups: Dict[Tuple[Any, ...], List[Dict[str, Any]]] = defaultdict(list)
     for row in records:
         if row["type"] == "paired":
-            groups[(row["game"], row["split"], row["source"], row["target"],
+            groups[(Panel.from_record(row), row["source"], row["target"],
                     row["tau"], row["horizon"], row["epsilon"])].append(row)
     selected = []
     for group in groups.values():

@@ -1,8 +1,28 @@
 # Frozen-policy Atari handoff study
 
-Evaluate whether approximately score-matched modern DQN policies lose performance when sharing control. The primary experiment compares two continuations from the same saved state at tau=1,000 decisions for H=1,000 decisions. No new RL training is performed.
+Evaluate how frozen modern DQN policies perform after a controller handoff. The primary experiment compares two continuations from the same saved state at tau=1,000 decisions for H=1,000 decisions. No new RL training is performed. The immediate Breakout study tests the existing three policies without asserting equal skill; the original score-matched study remains a separate scope.
 
-Implementation and methods are in [the spec](docs/frozen-policy-evaluation-spec.md) and [methods/status](docs/methods-and-status.md). **Real-ALE validation and 75 Breakout calibration episodes are complete.** See [the calibration report and confidence intervals](docs/breakout-calibration-report.md). Final switching evaluation still requires a frozen matching rule and resource/sample-size plan.
+Implementation and methods are in [the spec](docs/frozen-policy-evaluation-spec.md) and [methods/status](docs/methods-and-status.md). **The 600-attempt Breakout handoff study is complete.** It does not establish a general switching penalty: two directions improved continuation returns, and four negative estimates remained uncertain. See [the directional results and intervals](docs/breakout-directional-report.md) and [the earlier calibration report](docs/breakout-calibration-report.md). The protocol was frozen before inspecting different-policy outcomes.
+
+## Directional handoff study
+
+The current question is whether replacing one existing policy with another changes continuation reward. It does not require an equal-skill claim. The frozen protocol tests all six directions among three training seeds, with 100 source attempts per direction at tau=H=1,000 decisions and epsilon=0.001. It reports eligibility, each directional effect, six-comparison Bonferroni-adjusted bootstrap intervals, and a dependence-preserving secondary aggregate.
+
+Native ALE 0.7.4 snapshots omit sticky-action history. The validated restoration method recreates the exact seeded environment and replays its requested-action prefix, then asserts emulator/RNG, observation, and counter equality. All 29 eligible fresh identical-copy controls reproduced full trajectories exactly. Earlier native-clone control failures are retained as invalid diagnostic evidence; solo calibration is unaffected. See [ADR 0004](docs/adr/0004-reconstruct-sticky-state-from-seeded-action-history.md).
+
+```sh
+bash scripts/linux.sh analyze-directional \
+  --preregistration configs/breakout-directional-preregistration-v2.json \
+  --main-run results/breakout-directional-v2 \
+  --control-run results/breakout-directional-controls-v2 \
+  --output results/breakout-directional-analysis-v2 --plots
+```
+
+Full trace audits require the local ignored run directories. Output directories must be new. The numerical summary bundle can be reproduced separately without ROMs or checkpoints.
+
+```sh
+python3 -m switching reproduce-directional --bundle data/breakout-directional
+```
 
 ## Prepared Linux runtime
 
@@ -57,7 +77,7 @@ Repeat only for needed seeds/candidates. Copy `configs/checkpoints.template.json
 
 The pilot records wall time and full-episode decisions per second. Use it to budget the entire condition grid before fixing counts. Defaults cap a pilot/calibration command at ten minutes and 256 MiB of trace data; a cap aborts with a failed run manifest, rather than reporting partial data as completed episodes. Output directories must be new.
 
-## Calibration, selection, and final plan
+## Original score-matched scope: calibration, selection, and final plan
 
 The following counts and seed ranges are examples, not accepted final study settings. Review the selection rule template and choose its reference score and minimum acceptable solo score. Generate calibration solo conditions, then analyze only completed, hash-verified runs.
 
@@ -87,7 +107,7 @@ Final execution rejects overlapping calibration/final environment seeds, unselec
 .venv/bin/python -m switching video --run results/final --episode EPISODE_ID_FROM_EXAMPLES_JSON --branch handoff --output results/example.mp4
 ```
 
-Analysis writes JSON/CSV summaries, source-episode bootstrap intervals, eligibility rates, observation diagnostics, and explicit example-selection records. Figures are standalone PNG/PDF switching-frequency curves and source/receiver matrices. Intervals are **pointwise descriptive**, not multiplicity-adjusted confirmatory claims. Single-source-episode intervals are omitted. Add `--references references.json` with a positive score per game for normalized results.
+Generic `analyze` writes JSON/CSV summaries, source-episode bootstrap intervals, eligibility rates, observation diagnostics, and explicit example-selection records. Figures are standalone PNG/PDF switching-frequency curves and source/receiver matrices. Its intervals are **pointwise descriptive**. The dedicated `analyze-directional` command additionally implements the frozen six-comparison adjustment described above. Single-source-episode intervals are omitted. Add `--references references.json` to generic analysis with a positive score per game for normalized results.
 
 Videos replay saved requested actions and verify observations, rewards, and termination against the original trace. They require trace logging and matching ROM/environment settings. Largest observed losses/gains are labeled descriptive extremes. Visitation mismatch uses receiving-agent calibration solo observations and does not prove absence from training. Three training seeds limit generalization; pairs sharing an agent are dependent.
 

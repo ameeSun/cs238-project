@@ -72,7 +72,8 @@ def plot(rows: Sequence[Dict[str, Any]], destination: Path) -> None:
                 if row["ci_low"] is not None:
                     label += f"\n[{row['ci_low']:.2g}, {row['ci_high']:.2g}]"
                 ax.text(names.index(row["target"]), names.index(row["source"]), label,
-                        ha="center", va="center", fontsize="small")
+                        ha="center", va="center", fontsize="small",
+                        color="white" if abs(row["mean"]) > 0.55 * extent else "black")
             fig.colorbar(heatmap, ax=ax, label="Receiving minus source continuation return")
             name = destination / f"{prefix}-tau{tau}-H{horizon}-directional"
             fig.savefig(str(name) + ".png", dpi=180)

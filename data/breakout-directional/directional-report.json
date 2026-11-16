@@ -1,0 +1,124 @@
+{
+  "aggregate": {
+    "ci_high": 13.59142132675438,
+    "ci_low": -6.44646645579506,
+    "environment_seed_blocks": 100,
+    "mean_delta": 3.6844991582491584,
+    "method": "equal-direction mean; shared environment-seed block percentile bootstrap",
+    "role": "secondary descriptive summary, outside the six-direction interval family",
+    "valid_bootstrap_replicates": 20000
+  },
+  "controls": {
+    "all_deltas_zero": true,
+    "eligible": 29
+  },
+  "directions": [
+    {
+      "attempted": 100,
+      "eligibility_rate": 1.0,
+      "eligible": 100,
+      "family_adjusted_evidence": "increase",
+      "family_ci_high": 48.75341666666667,
+      "family_ci_low": 26.623291666666667,
+      "mean_continue_return": 15.83,
+      "mean_delta": 37.21,
+      "mean_handoff_return": 53.04,
+      "pointwise_ci_high": 45.74024999999998,
+      "pointwise_ci_low": 29.40975,
+      "source": "seed0",
+      "target": "seed1"
+    },
+    {
+      "attempted": 100,
+      "eligibility_rate": 1.0,
+      "eligible": 100,
+      "family_adjusted_evidence": "increase",
+      "family_ci_high": 52.530125000000005,
+      "family_ci_low": 29.463291666666667,
+      "mean_continue_return": 15.83,
+      "mean_delta": 40.26,
+      "mean_handoff_return": 56.09,
+      "pointwise_ci_high": 48.97024999999998,
+      "pointwise_ci_low": 31.97,
+      "source": "seed0",
+      "target": "seed2"
+    },
+    {
+      "attempted": 100,
+      "eligibility_rate": 0.99,
+      "eligible": 99,
+      "family_adjusted_evidence": "interval includes zero",
+      "family_ci_high": 26.45122053872054,
+      "family_ci_low": -44.68417508417509,
+      "mean_continue_return": 121.63636363636364,
+      "mean_delta": -9.1010101010101,
+      "mean_handoff_return": 112.53535353535354,
+      "pointwise_ci_high": 17.767676767676768,
+      "pointwise_ci_low": -35.60631313131314,
+      "source": "seed1",
+      "target": "seed0"
+    },
+    {
+      "attempted": 100,
+      "eligibility_rate": 0.99,
+      "eligible": 99,
+      "family_adjusted_evidence": "interval includes zero",
+      "family_ci_high": 11.175294612794625,
+      "family_ci_low": -51.16186868686869,
+      "mean_continue_return": 121.63636363636364,
+      "mean_delta": -19.282828282828284,
+      "mean_handoff_return": 102.35353535353535,
+      "pointwise_ci_high": 3.2227272727272287,
+      "pointwise_ci_low": -42.27272727272727,
+      "source": "seed1",
+      "target": "seed2"
+    },
+    {
+      "attempted": 100,
+      "eligibility_rate": 0.96,
+      "eligible": 96,
+      "family_adjusted_evidence": "interval includes zero",
+      "family_ci_high": 10.371571180555557,
+      "family_ci_low": -60.82647569444445,
+      "mean_continue_return": 137.15625,
+      "mean_delta": -25.302083333333332,
+      "mean_handoff_return": 111.85416666666667,
+      "pointwise_ci_high": 1.240104166666621,
+      "pointwise_ci_low": -51.729427083333334,
+      "source": "seed2",
+      "target": "seed0"
+    },
+    {
+      "attempted": 100,
+      "eligibility_rate": 0.96,
+      "eligible": 96,
+      "family_adjusted_evidence": "interval includes zero",
+      "family_ci_high": 31.253559027777783,
+      "family_ci_low": -33.74670138888889,
+      "mean_continue_return": 137.15625,
+      "mean_delta": -1.6770833333333333,
+      "mean_handoff_return": 135.47916666666666,
+      "pointwise_ci_high": 22.552343749999977,
+      "pointwise_ci_low": -25.344010416666666,
+      "source": "seed2",
+      "target": "seed1"
+    }
+  ],
+  "inference": {
+    "bootstrap_repetitions": 20000,
+    "bootstrap_seed": 2026,
+    "family_confidence": 0.95,
+    "family_size": 6,
+    "method": "Bonferroni-adjusted source-episode percentile bootstrap",
+    "pointwise_confidence": 0.95
+  },
+  "provenance": {
+    "analysis_settings_sha256": "b9cce063e6654d8b692220a0ff7ab97eb53e037cce9533dc9b43520c6e679d1b",
+    "control_records_sha256": "31a401699ffdb33ee39650e8889eacf1f3f2e02a930022b49334fd0034d0727f",
+    "control_trajectory_audit": "all eligible continue/copy step sequences match exactly",
+    "main_records_sha256": "6f9c7d31fbb465db985c85f59a6bbd90b5fd8259e6c721fc2286e60c4ebd0308",
+    "preregistration_sha256": "503bdde87329210e4d1b46d059f4d04a437e40c5e951b0b8df5102681bdcc62c",
+    "snapshot_restore_method": "seed-action-replay-v1",
+    "source_trajectory_audit": "same source prefixes and counterfactual trajectories across targets and controls"
+  }
+}

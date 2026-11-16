@@ -40,7 +40,7 @@ The corrected `seed-action-replay-v1` restoration passes the first-step and 1,00
 
 The final step-50000000 checkpoint from each of training seeds 0, 1, and 2 was retrieved before observing any scores. Combined checkpoint payload is 18,808,005 bytes; archives were accessed with bounded HTTP ranges. Hashes and provenance are recorded in the candidate manifest. The directional scope includes all three policies without choosing them for handoff outcomes. Real-ALE validation reports are mandatory inputs to final runs. Seaquest and MsPacman remain conditional extensions.
 
-The immediate experiment addresses a single finite-horizon handoff. Its result cannot establish the effect of repeated switching or isolate incompatibility from differences in general policy ability. Fixture outcomes are never reported as scientific game results.
+The immediate experiment is complete: 600 attempted directional comparisons, 590 eligible paired comparisons from 295 distinct source episodes, and all trace audits passed. Handoffs from seed 0 to seeds 1 and 2 improved returns under the six-comparison intervals; the four remaining negative point estimates had intervals including zero. The secondary average was +3.68 points (descriptive 95% interval −6.45 to +13.59), so an overall switching penalty is not established. See the [directional report](breakout-directional-report.md) and portable data bundle. This addresses a single finite-horizon handoff; it cannot establish the effect of repeated switching or isolate incompatibility from differences in general policy ability. Fixture outcomes are never reported as scientific game results.
 
 ## Citation
 

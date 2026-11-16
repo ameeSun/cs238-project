@@ -1,0 +1,9 @@
+{
+  "contents": "paired and eligibility summaries; full trace audits recorded in directional-report.json",
+  "files_sha256": {
+    "analysis-settings.json": "b9cce063e6654d8b692220a0ff7ab97eb53e037cce9533dc9b43520c6e679d1b",
+    "control-summaries.jsonl": "7b5f863d1cc827f851a55e81c8cc24f70894b1344cf6795677b0d96153ed4fca",
+    "directional-report.json": "ac63539924edafa671c50ddfe82eb789be0d5ddb13727f9d847a90fa498adfba",
+    "main-summaries.jsonl": "6638ea812cb3b65cb061343dca6c8f1b048b26bb0d205a294d308d43b6850b0a"
+  }
+}

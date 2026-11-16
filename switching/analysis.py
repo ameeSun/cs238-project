@@ -121,7 +121,7 @@ def write_tables(rows: Sequence[Dict[str, Any]], destination: Path) -> None:
     if rows:
         fields = sorted({key for row in rows for key in row})
         with (destination / "summary.csv").open("w", newline="") as stream:
-            writer = csv.DictWriter(stream, fieldnames=fields)
+            writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\n")
             writer.writeheader()
             writer.writerows(rows)
 

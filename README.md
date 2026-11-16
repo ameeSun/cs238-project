@@ -24,6 +24,10 @@ Full trace audits require the local ignored run directories. Output directories 
 python3 -m switching reproduce-directional --bundle data/breakout-directional
 ```
 
+## Full-game follow-up
+
+The next experiment is implemented in [the full-game and matching follow-up](docs/breakout-followup-protocol.md), including a completed 28-episode real-ALE pilot, frozen periodic-switching configuration, prospective solo equivalence check, and conditional matched-policy handoffs. The large follow-up collection has not started. Run the staged workflow with `bash scripts/run-followup.sh`.
+
 ## Prepared Linux runtime
 
 The local `atari-study` Colima profile runs an isolated Linux VM using 2 CPUs and 4 GiB RAM. Its Docker context is `colima-atari-study`; the default context is unchanged. The image `cs238-atari:modern` uses Linux/amd64 under existing Rosetta support and passes the dependency import checks, including OpenCV. Python is 3.9.25 and Torch is the 1.11.0 CPU build; this is compatible with the original version families, not a reproduction of the original Python patch level or CUDA build. See [the Linux compatibility report](docs/compatibility-linux.json).

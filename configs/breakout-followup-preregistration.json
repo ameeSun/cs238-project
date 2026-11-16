@@ -1,0 +1,24 @@
+{
+  "conditional_paired_attempts": 400,
+  "files_sha256": {
+    "configs/breakout-frequency-agents.json": "a645ed83ee90422157b7c7987e6b16a4aa9341020a2da3b16bdc51cad0ef5a33",
+    "configs/breakout-frequency-analysis.json": "3d465d4b1cbecd87f2706e02cdee466e1503246a35e9be93f60a16faad930f7b",
+    "configs/breakout-frequency-final.json": "1b2e274f4a6d1cfb4dd7c159b47125f8a994674ebea78c091b0575a9566d1285",
+    "configs/breakout-frequency-pilot.json": "1d103318df0765bb398abb580a390ae7795140d7776bc4d4a4fd4d6f6f595e67",
+    "configs/breakout-frequency-plan.json": "46f92a6e6393523ef663a47eadd62539920d64dcf8c163a4d0222889920df522",
+    "configs/breakout-matched-analysis.json": "3864be4996def676e466cbae04429c69408f5486d903eb170bf59cc1d6ccdc85",
+    "configs/breakout-matched-paired.json": "d109e4480ed824e0ea58067196ddc9c832fa7b2bc2f241aa1e4ab11b30ce4ff1",
+    "configs/breakout-matching-calibration.json": "6f44356a92700e499f9048eba672f142dc18fdaf27621a9062245edccbc1f24c",
+    "configs/breakout-matching-rule.json": "6ec8d337d412c38bfcc3698792abbd5ec90ec17feeea21292b159d67f4143999",
+    "configs/checkpoints.json": "af6483e2cb60e0180a441d92b4b6236d8419fbcd7897c7ec53a8db2968177030",
+    "docs/breakout-validation-replay.json": "5bb5ae9089dff45120af738a35737a8a44a86c3ce006345820c70c8c1b753503",
+    "scripts/run-followup.sh": "0fcd32d8cfc64f525bdeeafb2b71c3ff928b36e92c855e168418c75c42023f81"
+  },
+  "frequency_attempted_episodes": 1000,
+  "practical_loss": 10,
+  "score_matching_margin": 17.5,
+  "selection": "seed0 and seed2 by closest earlier solo means",
+  "solo_matching_episodes": 1000,
+  "status": "frozen before new matching and final outcomes; two-seed runtime pilot completed",
+  "stopping": "fixed counts; matched branch only if prospective solo equivalence succeeds"
+}

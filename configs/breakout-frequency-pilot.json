@@ -1,0 +1,123 @@
+{
+  "conditions": [
+    {
+      "agents": [
+        "seed0"
+      ],
+      "balanced": false,
+      "interval": 1000,
+      "kind": "solo",
+      "name": "seed0"
+    },
+    {
+      "agents": [
+        "seed2"
+      ],
+      "balanced": false,
+      "interval": 1000,
+      "kind": "solo",
+      "name": "seed2"
+    },
+    {
+      "agents": [
+        "seed0",
+        "seed0-copy"
+      ],
+      "balanced": false,
+      "interval": 1,
+      "kind": "periodic",
+      "name": "copy-seed0-1"
+    },
+    {
+      "agents": [
+        "seed0",
+        "seed0-copy"
+      ],
+      "balanced": false,
+      "interval": 1000,
+      "kind": "periodic",
+      "name": "copy-seed0-1000"
+    },
+    {
+      "agents": [
+        "seed2",
+        "seed2-copy"
+      ],
+      "balanced": false,
+      "interval": 1,
+      "kind": "periodic",
+      "name": "copy-seed2-1"
+    },
+    {
+      "agents": [
+        "seed2",
+        "seed2-copy"
+      ],
+      "balanced": false,
+      "interval": 1000,
+      "kind": "periodic",
+      "name": "copy-seed2-1000"
+    },
+    {
+      "agents": [
+        "seed0",
+        "seed2"
+      ],
+      "balanced": true,
+      "interval": 1,
+      "kind": "periodic",
+      "name": "periodic-1"
+    },
+    {
+      "agents": [
+        "seed0",
+        "seed2"
+      ],
+      "balanced": true,
+      "interval": 10,
+      "kind": "periodic",
+      "name": "periodic-10"
+    },
+    {
+      "agents": [
+        "seed0",
+        "seed2"
+      ],
+      "balanced": true,
+      "interval": 100,
+      "kind": "periodic",
+      "name": "periodic-100"
+    },
+    {
+      "agents": [
+        "seed0",
+        "seed2"
+      ],
+      "balanced": true,
+      "interval": 1000,
+      "kind": "periodic",
+      "name": "periodic-1000"
+    }
+  ],
+  "epsilon": 0.001,
+  "event_window": 10,
+  "game": "Breakout",
+  "horizon": 1000,
+  "max_frames": 108000,
+  "observation_stride": 0,
+  "seeds": [
+    {
+      "environment": 40000,
+      "exploration": 1040000,
+      "schedule": 2040000
+    },
+    {
+      "environment": 40001,
+      "exploration": 1040001,
+      "schedule": 2040001
+    }
+  ],
+  "split": "pilot",
+  "tau": 1000,
+  "trace": true
+}

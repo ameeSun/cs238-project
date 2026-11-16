@@ -44,4 +44,6 @@ The immediate experiment is complete: 600 attempted directional comparisons, 590
 
 ## Citation
 
+The subsequent [full-game switching and score-matching follow-up](breakout-followup-protocol.md) is implemented and pilot-validated: 28 full episodes, eight exact copy controls, and a fixed prospective protocol. Its larger calibration and final collection have not started. The current code passes 36 Linux tests and typechecking. This does not change the completed directional study's findings above.
+
 Pretrained agents and upstream evaluation components: Gogianu et al., Atari Agents (2022), `gogianu2022agents`. The repository-supplied bibliography entry is preserved verbatim in citation.bib.

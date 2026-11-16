@@ -124,7 +124,7 @@ def directional_statistics(main_records: Sequence[Dict[str, Any]], controls: Seq
             "bootstrap_seed": seed, "bootstrap_repetitions": repetitions}}
 
 
-def _read_audited_run(directory: Path, config_path: Path, plan_path: Path,
+def read_audited_paired_run(directory: Path, config_path: Path, plan_path: Path,
                       checkpoint_path: Path, validation_path: Path,
                       copy_control: bool) -> Tuple[Dict[str, Any], List[Dict[str, Any]], Dict[str, Any]]:
     manifest = json.loads((directory / "run.json").read_text())
@@ -206,7 +206,7 @@ def _read_audited_run(directory: Path, config_path: Path, plan_path: Path,
                     or counts[handoff] != row["handoff_decisions"]
                     or rewards[continuing] != row["continue_return"] or rewards[handoff] != row["handoff_return"]):
                 raise ValueError("Paired summaries do not reproduce their step traces")
-            if copy_control and traces[continuing].digest() != traces[handoff].digest():
+            if (copy_control or expected_hashes[row["source"]] == expected_hashes[row["target"]]) and traces[continuing].digest() != traces[handoff].digest():
                 raise ValueError("Identical-policy control trajectories differ")
             profile = (True, counts[prefix], traces[prefix].hexdigest(),
                        traces[continuing].hexdigest(), row["continue_return"], row["continue_decisions"])
@@ -231,10 +231,10 @@ def analyze_files(preregistration: Path, main_directory: Path, control_directory
         if len(matches) != 1:
             raise ValueError(f"Missing or ambiguous frozen file: {fragment}")
         return matches[0]
-    main_manifest, main, profiles = _read_audited_run(main_directory,
+    main_manifest, main, profiles = read_audited_paired_run(main_directory,
         one("breakout-directional-v2.json"), one("breakout-directional-plan-v2.json"),
         one("checkpoints.json"), one("breakout-validation-replay.json"), False)
-    control_manifest, controls, control_profiles = _read_audited_run(control_directory,
+    control_manifest, controls, control_profiles = read_audited_paired_run(control_directory,
         one("breakout-directional-controls-v2.json"), one("breakout-directional-controls-plan-v2.json"),
         one("checkpoints.json"), one("breakout-validation-replay.json"), True)
     for identity, profile in control_profiles.items():

@@ -182,6 +182,35 @@ def freeze(args: argparse.Namespace) -> None:
             "branch_randomness": "restore-common-starting-rng", "interval_scope": "pointwise-descriptive",
             "diagnostics": {"representation": REPRESENTATION, "distance": DISTANCE},
             "video_selection": "largest-negative-and-largest-positive-delta-per-direction; lexicographic-episode-ties"}
+    if args.scope == "full-game-switching":
+        if args.pilot_run is None or args.analysis_settings is None:
+            raise ValueError("Full-game freezing requires --pilot-run and --analysis-settings")
+        from .frequency import audit_run, frequency_statistics
+        pilot, episodes = audit_run(args.pilot_run)
+        pilot_exp = Experiment.from_dict(pilot["configuration"])
+        settings = json.loads(args.analysis_settings.read_text())
+        frequency_statistics(episodes, pilot_exp, settings)
+        validated = json.loads(args.validation.read_text())
+        if (pilot_exp.split != "pilot" or pilot["fullgame_audit"]["exact_copy_episodes"] < 4
+                or pilot["checkpoint_manifest_sha256"] != file_hash(args.manifest)
+                or pilot["environment"] != validated["environment"]
+                or pilot["upstream_source_hashes"] != validated["upstream_source_hashes"]
+                or not pilot["dependencies"]["compatible"]
+                or pilot["dependencies"]["installed"] != validated["dependencies"]["installed"]
+                or pilot["checkpoint_hashes"] != {name: entries[name].sha256 for name in pilot["checkpoint_hashes"]}
+                or set(settings["agents"]) != set(selection["selected_agents"])):
+            raise ValueError("Pilot must pass original-environment, checkpoint, and exact-copy checks")
+        plan.update(pilot_audit=pilot["fullgame_audit"], pilot_records_sha256=pilot["records_sha256"],
+                    pilot_environment_seeds=[s.environment for s in pilot_exp.seeds],
+                    frequency_analysis_path=str(args.analysis_settings), frequency_analysis_sha256=file_hash(args.analysis_settings),
+                    frequency_analysis=settings, pilot_elapsed_seconds=pilot["elapsed_seconds"],
+                    pilot_decisions=sum(row["decisions"] for row in episodes))
+        if args.matching_report:
+            report = json.loads(args.matching_report.read_text())
+            plan.update(score_matching_report=report, score_matching_report_sha256=file_hash(args.matching_report))
+    elif args.analysis_settings is not None:
+        plan.update(paired_analysis_path=str(args.analysis_settings), paired_analysis_sha256=file_hash(args.analysis_settings),
+                    paired_analysis=json.loads(args.analysis_settings.read_text()))
     from .study import validate_plan
     for path in args.configs:
         config = Experiment.load(path)
@@ -295,7 +324,10 @@ def parser() -> argparse.ArgumentParser:
     selection.add_argument("--rule", type=Path, required=True)
     selection.add_argument("--output", type=Path, required=True)
     frozen = commands.add_parser("freeze")
-    frozen.add_argument("--scope", choices=("score-matched", "directional-handoff"), default="score-matched")
+    frozen.add_argument("--scope", choices=("score-matched", "directional-handoff", "full-game-switching"), default="score-matched")
+    frozen.add_argument("--pilot-run", type=Path)
+    frozen.add_argument("--analysis-settings", type=Path)
+    frozen.add_argument("--matching-report", type=Path)
     frozen.add_argument("--manifest", type=Path, required=True)
     frozen.add_argument("--selection", type=Path, required=True)
     frozen.add_argument("--validation", type=Path, required=True)
@@ -336,6 +368,8 @@ def parser() -> argparse.ArgumentParser:
     directional.add_argument("--plots", action="store_true")
     reproduced = commands.add_parser("reproduce-directional")
     reproduced.add_argument("--bundle", type=Path, required=True)
+    from .frequency_cli import configure
+    configure(commands)
     return root
 
 
@@ -373,6 +407,9 @@ def main(argv: Optional[Sequence[str]] = None) -> None:
         elif args.command == "reproduce-directional":
             from .directional import reproduce_summary
             print(json.dumps(reproduce_summary(args.bundle), indent=2))
+        elif args.command in {"frequency-grid", "analyze-frequency", "match-scores", "analyze-matched", "reproduce-frequency"}:
+            from .frequency_cli import execute
+            execute(args)
         else:
             {"run": run, "validate": validate, "select": select, "freeze": freeze,
              "grid": grid, "analyze": analyze}[args.command](args)

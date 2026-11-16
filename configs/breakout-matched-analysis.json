@@ -1,0 +1,22 @@
+{
+  "bootstrap_repetitions": 20000,
+  "bootstrap_seed": 2026,
+  "comparison_family": [
+    [
+      "seed0",
+      "seed2"
+    ],
+    [
+      "seed2",
+      "seed0"
+    ]
+  ],
+  "epsilon": 0.001,
+  "family_size": 2,
+  "familywise_alpha": 0.05,
+  "horizon": 1000,
+  "pointwise_alpha": 0.05,
+  "self_control_attempts_per_agent": 100,
+  "source_attempts_per_direction": 100,
+  "tau": 1000
+}

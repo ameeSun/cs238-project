@@ -1,0 +1,18 @@
+{
+  "agents": [
+    "seed0",
+    "seed2"
+  ],
+  "alpha": 0.05,
+  "bootstrap_repetitions": 20000,
+  "bootstrap_seed": 2026,
+  "checkpoint_manifest_sha256": "af6483e2cb60e0180a441d92b4b6236d8419fbcd7897c7ec53a8db2968177030",
+  "claim": "equivalence within the chosen full-episode mean score margin only",
+  "configuration_sha256": "b9fa9ee9207de3e05f706f3316753d7145f1e922b265df1ff5779b73ff1b3596",
+  "margin": 17.5,
+  "matching_fraction": 0.1,
+  "reference_score": 175,
+  "selection_basis": "closest solo calibration means among three candidates; no handoff outcomes used",
+  "stopping": "500 new solo episodes per agent, no optional extension",
+  "validation_sha256": "5bb5ae9089dff45120af738a35737a8a44a86c3ce006345820c70c8c1b753503"
+}

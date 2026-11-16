@@ -1,0 +1,15 @@
+{
+  "audit": {
+    "complete_episodes": 28,
+    "exact_copy_episodes": 8,
+    "passed": true
+  },
+  "configuration_sha256": "0755cbccaa6b0dc7d69025d87025f96c3a51b96ff868097dfd69f4c3f7cee9d7",
+  "decisions": 78773,
+  "decisions_per_second": 629.5168527047271,
+  "elapsed_seconds": 125.13247208800021,
+  "projected_frequency_bytes": 3635244540,
+  "projected_frequency_seconds": 3697.9947240458037,
+  "projection_caveat": "two pilot seeds only; not an upper bound or a precision guarantee",
+  "records_sha256": "340807eee13d0f86e29af51772fee44dc41437d2f7603a501bf385946337663d"
+}

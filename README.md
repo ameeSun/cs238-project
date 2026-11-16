@@ -2,7 +2,7 @@
 
 Evaluate whether approximately score-matched modern DQN policies lose performance when sharing control. The primary experiment compares two continuations from the same saved state at tau=1,000 decisions for H=1,000 decisions. No new RL training is performed.
 
-Implementation and methods are in [the spec](docs/frozen-policy-evaluation-spec.md) and [methods/status](docs/methods-and-status.md). **No Atari study results exist yet.** A licensed Breakout ROM, checkpoint selection, real-ALE validation, and a frozen resource/sample-size plan are still required.
+Implementation and methods are in [the spec](docs/frozen-policy-evaluation-spec.md) and [methods/status](docs/methods-and-status.md). **Real-ALE validation and 75 Breakout calibration episodes are complete.** See [the calibration report and confidence intervals](docs/breakout-calibration-report.md). Final switching evaluation still requires a frozen matching rule and resource/sample-size plan.
 
 ## Prepared Linux runtime
 
@@ -18,7 +18,7 @@ bash scripts/linux.sh validate --manifest configs/checkpoints.json --output resu
 bash scripts/linux.sh run --manifest configs/checkpoints.json --config configs/breakout-pilot.json --output results/pilot
 ```
 
-Place a licensed ROM at `roms/breakout.bin`; ALE discovers that local directory through `ALE_PY_ROM_DIR`. AutoROM requires you to confirm ownership of the ROM license and agreement not to distribute it. Installing AutoROM alone does not satisfy that confirmation. Real-game validation, benchmarking, and calibration remain pending until a ROM is supplied.
+This workspace has the authorized ROM installed locally. Fresh checkouts need a licensed ROM at `roms/breakout.bin`; ALE discovers that directory through `ALE_PY_ROM_DIR`. AutoROM requires confirmation of ROM license ownership and agreement not to distribute the ROMs. ROM binaries remain excluded from Git and Docker images.
 
 To rebuild on another compatible Docker host, run `docker build --platform linux/amd64 -t cs238-atari:modern .`. The Linux launcher is offline and limits each evaluation container to 2 CPUs and 3 GiB RAM. Set `ATARI_DOCKER_CONTEXT` if using another Docker context. Stop the local VM with `colima stop atari-study` when finished.
 

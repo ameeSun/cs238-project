@@ -1,0 +1,16 @@
+{
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 2026,
+  "calibration_agent_decisions_per_second": 625.2718283583176,
+  "calibration_elapsed_seconds": 577.630373894,
+  "calibration_episodes": 75,
+  "calibration_runtime_limit_seconds": 3600,
+  "calibration_trace_bytes": 409537397,
+  "calibration_trace_limit_bytes": 3221225472,
+  "confidence_interval_scope": "pointwise descriptive, source-episode bootstrap",
+  "confidence_level": 0.95,
+  "pilot_agent_decisions_per_second": 652.8761920628408,
+  "pilot_elapsed_seconds": 35.879697077,
+  "pilot_episodes": 3,
+  "role": "calibration only; no final evaluation or agent matching decision yet"
+}

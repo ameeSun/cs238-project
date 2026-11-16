@@ -1,0 +1,442 @@
+{
+  "checkpoint_hashes": {
+    "seed0": "728ecfcf0c41f9b2da289861af01fa80f28080ec7ca947ca71c448c4c8342ba9",
+    "seed0-copy": "728ecfcf0c41f9b2da289861af01fa80f28080ec7ca947ca71c448c4c8342ba9",
+    "seed1": "e4c1b9bb80ec335e17c495e8d25b4be8c88cf08f7319aac6a92f49354023a955",
+    "seed1-copy": "e4c1b9bb80ec335e17c495e8d25b4be8c88cf08f7319aac6a92f49354023a955",
+    "seed2": "47ee766e4d701c1f7ca1de7dd1c99c9058b93b455df011e28c98b696e53e8cc4",
+    "seed2-copy": "47ee766e4d701c1f7ca1de7dd1c99c9058b93b455df011e28c98b696e53e8cc4"
+  },
+  "checks": [
+    {
+      "checkpoint": "seed0",
+      "continuation_decisions": 64,
+      "epsilon": 0.001,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed0",
+      "continuation_decisions": 64,
+      "epsilon": 0.0,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed0",
+      "continuation_decisions": 64,
+      "epsilon": 1.0,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed0-copy",
+      "continuation_decisions": 64,
+      "epsilon": 0.001,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed0-copy",
+      "continuation_decisions": 64,
+      "epsilon": 0.0,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed0-copy",
+      "continuation_decisions": 64,
+      "epsilon": 1.0,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed1",
+      "continuation_decisions": 64,
+      "epsilon": 0.001,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed1",
+      "continuation_decisions": 64,
+      "epsilon": 0.0,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed1",
+      "continuation_decisions": 64,
+      "epsilon": 1.0,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed1-copy",
+      "continuation_decisions": 64,
+      "epsilon": 0.001,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed1-copy",
+      "continuation_decisions": 64,
+      "epsilon": 0.0,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed1-copy",
+      "continuation_decisions": 64,
+      "epsilon": 1.0,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed2",
+      "continuation_decisions": 64,
+      "epsilon": 0.001,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed2",
+      "continuation_decisions": 64,
+      "epsilon": 0.0,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed2",
+      "continuation_decisions": 64,
+      "epsilon": 1.0,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed2-copy",
+      "continuation_decisions": 64,
+      "epsilon": 0.001,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed2-copy",
+      "continuation_decisions": 64,
+      "epsilon": 0.0,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    },
+    {
+      "checkpoint": "seed2-copy",
+      "continuation_decisions": 64,
+      "epsilon": 1.0,
+      "paired": true,
+      "replay": {
+        "compared_decisions": 64,
+        "environment_seed": 123,
+        "exploration_seed": 124,
+        "passed": true
+      },
+      "uninterrupted_self_switch": {
+        "compared_decisions": 96,
+        "interval": 32,
+        "passed": true
+      }
+    }
+  ],
+  "clone_api": "cloneSystemState/restoreSystemState",
+  "dependencies": {
+    "all_installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "atari-policy-switching": "0.1.0",
+      "autocommand": "2.2.2",
+      "backports.tarfile": "1.2.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "click": "8.1.8",
+      "cloudpickle": "3.1.2",
+      "contourpy": "1.1.1",
+      "cycler": "0.12.1",
+      "fonttools": "4.60.2",
+      "gym": "0.23.1",
+      "gym-notices": "0.1.0",
+      "idna": "3.20",
+      "imageio": "2.34.2",
+      "imageio-ffmpeg": "0.6.0",
+      "importlib_metadata": "8.0.0",
+      "importlib_resources": "6.5.2",
+      "inflect": "7.3.1",
+      "jaraco.collections": "5.1.0",
+      "jaraco.context": "5.3.0",
+      "jaraco.functools": "4.0.1",
+      "jaraco.text": "3.12.1",
+      "kiwisolver": "1.4.7",
+      "librt": "0.16.0",
+      "matplotlib": "3.7.5",
+      "more-itertools": "10.3.0",
+      "mypy": "1.19.1",
+      "mypy_extensions": "1.1.0",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "packaging": "24.2",
+      "pathspec": "1.1.1",
+      "pillow": "11.3.0",
+      "pip": "25.2",
+      "platformdirs": "4.2.2",
+      "psutil": "7.2.2",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "3.0.0",
+      "requests": "2.32.5",
+      "setuptools": "79.0.1",
+      "six": "1.17.0",
+      "tomli": "2.0.1",
+      "torch": "1.11.0+cpu",
+      "tqdm": "4.70.1",
+      "typeguard": "4.3.0",
+      "typing_extensions": "4.12.2",
+      "tzdata": "2026.6",
+      "urllib3": "2.6.3",
+      "wheel": "0.45.1",
+      "zipp": "3.19.2"
+    },
+    "compatible": true,
+    "expected": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0"
+    },
+    "installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0+cpu"
+    },
+    "matches": {
+      "AutoROM": true,
+      "ale-py": true,
+      "gym": true,
+      "numpy": true,
+      "opencv-python": true,
+      "torch": true
+    },
+    "matches_original_versions": true,
+    "note": "Version equality alone does not verify ALE build, inference, or snapshot fidelity.",
+    "python": "3.9.25 (main, Oct 31 2025, 23:17:52) \n[GCC 12.2.0]",
+    "runtime_import_errors": {}
+  },
+  "environment": {
+    "action_mapping": {
+      "0": 0,
+      "1": 1,
+      "2": 3,
+      "3": 4
+    },
+    "action_repeat": 4,
+    "device": "cpu",
+    "game": "Breakout",
+    "history_length": 4,
+    "max_frames": 108000,
+    "reward_clipping": false,
+    "rom_name": "breakout.bin",
+    "rom_sha256": "376323f051c3c373c887fd83abead39d87d844ff283d435f4addbfc1710c6fd5",
+    "sticky_action_probability": 0.25,
+    "upstream_revision": "263f877a3a77b37481af657415e53fa694035726"
+  },
+  "horizon": 64,
+  "passed": true,
+  "project": {
+    "diff_sha256": "ac465ce7de75244a9c19bd482bc7ec167d6fdeea188c2e57befa3037a8c7853c",
+    "dirty": true,
+    "revision": "1724c502ae294cc8d932e57a1a56329d61524518"
+  },
+  "tau": 32,
+  "uninterrupted_reference": true,
+  "upstream_source_hashes": {
+    "README.md": "3aed9657b659151ce324e3ef47f831d1f20e3cad9fd3e450f86cf150bb78beaf",
+    "ale_env.py": "cafac901eca5113a20fd59b0e7083ce5284acca67af8f477c15e98a627a17754",
+    "environment.yml": "6ee3f38a61c5fae8eb4a4899616ec64baf3c8caad929b8195f5555f63709323a",
+    "play.py": "4f1d0acebed436da4fabeb792982e4f612b965e400e7976ff190a74bab0bebdd"
+  },
+  "validated_epsilons": [
+    0.001,
+    0.0,
+    1.0
+  ]
+}

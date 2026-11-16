@@ -12,6 +12,21 @@ from tests.fixtures import Game, MemorySink, Policy
 
 
 class AnalysisTests(unittest.TestCase):
+    def test_saved_trace_analysis_can_retain_only_episode_records(self) -> None:
+        exp = Experiment("Breakout", "pilot", (EpisodeSeed(0, 1, 2),),
+                         (Condition("solo", "solo", ("a",)),), epsilon=0)
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "records.jsonl"
+            sink = JsonlSink(path)
+            try:
+                EvaluationRunner(Game, {"a": Policy(1)}, sink).run(exp)
+            finally:
+                sink.close()
+            rows = read_records([path], kinds={"episode"})
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(rows[0]["return_"], 60)
+            self.assertEqual(summarize(rows)[0]["mean"], 60)
+
     def test_example_selection_keeps_reused_policy_names_in_separate_checkpoint_sets(self) -> None:
         exp = Experiment("Breakout", "pilot", (EpisodeSeed(7, 8, 9),),
                          (Condition("pair", "paired", ("a", "b")),), tau=3, horizon=4, epsilon=0)

@@ -1,0 +1,11 @@
+{
+  "path": "results/breakout-pilot/verified-solo-replay.mp4",
+  "kind": "solo replay verification, not a handoff outcome example",
+  "size": [
+    160,
+    210
+  ],
+  "fps": 15.0,
+  "duration_seconds": 395.33,
+  "bytes": 244716
+}

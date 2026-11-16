@@ -1,0 +1,306 @@
+{
+  "artifact_kind": "episode_summaries_only",
+  "checkpoint_hashes": {
+    "seed0": "728ecfcf0c41f9b2da289861af01fa80f28080ec7ca947ca71c448c4c8342ba9",
+    "seed1": "e4c1b9bb80ec335e17c495e8d25b4be8c88cf08f7319aac6a92f49354023a955",
+    "seed2": "47ee766e4d701c1f7ca1de7dd1c99c9058b93b455df011e28c98b696e53e8cc4"
+  },
+  "checkpoint_manifest_sha256": "af6483e2cb60e0180a441d92b4b6236d8419fbcd7897c7ec53a8db2968177030",
+  "checkpoint_set_sha256": "5ca0ebde4dcf7dd84d408a5c0c33aba4c5fdeb4fa2316fab8887f43b42ecb8ee",
+  "configuration": {
+    "conditions": [
+      {
+        "agents": [
+          "seed0"
+        ],
+        "balanced": false,
+        "interval": 1000,
+        "kind": "solo",
+        "name": "seed0"
+      },
+      {
+        "agents": [
+          "seed1"
+        ],
+        "balanced": false,
+        "interval": 1000,
+        "kind": "solo",
+        "name": "seed1"
+      },
+      {
+        "agents": [
+          "seed2"
+        ],
+        "balanced": false,
+        "interval": 1000,
+        "kind": "solo",
+        "name": "seed2"
+      }
+    ],
+    "epsilon": 0.001,
+    "event_window": 10,
+    "game": "Breakout",
+    "horizon": 1000,
+    "max_frames": 108000,
+    "observation_stride": 100,
+    "seeds": [
+      {
+        "environment": 1000,
+        "exploration": 1001000,
+        "schedule": 2001000
+      },
+      {
+        "environment": 1001,
+        "exploration": 1001001,
+        "schedule": 2001001
+      },
+      {
+        "environment": 1002,
+        "exploration": 1001002,
+        "schedule": 2001002
+      },
+      {
+        "environment": 1003,
+        "exploration": 1001003,
+        "schedule": 2001003
+      },
+      {
+        "environment": 1004,
+        "exploration": 1001004,
+        "schedule": 2001004
+      },
+      {
+        "environment": 1005,
+        "exploration": 1001005,
+        "schedule": 2001005
+      },
+      {
+        "environment": 1006,
+        "exploration": 1001006,
+        "schedule": 2001006
+      },
+      {
+        "environment": 1007,
+        "exploration": 1001007,
+        "schedule": 2001007
+      },
+      {
+        "environment": 1008,
+        "exploration": 1001008,
+        "schedule": 2001008
+      },
+      {
+        "environment": 1009,
+        "exploration": 1001009,
+        "schedule": 2001009
+      },
+      {
+        "environment": 1010,
+        "exploration": 1001010,
+        "schedule": 2001010
+      },
+      {
+        "environment": 1011,
+        "exploration": 1001011,
+        "schedule": 2001011
+      },
+      {
+        "environment": 1012,
+        "exploration": 1001012,
+        "schedule": 2001012
+      },
+      {
+        "environment": 1013,
+        "exploration": 1001013,
+        "schedule": 2001013
+      },
+      {
+        "environment": 1014,
+        "exploration": 1001014,
+        "schedule": 2001014
+      },
+      {
+        "environment": 1015,
+        "exploration": 1001015,
+        "schedule": 2001015
+      },
+      {
+        "environment": 1016,
+        "exploration": 1001016,
+        "schedule": 2001016
+      },
+      {
+        "environment": 1017,
+        "exploration": 1001017,
+        "schedule": 2001017
+      },
+      {
+        "environment": 1018,
+        "exploration": 1001018,
+        "schedule": 2001018
+      },
+      {
+        "environment": 1019,
+        "exploration": 1001019,
+        "schedule": 2001019
+      },
+      {
+        "environment": 1020,
+        "exploration": 1001020,
+        "schedule": 2001020
+      },
+      {
+        "environment": 1021,
+        "exploration": 1001021,
+        "schedule": 2001021
+      },
+      {
+        "environment": 1022,
+        "exploration": 1001022,
+        "schedule": 2001022
+      },
+      {
+        "environment": 1023,
+        "exploration": 1001023,
+        "schedule": 2001023
+      },
+      {
+        "environment": 1024,
+        "exploration": 1001024,
+        "schedule": 2001024
+      }
+    ],
+    "split": "calibration",
+    "tau": 1000,
+    "trace": true
+  },
+  "configuration_sha256": "e66997ece7b662dc9118cb8bee97dc10efe6b67a57e2b22a544e0bba88211d60",
+  "dependencies": {
+    "all_installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "atari-policy-switching": "0.1.0",
+      "autocommand": "2.2.2",
+      "backports.tarfile": "1.2.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "click": "8.1.8",
+      "cloudpickle": "3.1.2",
+      "contourpy": "1.1.1",
+      "cycler": "0.12.1",
+      "fonttools": "4.60.2",
+      "gym": "0.23.1",
+      "gym-notices": "0.1.0",
+      "idna": "3.20",
+      "imageio": "2.34.2",
+      "imageio-ffmpeg": "0.6.0",
+      "importlib_metadata": "8.0.0",
+      "importlib_resources": "6.5.2",
+      "inflect": "7.3.1",
+      "jaraco.collections": "5.1.0",
+      "jaraco.context": "5.3.0",
+      "jaraco.functools": "4.0.1",
+      "jaraco.text": "3.12.1",
+      "kiwisolver": "1.4.7",
+      "librt": "0.16.0",
+      "matplotlib": "3.7.5",
+      "more-itertools": "10.3.0",
+      "mypy": "1.19.1",
+      "mypy_extensions": "1.1.0",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "packaging": "24.2",
+      "pathspec": "1.1.1",
+      "pillow": "11.3.0",
+      "pip": "25.2",
+      "platformdirs": "4.2.2",
+      "psutil": "7.2.2",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "3.0.0",
+      "requests": "2.32.5",
+      "setuptools": "79.0.1",
+      "six": "1.17.0",
+      "tomli": "2.0.1",
+      "torch": "1.11.0+cpu",
+      "tqdm": "4.70.1",
+      "typeguard": "4.3.0",
+      "typing_extensions": "4.12.2",
+      "tzdata": "2026.6",
+      "urllib3": "2.6.3",
+      "wheel": "0.45.1",
+      "zipp": "3.19.2"
+    },
+    "compatible": true,
+    "expected": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0"
+    },
+    "installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0+cpu"
+    },
+    "matches": {
+      "AutoROM": true,
+      "ale-py": true,
+      "gym": true,
+      "numpy": true,
+      "opencv-python": true,
+      "torch": true
+    },
+    "matches_original_versions": true,
+    "note": "Version equality alone does not verify ALE build, inference, or snapshot fidelity.",
+    "python": "3.9.25 (main, Oct 31 2025, 23:17:52) \n[GCC 12.2.0]",
+    "runtime_import_errors": {}
+  },
+  "elapsed_seconds": 577.630373894,
+  "environment": {
+    "action_mapping": {
+      "0": 0,
+      "1": 1,
+      "2": 3,
+      "3": 4
+    },
+    "action_repeat": 4,
+    "device": "cpu",
+    "game": "Breakout",
+    "history_length": 4,
+    "max_frames": 108000,
+    "reward_clipping": false,
+    "rom_name": "breakout.bin",
+    "rom_sha256": "376323f051c3c373c887fd83abead39d87d844ff283d435f4addbfc1710c6fd5",
+    "sticky_action_probability": 0.25,
+    "upstream_revision": "263f877a3a77b37481af657415e53fa694035726"
+  },
+  "environment_sha256": "01fb8992186172243ebb638814af709a9ea12742324cb7fad85f4d8aee568700",
+  "exported_episode_count": 75,
+  "full_episode_decisions": 361176,
+  "full_episode_decisions_per_second": 625.2718283583176,
+  "host": "Linux-6.8.0-117-generic-x86_64-with-glibc2.36",
+  "plan": null,
+  "project": {
+    "diff_sha256": "ac465ce7de75244a9c19bd482bc7ec167d6fdeea188c2e57befa3037a8c7853c",
+    "dirty": true,
+    "revision": "1724c502ae294cc8d932e57a1a56329d61524518"
+  },
+  "records_sha256": "61e81bcd30c3cd42bbe261b37224caf0c75278db1d88746793d6f9959cd7a0ad",
+  "results": 75,
+  "source_manifest_sha256": "fa3e2dd81b29dc18bd3bddf9db9726d093ab02a20344f567d44759b3281acbe3",
+  "source_records_sha256": "1ebf8085a35984f3b7856041531ff170cc1510c83f04b0cfebf71de838b88f81",
+  "source_run_directory": "results/breakout-calibration",
+  "started_utc": "2026-11-16T07:00:04Z",
+  "status": "complete",
+  "upstream_source_hashes": {
+    "README.md": "3aed9657b659151ce324e3ef47f831d1f20e3cad9fd3e450f86cf150bb78beaf",
+    "ale_env.py": "cafac901eca5113a20fd59b0e7083ce5284acca67af8f477c15e98a627a17754",
+    "environment.yml": "6ee3f38a61c5fae8eb4a4899616ec64baf3c8caad929b8195f5555f63709323a",
+    "play.py": "4f1d0acebed436da4fabeb792982e4f612b965e400e7976ff190a74bab0bebdd"
+  }
+}

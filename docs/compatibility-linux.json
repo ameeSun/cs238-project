@@ -53,7 +53,7 @@
     "wheel": "0.45.1",
     "zipp": "3.19.2"
   },
-  "breakout_rom": null,
+  "breakout_rom": "/workspace/roms/breakout.bin",
   "compatible": true,
   "expected": {
     "AutoROM": "0.4.2",

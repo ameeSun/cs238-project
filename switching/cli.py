@@ -117,7 +117,7 @@ def verified_records(paths: Sequence[Path]) -> List[Dict[str, Any]]:
         manifest = json.loads((path.parent / "run.json").read_text())
         if manifest["status"] != "complete" or manifest["records_sha256"] != file_hash(path):
             raise ValueError(f"Incomplete or modified run: {path}")
-    return analysis.read_records(paths)
+    return analysis.read_records(paths, kinds={"episode", "paired", "eligibility", "observation"})
 
 
 def validate(args: argparse.Namespace) -> None:

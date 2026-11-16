@@ -35,9 +35,13 @@ def replay_video(run_directory: Path, episode: str, branch: str, root: Path, out
     if manifest["status"] != "complete" or file_hash(run_directory / "records.jsonl") != manifest["records_sha256"]:
         raise ValueError("Run is incomplete or its traces were modified")
     exp = Experiment.from_dict(manifest["configuration"])
-    rows = [json.loads(line) for line in (run_directory / "records.jsonl").read_text().splitlines()]
-    steps = [row for row in rows if row["type"] == "step" and row["episode_id"] == episode
-             and (row["phase"] in {"prefix", "full"} or row.get("branch") == branch)]
+    steps = []
+    with (run_directory / "records.jsonl").open() as stream:
+        for line in stream:
+            row = json.loads(line)
+            if (row["type"] == "step" and row["episode_id"] == episode
+                    and (row["phase"] in {"prefix", "full"} or row.get("branch") == branch)):
+                steps.append(row)
     if not steps:
         raise ValueError("No saved action trace for the requested episode/branch")
     if output.exists():
@@ -52,7 +56,7 @@ def replay_video(run_directory: Path, episode: str, branch: str, root: Path, out
         if env.metadata() != manifest["environment"]:
             raise ValueError("ROM or environment settings differ from the original run")
         env.reset()
-        with imageio.get_writer(str(temporary), fps=15) as raw_writer:
+        with imageio.get_writer(str(temporary), fps=15, macro_block_size=2) as raw_writer:
             writer: Any = raw_writer
             for row in steps:
                 observation, reward, done, _ = env.step(row["action"])

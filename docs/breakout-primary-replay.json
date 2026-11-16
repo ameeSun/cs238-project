@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "compared_decisions": 1000,
+  "environment_seed": 100,
+  "exploration_seed": 1000100,
+  "tau": 1000,
+  "horizon": 1000,
+  "source_episode": "seed0-baseline:100:0",
+  "source_records_sha256": "3c48b4d9cc0132da0d5dc64518df9f514e28aef2b8c457528e344caa5aeede9b",
+  "environment": {
+    "action_mapping": {
+      "0": 0,
+      "1": 1,
+      "2": 3,
+      "3": 4
+    },
+    "action_repeat": 4,
+    "device": "cpu",
+    "game": "Breakout",
+    "history_length": 4,
+    "max_frames": 108000,
+    "reward_clipping": false,
+    "rom_name": "breakout.bin",
+    "rom_sha256": "376323f051c3c373c887fd83abead39d87d844ff283d435f4addbfc1710c6fd5",
+    "sticky_action_probability": 0.25,
+    "upstream_revision": "263f877a3a77b37481af657415e53fa694035726"
+  },
+  "reference": "untouched continuation compared with restored replay"
+}

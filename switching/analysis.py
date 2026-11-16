@@ -8,19 +8,21 @@ import random
 import statistics
 from collections import defaultdict
 from pathlib import Path
-from typing import Any, Dict, List, Sequence, Tuple
+from typing import AbstractSet, Any, Dict, List, Optional, Sequence, Tuple
 
 from .diagnostics import REPRESENTATION
 from .provenance import Panel
 
 
-def read_records(paths: Sequence[Path]) -> List[Dict[str, Any]]:
+def read_records(paths: Sequence[Path], kinds: Optional[AbstractSet[str]] = None) -> List[Dict[str, Any]]:
     records = []
     for path in paths:
         with path.open() as stream:
             for line in stream:
                 if line.strip():
-                    records.append(json.loads(line))
+                    record = json.loads(line)
+                    if kinds is None or record.get("type") in kinds:
+                        records.append(record)
     return records
 
 

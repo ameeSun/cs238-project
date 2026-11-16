@@ -1,0 +1,108 @@
+[
+  {
+    "alpha": 0.05,
+    "checkpoint_set_sha256": "5ca0ebde4dcf7dd84d408a5c0c33aba4c5fdeb4fa2316fab8887f43b42ecb8ee",
+    "ci_high": 215.0,
+    "ci_low": 136.8,
+    "condition": "seed0",
+    "config_sha256": "e66997ece7b662dc9118cb8bee97dc10efe6b67a57e2b22a544e0bba88211d60",
+    "controllers": [
+      "seed0"
+    ],
+    "eligibility_rate_at_tau1000": 1,
+    "eligible_at_tau1000": 25,
+    "environment_sha256": "01fb8992186172243ebb638814af709a9ea12742324cb7fad85f4d8aee568700",
+    "epsilon": 0.001,
+    "game": "Breakout",
+    "horizon": null,
+    "interval": 1000,
+    "interval_scope": "pointwise descriptive; no multiplicity adjustment",
+    "max_return": 359.0,
+    "mean": 174.88,
+    "mean_agent_decisions": 10754.84,
+    "metric": "return",
+    "min_return": 55.0,
+    "observations": 25,
+    "sample_sd": 101.76784036881854,
+    "schedule_kind": "solo",
+    "source": "",
+    "source_episodes": 25,
+    "split": "calibration",
+    "target": "",
+    "tau": null,
+    "termination_counts": {
+      "frame_limit_or_game_over": 4,
+      "game_over": 21
+    }
+  },
+  {
+    "alpha": 0.05,
+    "checkpoint_set_sha256": "5ca0ebde4dcf7dd84d408a5c0c33aba4c5fdeb4fa2316fab8887f43b42ecb8ee",
+    "ci_high": 196.2,
+    "ci_low": 115.719,
+    "condition": "seed1",
+    "config_sha256": "e66997ece7b662dc9118cb8bee97dc10efe6b67a57e2b22a544e0bba88211d60",
+    "controllers": [
+      "seed1"
+    ],
+    "eligibility_rate_at_tau1000": 0.96,
+    "eligible_at_tau1000": 24,
+    "environment_sha256": "01fb8992186172243ebb638814af709a9ea12742324cb7fad85f4d8aee568700",
+    "epsilon": 0.001,
+    "game": "Breakout",
+    "horizon": null,
+    "interval": 1000,
+    "interval_scope": "pointwise descriptive; no multiplicity adjustment",
+    "max_return": 390.0,
+    "mean": 155.08,
+    "mean_agent_decisions": 1829.8,
+    "metric": "return",
+    "min_return": 30.0,
+    "observations": 25,
+    "sample_sd": 105.6227248275673,
+    "schedule_kind": "solo",
+    "source": "",
+    "source_episodes": 25,
+    "split": "calibration",
+    "target": "",
+    "tau": null,
+    "termination_counts": {
+      "game_over": 25
+    }
+  },
+  {
+    "alpha": 0.05,
+    "checkpoint_set_sha256": "5ca0ebde4dcf7dd84d408a5c0c33aba4c5fdeb4fa2316fab8887f43b42ecb8ee",
+    "ci_high": 218.8,
+    "ci_low": 142.24,
+    "condition": "seed2",
+    "config_sha256": "e66997ece7b662dc9118cb8bee97dc10efe6b67a57e2b22a544e0bba88211d60",
+    "controllers": [
+      "seed2"
+    ],
+    "eligibility_rate_at_tau1000": 0.96,
+    "eligible_at_tau1000": 24,
+    "environment_sha256": "01fb8992186172243ebb638814af709a9ea12742324cb7fad85f4d8aee568700",
+    "epsilon": 0.001,
+    "game": "Breakout",
+    "horizon": null,
+    "interval": 1000,
+    "interval_scope": "pointwise descriptive; no multiplicity adjustment",
+    "max_return": 332.0,
+    "mean": 180.32,
+    "mean_agent_decisions": 1862.4,
+    "metric": "return",
+    "min_return": 34.0,
+    "observations": 25,
+    "sample_sd": 99.46009249945428,
+    "schedule_kind": "solo",
+    "source": "",
+    "source_episodes": 25,
+    "split": "calibration",
+    "target": "",
+    "tau": null,
+    "termination_counts": {
+      "game_over": 25
+    }
+  }
+]

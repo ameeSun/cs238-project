@@ -1,6 +1,6 @@
 # Breakout calibration and infrastructure validation
 
-The Linux evaluation environment is operational, the authorized ROM is installed locally, and real-ALE validation and standalone calibration are complete. Final switching evaluation has not begun, so these results do not yet establish whether handoffs reduce performance.
+The Linux evaluation environment is operational, the authorized ROM is installed locally, and standalone calibration is complete. These solo results do not establish whether handoffs reduce performance. The subsequent directional study is a separate final evaluation under a frozen protocol, without an equal-skill claim.
 
 ## Agents and protocol
 
@@ -12,7 +12,7 @@ The container uses Python 3.9.25, Torch 1.11.0+cpu, ALE 0.7.4, NumPy 1.22.3, and
 
 ## Validation
 
-- All 18 real-ALE validation cases passed across the three checkpoints and their copy aliases at epsilon 0.001, zero, and one. Checks compare replay with an untouched continuation, uninterrupted policy control with an identical-copy handoff, and paired identical-policy branches. [Validation evidence](breakout-validation.json).
+- The initial 18 real-ALE validation cases passed across the three checkpoints and their copy aliases at epsilon 0.001, zero, and one. Broader controls later exposed a native ALE sticky-action restoration defect missed by those cases; the original [validation evidence](breakout-validation.json) is retained as historical evidence and superseded. Seeded action replay fixes restoration and passes the [new validation](breakout-validation-replay.json), a mid-game regression, and 29 eligible copy controls with identical full trajectories. See [ADR 0004](adr/0004-reconstruct-sticky-state-from-seeded-action-history.md). Solo calibration uses no restoration and is unaffected.
 - Replay at the primary tau=1,000 and H=1,000 decision settings also passed exactly. The first pilot episode supplied the fixed prefix and continuation actions; restored observations, rewards, lives, termination, and counters matched the untouched continuation. [Primary-setting evidence](breakout-primary-replay.json).
 - Full replay of the first pilot episode also exported successfully to `results/breakout-pilot/verified-solo-replay.mp4`, checking every observation, reward, and termination signal. The video preserves the native 160-by-210 size at 15 decision frames/second. This is a solo replay check, not a selected handoff outcome. [Export metadata](breakout-video-check.json).
 - The Linux unit/integration suite passes, including original-network inference parity. The analysis additionally streams file hashing and discards unused per-step records before retaining analysis data, keeping the full calibration analysis within the 3 GiB container limit.

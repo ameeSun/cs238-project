@@ -1,0 +1,17 @@
+{
+  "attempts": {
+    "seed0": 10,
+    "seed1": 10,
+    "seed2": 10
+  },
+  "eligible": {
+    "seed0": 10,
+    "seed1": 10,
+    "seed2": 9
+  },
+  "all_deltas_zero": true,
+  "all_trajectories_identical": true,
+  "elapsed_seconds": 147.74690441200073,
+  "snapshot_restore_method": "seed-action-replay-v1",
+  "records_sha256": "31a401699ffdb33ee39650e8889eacf1f3f2e02a930022b49334fd0034d0727f"
+}

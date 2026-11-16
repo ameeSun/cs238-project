@@ -29,3 +29,13 @@ Outstanding study deliverables are explicitly separate from implementation defec
 Follow-up analysis hardening streams file hashing, retains only needed record kinds during analysis, and streams video selection instead of loading full traces. A saved-run regression test covers record filtering. Analysis of the complete 390.6 MiB calibration trace succeeded within a 3 GiB container, and the portable episode export reproduces its statistics exactly.
 
 Initial findings: Standards 2 heuristic findings, 0 hard breaches; Spec 4 findings, worst severity P1. The reported implementation findings have been addressed; study execution remains subject to the documented gates.
+
+## Directional study: Standards
+
+The independent reviewer checked the non-score-matched scope and seeded-action reconstruction, then reviewed the dedicated directional analyzer before any handoff outcomes were inspected. Two provenance findings were fixed: bind run checkpoint/environment/dependency identities to the frozen inputs, and verify every record's complete seed tuple and attempt identity against the frozen configuration. Regression tests reject changed checkpoints, changed ROM metadata, substituted exploration seeds, and divergent copy observations even when rewards and internal checksums agree. The reviewer rechecked the fixes and found no remaining blocker.
+
+## Directional study: Spec
+
+The independent reviewer checked the revised restoration protocol and six-direction analysis without inspecting outcomes. Two analysis findings were fixed: retain universally ineligible environment-seed blocks in the aggregate bootstrap, and label insufficient-sample intervals unavailable rather than as including zero. The regression locks the planned block count, exact cancellation of dependent opposite effects, and unavailable sparse-data intervals. Per-direction Bonferroni intervals, equal-direction averaging, and source/copy trajectory comparisons were otherwise supported.
+
+Follow-up findings: Standards 2 provenance findings, resolved; Spec 2 inference/reporting findings, resolved. The Linux suite passes all 31 tests, including the mid-game real-ROM restoration regression; typechecking passes. Copy-control scores alone did not detect the native ALE defect, so the corrected study requires exact full-trajectory agreement.

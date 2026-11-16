@@ -64,6 +64,9 @@ def plot(rows: Sequence[Dict[str, Any]], destination: Path) -> None:
             ax.set(xticks=range(len(names)), yticks=range(len(names)), xticklabels=names, yticklabels=names,
                    xlabel="Receiving agent", ylabel="Source agent",
                    title=f"{game}: continuation delta, tau={tau}, H={horizon}")
+            if selected[0].get("interval_label"):
+                ax.set_title(f"{game}: continuation delta, tau={tau}, H={horizon}\n"
+                             + selected[0]["interval_label"], fontsize=10)
             for row in selected:
                 label = f"{row['mean']:.2g}"
                 if row["ci_low"] is not None:

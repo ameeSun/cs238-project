@@ -328,6 +328,14 @@ def parser() -> argparse.ArgumentParser:
     video.add_argument("--branch", choices=("continue", "handoff"), default="handoff")
     video.add_argument("--upstream", type=Path, default=Path("third_party/atari-agents"))
     video.add_argument("--output", type=Path, required=True)
+    directional = commands.add_parser("analyze-directional")
+    directional.add_argument("--preregistration", type=Path, required=True)
+    directional.add_argument("--main-run", type=Path, required=True)
+    directional.add_argument("--control-run", type=Path, required=True)
+    directional.add_argument("--output", type=Path, required=True)
+    directional.add_argument("--plots", action="store_true")
+    reproduced = commands.add_parser("reproduce-directional")
+    reproduced.add_argument("--bundle", type=Path, required=True)
     return root
 
 
@@ -357,6 +365,14 @@ def main(argv: Optional[Sequence[str]] = None) -> None:
         elif args.command == "video":
             from .videos import replay_video
             replay_video(args.run, args.episode, args.branch, args.upstream, args.output)
+        elif args.command == "analyze-directional":
+            from .directional import analyze_files
+            result = analyze_files(args.preregistration, args.main_run, args.control_run, args.output, args.plots)
+            print(json.dumps({"output": str(args.output), "aggregate": result["aggregate"],
+                              "directions": result["directions"]}, indent=2))
+        elif args.command == "reproduce-directional":
+            from .directional import reproduce_summary
+            print(json.dumps(reproduce_summary(args.bundle), indent=2))
         else:
             {"run": run, "validate": validate, "select": select, "freeze": freeze,
              "grid": grid, "analyze": analyze}[args.command](args)

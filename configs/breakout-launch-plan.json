@@ -1,0 +1,23 @@
+{
+  "analysis": {
+    "alpha": 0.05,
+    "bootstrap_repetitions": 20000,
+    "bootstrap_seed": 2026,
+    "minimum_category_episodes": 10
+  },
+  "config_path": "configs/breakout-launch-final.json",
+  "detector_validation_sha256": "312e2b8acdbfa453ce987e7b60ece7aff4f0f9c57e47e6c91ada6cf499c120dd",
+  "family_size": 10,
+  "files_sha256": {
+    "configs/breakout-launch-final.json": "ae367b531a7314df8a5d27609ec242214ed127d539dcde27ad52611bd8b74991",
+    "configs/checkpoints.json": "af6483e2cb60e0180a441d92b4b6236d8419fbcd7897c7ec53a8db2968177030",
+    "docs/breakout-launch-detector-validation.json": "312e2b8acdbfa453ce987e7b60ece7aff4f0f9c57e47e6c91ada6cf499c120dd",
+    "docs/breakout-launch-pilot-validation.json": "cd2d881f86d06228dd32486653a639d86563682482ccb703b53e7f76a0e9d7a0",
+    "docs/breakout-validation-replay.json": "5bb5ae9089dff45120af738a35737a8a44a86c3ce006345820c70c8c1b753503"
+  },
+  "manifest_sha256": "af6483e2cb60e0180a441d92b4b6236d8419fbcd7897c7ec53a8db2968177030",
+  "question": "Do category-specific handoff effects and common-launch attenuation replicate on fresh source episodes?",
+  "score_equivalence_asserted": false,
+  "selection": "all fixed source episodes at tau; entire bank saved before outcomes",
+  "validation_sha256": "5bb5ae9089dff45120af738a35737a8a44a86c3ce006345820c70c8c1b753503"
+}

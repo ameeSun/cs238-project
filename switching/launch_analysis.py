@@ -1,0 +1,175 @@
+"""Predeclared category effects and paired common-launch attenuation."""
+
+import hashlib
+import json
+import math
+from collections import defaultdict
+from pathlib import Path
+from typing import Any, Dict, List, Sequence, Tuple
+
+from .analysis import clustered_mean_ci, write_tables
+from .study import file_hash
+
+
+CATEGORIES = ("waiting_launch", "active_no_recent_reward", "active_recent_reward")
+
+
+def launch_statistics(pairs: Sequence[Dict[str, Any]], bank: Sequence[Dict[str, Any]],
+                      settings: Dict[str, Any]) -> Dict[str, Any]:
+    indexed = {row["case_id"]: row for row in bank}
+    if len(indexed) != len(bank):
+        raise ValueError("Duplicate source episode in state bank")
+    outcomes: Dict[Tuple[str, str], Dict[str, Any]] = {}
+    for row in pairs:
+        identity = (row["case_id"], row["stage"])
+        state = indexed.get(row["case_id"])
+        if (identity in outcomes or state is None or not state["eligible"] or state["context"] != row["category"]
+                or (row["source"], row["target"]) != (state["source"], state["target"])
+                or not math.isfinite(row["delta"]) or row["delta"] != row["handoff_return"] - row["continue_return"]):
+            raise ValueError("Invalid, duplicate, or misclassified paired continuation")
+        outcomes[identity] = row
+    expected = {(r["case_id"], stage) for r in bank if r["eligible"] and r["context"] in CATEGORIES
+                for stage in (("natural", "standardized_launch") if r["context"] == "waiting_launch" else ("natural",))}
+    if set(outcomes) != expected:
+        raise ValueError("Missing or unexpected natural/normalized continuations")
+    groups: Dict[Tuple[str, str, str], List[Tuple[str, float]]] = defaultdict(list)
+    case_effects = []
+    for state in bank:
+        if (state["case_id"], "natural") not in outcomes:
+            continue
+        natural = outcomes[(state["case_id"], "natural")]
+        source, category, episode = state["source"], state["context"], state["source_episode"]
+        groups[(source, category, "natural")].append((episode, natural["delta"]))
+        row = dict(case_id=state["case_id"], source=source, target=state["target"], category=category,
+                   natural_delta=natural["delta"], source_episode=episode,
+                   natural_continue_return=natural["continue_return"], natural_handoff_return=natural["handoff_return"])
+        if category == "waiting_launch":
+            normalized = outcomes[(state["case_id"], "standardized_launch")]
+            attenuation = natural["delta"] - normalized["delta"]
+            groups[(source, category, "standardized_launch")].append((episode, normalized["delta"]))
+            groups[(source, category, "attenuation")].append((episode, attenuation))
+            row.update(normalized_delta=normalized["delta"], attenuation=attenuation,
+                       normalized_continue_return=normalized["continue_return"], normalized_handoff_return=normalized["handoff_return"])
+        case_effects.append(row)
+    summary, coverage = [], []
+    for source, target in (("seed0", "seed2"), ("seed2", "seed0")):
+        attempted = [r for r in bank if r["source"] == source]
+        coverage.append(dict(source=source, attempted=len(attempted), eligible=sum(r["eligible"] for r in attempted),
+            categories={category: sum(r["eligible"] and r["context"] == category for r in attempted) for category in CATEGORIES},
+            unclassified=sum(r["eligible"] and r["context"] is None for r in attempted)))
+        family = [(category, "natural") for category in CATEGORIES] + [
+            ("waiting_launch", "standardized_launch"), ("waiting_launch", "attenuation")]
+        for category, stage in family:
+            values = groups[(source, category, stage)]
+            if values:
+                point = clustered_mean_ci(values, settings["bootstrap_seed"], settings["bootstrap_repetitions"], settings["alpha"])
+                adjusted = clustered_mean_ci(values, settings["bootstrap_seed"], settings["bootstrap_repetitions"], settings["alpha"] / 10)
+            else:
+                point = adjusted = dict(mean=None, ci_low=None, ci_high=None)
+            summary.append(dict(source=source, target=target, category=category, stage=stage, episodes=len(values),
+                mean_delta=point["mean"], pointwise_ci_low=point["ci_low"], pointwise_ci_high=point["ci_high"],
+                family_ci_low=adjusted["ci_low"], family_ci_high=adjusted["ci_high"],
+                small_or_missing=len(values) < settings["minimum_category_episodes"]))
+    return dict(summary=summary, case_effects=case_effects, coverage=coverage, family_size=10,
+        method="source-episode percentile bootstrap; ten fixed Bonferroni comparisons, including missing cells",
+        attenuation_definition="natural handoff delta minus post-common-launch handoff delta, paired within saved source state",
+        limitations=["categories condition on source trajectories", "normalization is a specified intervention, not a complete mediation analysis",
+                     "no solo-score equivalence claim", "sparse and missing category cells remain inconclusive"])
+
+
+def analyze_files(args: Any) -> None:
+    from .cli import write_json
+    from .launch_study import load_plan
+    _, config, _ = load_plan(args)
+    manifest = json.loads((args.run / "run.json").read_text())
+    records = args.run / "records.jsonl"
+    bank_dir = Path(manifest["bank_path"])
+    if (manifest["status"] != "complete" or manifest["records_sha256"] != file_hash(records)
+            or manifest["plan_sha256"] != file_hash(args.plan)
+            or manifest["bank_sha256"] != file_hash(bank_dir / "bank.jsonl")
+            or manifest["bank_manifest_sha256"] != file_hash(bank_dir / "bank-run.json")
+            or not manifest["copy_controls_passed"]):
+        raise ValueError("Incomplete, changed, or unplanned launch-state evaluation")
+    bank = [json.loads(line) for line in (bank_dir / "bank.jsonl").read_text().splitlines()]
+    starts: Dict[Tuple[str, str, str], Dict[str, Any]] = {}
+    digests: Dict[Tuple[str, str, str], Any] = {}
+    counts: Dict[Tuple[str, str, str], int] = defaultdict(int)
+    rewards: Dict[Tuple[str, str, str], float] = defaultdict(float)
+    pairs, excluded = [], set()
+    with records.open() as stream:
+        for line in stream:
+            row = json.loads(line)
+            if row["launch_plan_sha256"] != manifest["plan_sha256"] or row["checkpoint_hashes"] != manifest["checkpoint_hashes"]:
+                raise ValueError("Trace metadata differs from its frozen run")
+            if row["type"] == "excluded":
+                if row["case_id"] in excluded:
+                    raise ValueError("Repeated exclusion")
+                excluded.add(row["case_id"])
+                continue
+            key = (row["case_id"], row["stage"], row.get("branch", ""))
+            if row["type"] == "branch_start":
+                if key in starts:
+                    raise ValueError("Repeated continuation start")
+                starts[key] = row
+                digests[key] = hashlib.sha256()
+            elif row["type"] == "step":
+                if key not in starts or row["decision"] != starts[key]["decision"] + counts[key]:
+                    raise ValueError("Non-contiguous branch trace")
+                digests[key].update(json.dumps([row[k] for k in
+                    ("decision", "action", "reward", "lives", "frames", "done", "observation_sha256")]).encode())
+                counts[key] += 1
+                rewards[key] += row["reward"]
+            elif row["type"] == "paired":
+                branch_names = ("continue", "handoff", "copy") if row["copy_control"] else ("continue", "handoff")
+                reference = starts[(row["case_id"], row["stage"], "continue")]
+                for branch in branch_names:
+                    identity = (row["case_id"], row["stage"], branch)
+                    start = starts[identity]
+                    if (any(start[k] != reference[k] for k in
+                            ("native_state_sha256", "observation_sha256", "exploration_rng_sha256", "decision"))
+                            or digests[identity].hexdigest() != row["trace_sha256"][branch]):
+                        raise ValueError("Branch starting states or saved traces differ")
+                    if branch != "copy" and (counts[identity] != row[branch + "_decisions"] or rewards[identity] != row[branch + "_return"]):
+                        raise ValueError("Continuation rewards/lengths differ from traces")
+                if row["copy_control"] and row["trace_sha256"]["copy"] != row["trace_sha256"]["continue"]:
+                    raise ValueError("Copy control failed")
+                pairs.append(row)
+    expected_excluded = {r["case_id"] for r in bank if not r["eligible"] or r["context"] is None}
+    if excluded != expected_excluded:
+        raise ValueError("Excluded state coverage differs from bank")
+    result = launch_statistics(pairs, bank, config["analysis"])
+    result.update(provenance=dict(plan_sha256=manifest["plan_sha256"], records_sha256=manifest["records_sha256"],
+                  bank_sha256=manifest["bank_sha256"]), copy_controls=manifest["copy_controls"], copy_controls_passed=True)
+    args.output.mkdir(parents=True, exist_ok=False)
+    write_json(args.output / "launch-report.json", result)
+    write_tables(result["summary"], args.output)
+    for name, rows in (("paired.jsonl", pairs), ("bank.jsonl", bank)):
+        (args.output / name).write_text("".join(json.dumps(r, sort_keys=True) + "\n" for r in rows))
+    write_json(args.output / "analysis-settings.json", config["analysis"])
+    plot_results(result["summary"], args.output)
+    print(json.dumps({"output": str(args.output), "coverage": result["coverage"], "summary": result["summary"]}, indent=2))
+
+
+def plot_results(rows: Sequence[Dict[str, Any]], output: Path) -> None:
+    import os
+    os.environ.setdefault("MPLCONFIGDIR", str(output / ".matplotlib"))
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    fig, axes = plt.subplots(1, 2, figsize=(12, 5), constrained_layout=True)
+    for ax, source in zip(axes, ("seed0", "seed2")):
+        selected = [r for r in rows if r["source"] == source]
+        labels = []
+        for i, row in enumerate(selected):
+            labels.append(f"{row['category']} / {row['stage']} (n={row['episodes']})")
+            if row["mean_delta"] is not None:
+                ax.plot(row["mean_delta"], i, "o", color="gray" if row["small_or_missing"] else "tab:blue")
+                if row["family_ci_low"] is not None:
+                    ax.hlines(i, row["family_ci_low"], row["family_ci_high"], color="tab:blue")
+        ax.axvline(0, linestyle=":", color="black")
+        ax.set(yticks=range(len(labels)), yticklabels=labels, xlabel="Effect in Breakout points", title=source + " source states")
+        ax.invert_yaxis()
+    fig.suptitle("Controlled launch-context study: ten-comparison adjusted intervals")
+    for suffix in ("png", "pdf"):
+        fig.savefig(output / ("controlled-launch-effects." + suffix), dpi=180)
+    plt.close(fig)

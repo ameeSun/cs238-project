@@ -1,0 +1,72 @@
+{
+  "analysis": {
+    "alpha": 0.05,
+    "bootstrap_repetitions": 1000,
+    "bootstrap_seed": 2026,
+    "minimum_category_episodes": 10
+  },
+  "collection_max_seconds": 120,
+  "copy_controls_per_context": 3,
+  "evaluation_max_seconds": 300,
+  "experiment": {
+    "conditions": [
+      {
+        "agents": [
+          "seed0",
+          "seed2"
+        ],
+        "balanced": false,
+        "interval": 1000,
+        "kind": "paired",
+        "name": "source0"
+      },
+      {
+        "agents": [
+          "seed2",
+          "seed0"
+        ],
+        "balanced": false,
+        "interval": 1000,
+        "kind": "paired",
+        "name": "source2"
+      }
+    ],
+    "epsilon": 0.001,
+    "event_window": 10,
+    "game": "Breakout",
+    "horizon": 1000,
+    "max_frames": 108000,
+    "observation_stride": 0,
+    "seeds": [
+      {
+        "environment": 49010,
+        "exploration": 1049010,
+        "schedule": 2049010
+      },
+      {
+        "environment": 49011,
+        "exploration": 1049011,
+        "schedule": 2049011
+      },
+      {
+        "environment": 49012,
+        "exploration": 1049012,
+        "schedule": 2049012
+      }
+    ],
+    "split": "pilot",
+    "tau": 1000,
+    "trace": true
+  },
+  "launch_max_decisions": 8,
+  "motion_window": 8,
+  "notes": [
+    "bank collected completely before policy continuations",
+    "no score-equivalence claim",
+    "all ten comparison cells retained even when missing",
+    "common launch reward excluded from subsequent fixed-H return"
+  ],
+  "recent_window": 10,
+  "storage_budget_bytes": 268435456,
+  "waiting_window": 30
+}

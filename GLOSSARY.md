@@ -25,6 +25,12 @@ Episodes reserved for estimating performance after checkpoint selection and anal
 One policy action selection, advancing the game by up to four emulator frames under the modern evaluation protocol.
 _Avoid_: Frame when referring to a decision
 
+**Waiting-to-launch state**:
+A game state in which no ball is active and play is awaiting a serve. Visual stasis alone does not establish this state.
+
+**Launch-state normalization**:
+A common intervention that serves the ball before comparing controllers, so both continuations begin from the same post-launch evaluation state.
+
 **Handoff**:
 A change in which policy selects the next action in an ongoing game, preserving the shared observation history and episode timing.
 

@@ -384,6 +384,8 @@ def parser() -> argparse.ArgumentParser:
     state_reproduced.add_argument("--bundle", type=Path, required=True)
     from .frequency_cli import configure
     configure(commands)
+    from .launch_cli import configure as configure_launch
+    configure_launch(commands)
     return root
 
 
@@ -427,6 +429,9 @@ def main(argv: Optional[Sequence[str]] = None) -> None:
         elif args.command == "reproduce-handoff-states":
             from .state_analysis import reproduce_summary as reproduce_states
             print(json.dumps(reproduce_states(args.bundle), indent=2))
+        elif args.command.startswith("launch-"):
+            from .launch_cli import execute as execute_launch
+            execute_launch(args)
         elif args.command in {"frequency-grid", "analyze-frequency", "match-scores", "analyze-matched", "reproduce-frequency"}:
             from .frequency_cli import execute
             execute(args)

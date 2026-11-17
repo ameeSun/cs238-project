@@ -23,21 +23,31 @@ class LaunchWorkflowTests(unittest.TestCase):
             exp = Experiment("Breakout", "pilot", (EpisodeSeed(10, 20, 30),),
                 (Condition("source0", "paired", ("seed0", "seed2")), Condition("source2", "paired", ("seed2", "seed0"))), tau=3, horizon=4)
             settings = dict(alpha=.05, bootstrap_seed=2026, bootstrap_repetitions=200, minimum_category_episodes=10)
-            config = dict(experiment=asdict(exp), analysis=settings, copy_controls_per_context=1, launch_max_decisions=8)
+            config = dict(experiment=asdict(exp), analysis=settings, copy_controls_per_context=1, launch_max_decisions=8,
+                          recent_window=1, waiting_window=2, motion_window=2)
             config_file, manifest_file, validation_file = root / "config.json", root / "checkpoints.json", root / "validation.json"
             config_file.write_text(json.dumps(config))
-            manifest_file.write_text("{}")
-            validation_file.write_text("{}")
+            checkpoint_hashes = {"seed0": "A", "seed0-copy": "A", "seed2": "B", "seed2-copy": "B"}
+            manifest_file.write_text(json.dumps(dict(checkpoints=[dict(identity=name, game="Breakout", training_seed=i,
+                path="unused", sha256=checkpoint_hashes[name], source="fixture") for i, name in enumerate(("seed0", "seed2"))],
+                identical_policy_aliases={"seed0-copy": "seed0", "seed2-copy": "seed2"})))
+            environment, dependencies = {"game": "Breakout"}, dict(compatible=True, installed={}, python="fixture")
+            validation_file.write_text(json.dumps(dict(environment=environment, dependencies=dependencies)))
             plan_file = root / "plan.json"
             plan_file.write_text(json.dumps(dict(config_path=str(config_file), manifest_sha256=file_hash(manifest_file),
                 validation_sha256=file_hash(validation_file), files_sha256={str(config_file): file_hash(config_file)})))
             plan_hash = file_hash(plan_file)
-            bank = [dict(case_id=source, source=source, target=target, source_episode=source,
+            bank = [dict(case_id=source + "-10", source=source, target=target, source_episode=f"Breakout:launch:{source}:10:20",
                          eligible=True, context=category, decisions=3, seeds=asdict(exp.seeds[0]),
-                         native_state_sha256=source, observation_sha256=source)
+                         native_state_sha256=source, observation_sha256=source,
+                         recent_history=[dict(lives=5, reward=0, ball=dict(absent=source == "seed0", present=source == "seed2",
+                                         ram_x=i, ram_y=0 if source == "seed0" else 100)) for i in range(3)])
                     for source, target, category in (("seed0", "seed2", "waiting_launch"), ("seed2", "seed0", "active_no_recent_reward"))]
             (bank_dir / "bank.jsonl").write_text("".join(json.dumps(r) + "\n" for r in bank))
-            (bank_dir / "bank-run.json").write_text(json.dumps(dict(status="complete")))
+            (bank_dir / "bank-run.json").write_text(json.dumps(dict(status="complete", configuration=config,
+                environment=environment, dependencies=dependencies, plan_sha256=plan_hash,
+                bank_sha256=file_hash(bank_dir / "bank.jsonl"), checkpoint_manifest_sha256=file_hash(manifest_file),
+                completed_utc="2026-01-01T00:00:10Z")))
             records = []
             for state in bank:
                 for stage in (("natural", "standardized_launch") if state["context"] == "waiting_launch" else ("natural",)):
@@ -45,7 +55,7 @@ class LaunchWorkflowTests(unittest.TestCase):
                     start = 3 + len(actions)
                     context = dict(case_id=state["case_id"], source=state["source"], target=state["target"],
                         source_episode=state["source_episode"], seeds=state["seeds"], category=state["context"],
-                        stage=stage, launch_actions=actions, launch_plan_sha256=plan_hash, checkpoint_hashes={})
+                        stage=stage, launch_actions=actions, launch_plan_sha256=plan_hash, checkpoint_hashes=checkpoint_hashes)
                     totals, digests = {}, {}
                     for branch in ("continue", "handoff", "copy"):
                         native = state["source"] if stage == "natural" else "launched"
@@ -67,7 +77,8 @@ class LaunchWorkflowTests(unittest.TestCase):
                     records.append(dict(context, type="handoff", branch="copy", target=state["source"] + "-copy"))
             path = run_dir / "records.jsonl"
             metadata = dict(status="complete", copy_controls_passed=True, copy_controls=3,
-                plan_sha256=plan_hash, checkpoint_hashes={}, bank_path=str(bank_dir),
+                plan_sha256=plan_hash, checkpoint_hashes=checkpoint_hashes, bank_path=str(bank_dir),
+                configuration=config, environment=environment, dependencies=dependencies, started_utc="2026-01-01T00:00:11Z",
                 bank_sha256=file_hash(bank_dir / "bank.jsonl"), bank_manifest_sha256=file_hash(bank_dir / "bank-run.json"))
 
             def save():

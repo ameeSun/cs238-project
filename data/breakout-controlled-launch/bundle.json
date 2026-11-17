@@ -1,0 +1,10 @@
+{
+  "files_sha256": {
+    "analysis-settings.json": "0784eb49e40a293f5a36105149a7f0b04ce488bc1324430f06e3e0d913540252",
+    "bank-metadata.json": "23949b902c926cb83265d85b3954bb8986976e4b0f3e8721d84c7f99bca7cb72",
+    "bank.jsonl": "c65edd6d68121f59cf4b61bae89ac08f14fc7ea84643480fd5d01b0642539c88",
+    "evaluation-metadata.json": "d34310e28a4803cede2b9e01179726f01a92e1048d7255797173ef11813acae8",
+    "launch-report.json": "4787b36ac6df20a9ca488ac9a4925f87b6da6a9b1b51f8a22ef15ebd262caff2",
+    "paired.jsonl": "fed70663e1892bf95c02ed60f1cc2a202f8e34bdb07f041368baee5ca03ffbfc"
+  }
+}

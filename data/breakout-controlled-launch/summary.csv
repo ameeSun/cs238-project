@@ -1,0 +1,11 @@
+category,episodes,family_ci_high,family_ci_low,mean_delta,pointwise_ci_high,pointwise_ci_low,small_or_missing,source,stage,target
+waiting_launch,82,47.31707317073171,34.39021341463415,40.451219512195124,45.171036585365826,36.13384146341463,False,seed0,natural,seed2
+active_no_recent_reward,13,79.8467307692313,-50.847115384615385,18.23076923076923,61.61730769230752,-29.46153846153846,False,seed0,natural,seed2
+active_recent_reward,5,161.4,-171.2,-25.2,96.0,-144.2,True,seed0,natural,seed2
+waiting_launch,82,8.097591463414663,-17.536615853658535,-3.1951219512195124,5.146646341463388,-12.585365853658537,False,seed0,standardized_launch,seed2
+waiting_launch,82,58.93905487804881,30.54875,43.646341463414636,53.98810975609753,34.23170731707317,False,seed0,attenuation,seed2
+waiting_launch,1,,,0.0,,,True,seed2,natural,seed0
+active_no_recent_reward,53,23.056981132075826,-85.94344339622641,-32.9622641509434,5.3594339622640685,-70.9245283018868,False,seed2,natural,seed0
+active_recent_reward,40,55.650250000000234,-67.300375,-5.375,38.12562499999994,-48.6,False,seed2,natural,seed0
+waiting_launch,1,,,-98.0,,,True,seed2,standardized_launch,seed0
+waiting_launch,1,,,98.0,,,True,seed2,attenuation,seed0

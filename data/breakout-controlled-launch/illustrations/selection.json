@@ -1,0 +1,82 @@
+[
+  {
+    "ball": {
+      "absent": true,
+      "present": false,
+      "ram_present": false,
+      "ram_x": 0,
+      "ram_y": 0,
+      "visible": null,
+      "x": null,
+      "y": null
+    },
+    "case_id": "seed0-50000",
+    "decision": 1000,
+    "label": "waiting-before-launch",
+    "native_state_sha256": "b68f488cf80545e734d69eaee3fcd879877bb29f05192d6b9de587198f7cffaa",
+    "normalized": false,
+    "selection": "lowest case ID for the stated source/category, followed by the same state's common launch; no returns used",
+    "source": "seed0",
+    "source_category": "waiting_launch"
+  },
+  {
+    "ball": {
+      "absent": false,
+      "present": true,
+      "ram_present": true,
+      "ram_x": 120,
+      "ram_y": 120,
+      "visible": true,
+      "x": 71,
+      "y": 129
+    },
+    "case_id": "seed0-50000",
+    "decision": 1002,
+    "label": "waiting-after-common-launch",
+    "native_state_sha256": "0edb04441004b2d4929967a8f42cac5b3041110d182de5264f61d71fb9116b3d",
+    "normalized": true,
+    "selection": "lowest case ID for the stated source/category, followed by the same state's common launch; no returns used",
+    "source": "seed0",
+    "source_category": "waiting_launch"
+  },
+  {
+    "ball": {
+      "absent": false,
+      "present": true,
+      "ram_present": true,
+      "ram_x": 114,
+      "ram_y": 117,
+      "visible": true,
+      "x": 65,
+      "y": 126
+    },
+    "case_id": "seed2-50000",
+    "decision": 1000,
+    "label": "active-no-recent-reward",
+    "native_state_sha256": "241dbc02530bc3f5a6e5015dae8b1e09e7ca672f659a8857746f43d9ee163ba3",
+    "normalized": false,
+    "selection": "lowest case ID for the stated source/category, followed by the same state's common launch; no returns used",
+    "source": "seed2",
+    "source_category": "active_no_recent_reward"
+  },
+  {
+    "ball": {
+      "absent": false,
+      "present": true,
+      "ram_present": true,
+      "ram_x": 76,
+      "ram_y": 140,
+      "visible": true,
+      "x": 27,
+      "y": 149
+    },
+    "case_id": "seed2-50003",
+    "decision": 1000,
+    "label": "active-recent-reward",
+    "native_state_sha256": "39b0c96a9a143c349ce3345e684d862facb8d73a4e901413caa91dce205d8639",
+    "normalized": false,
+    "selection": "lowest case ID for the stated source/category, followed by the same state's common launch; no returns used",
+    "source": "seed2",
+    "source_category": "active_recent_reward"
+  }
+]

@@ -42,8 +42,12 @@ The final step-50000000 checkpoint from each of training seeds 0, 1, and 2 was r
 
 The immediate experiment is complete: 600 attempted directional comparisons, 590 eligible paired comparisons from 295 distinct source episodes, and all trace audits passed. Handoffs from seed 0 to seeds 1 and 2 improved returns under the six-comparison intervals; the four remaining negative point estimates had intervals including zero. The secondary average was +3.68 points (descriptive 95% interval −6.45 to +13.59), so an overall switching penalty is not established. See the [directional report](breakout-directional-report.md) and portable data bundle. This addresses a single finite-horizon handoff; it cannot establish the effect of repeated switching or isolate incompatibility from differences in general policy ability. Fixture outcomes are never reported as scientific game results.
 
-## Citation
+## Follow-up studies
+
+The [controlled launch-state experiment](breakout-controlled-launch-report.md) subsequently completed 200 fresh source attempts, 194 classified natural comparisons, and 83 common-launch comparisons. On 82 seed-0 waiting states, common launch reduced the handoff advantage by 43.65 points (ten-comparison-adjusted interval 30.55–58.94). The active-scoring disadvantage remained inconclusive. All 20 copy controls passed, all 45 Linux tests pass, and the compact bundle reproduces all numerical results. Report-ready exploratory and controlled-study LaTeX paragraphs are linked in that report.
 
 The subsequent [full-game switching and score-matching follow-up](breakout-followup-protocol.md) completed 1,000 calibration and 1,000 final episodes after its successful 28-episode pilot. None of the 12 adjusted full-game comparisons established a gain or loss. Solo-score equivalence was not established, so matched-policy handoffs were skipped. The later [exploratory state analysis](breakout-state-analysis.md) replayed 514,986 decisions and verified 3,372 logged greedy-action observations using the actual seed-0 and seed-2 checkpoints. It associates much of the seed-0 → seed-2 benefit with stationary zero-score behavior and different requested-FIRE behavior. These exploratory diagnostics do not replace the primary results or establish a confirmed mechanism.
+
+## Citation
 
 Pretrained agents and upstream evaluation components: Gogianu et al., Atari Agents (2022), `gogianu2022agents`. The repository-supplied bibliography entry is preserved verbatim in citation.bib.

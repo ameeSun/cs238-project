@@ -30,6 +30,8 @@ The [full-game and matching follow-up](docs/breakout-followup-protocol.md) compl
 
 The [action-disagreement and game-state analysis](docs/breakout-state-analysis.md) replays the existing checkpoints and traces. It finds substantial state-dependent disagreement and an exploratory association between seed-0 → seed-2 gains and escaping stationary zero-score behavior. The report includes state strata, requested-FIRE/reward diagnostics, figures, and a portable numerical-reproduction bundle.
 
+The subsequent [controlled launch-state study](docs/breakout-controlled-launch-report.md) is complete. On 82 fresh seed-0 waiting states, common launch normalization reduced the handoff advantage by 43.65 points (adjusted interval 30.55–58.94). The active-scoring disadvantage remains inconclusive. The report includes state-bank coverage, all ten prespecified comparisons, verification, and report-ready LaTeX.
+
 ## Prepared Linux runtime
 
 The local `atari-study` Colima profile runs an isolated Linux VM using 2 CPUs and 4 GiB RAM. Its Docker context is `colima-atari-study`; the default context is unchanged. The image `cs238-atari:modern` uses Linux/amd64 under existing Rosetta support and passes the dependency import checks, including OpenCV. Python is 3.9.25 and Torch is the 1.11.0 CPU build; this is compatible with the original version families, not a reproduction of the original Python patch level or CUDA build. See [the Linux compatibility report](docs/compatibility-linux.json).

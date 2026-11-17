@@ -4,10 +4,12 @@ import hashlib
 import json
 import math
 from collections import defaultdict
+from dataclasses import asdict
 from pathlib import Path
 from typing import Any, Dict, List, Sequence, Tuple
 
 from .analysis import clustered_mean_ci, write_tables
+from .config import load_checkpoints
 from .study import file_hash
 
 
@@ -79,19 +81,43 @@ def launch_statistics(pairs: Sequence[Dict[str, Any]], bank: Sequence[Dict[str, 
 
 def analyze_files(args: Any) -> None:
     from .cli import write_json
-    from .launch_study import load_plan
+    from .launch_study import load_plan, classify_context
     _, config, exp = load_plan(args)
     manifest = json.loads((args.run / "run.json").read_text())
     records = args.run / "records.jsonl"
     bank_dir = Path(manifest["bank_path"])
+    bank_metadata = json.loads((bank_dir / "bank-run.json").read_text())
+    validation = json.loads(args.validation.read_text())
+    entries = load_checkpoints(args.manifest)
+    expected_hashes = {name: entries[name].sha256 for name in ("seed0", "seed2", "seed0-copy", "seed2-copy")}
     if (manifest["status"] != "complete" or manifest["records_sha256"] != file_hash(records)
             or manifest["plan_sha256"] != file_hash(args.plan)
             or manifest["bank_sha256"] != file_hash(bank_dir / "bank.jsonl")
             or manifest["bank_manifest_sha256"] != file_hash(bank_dir / "bank-run.json")
             or not manifest["copy_controls_passed"]):
         raise ValueError("Incomplete, changed, or unplanned launch-state evaluation")
+    if (manifest["configuration"] != config or bank_metadata["configuration"] != config
+            or bank_metadata["status"] != "complete" or bank_metadata["plan_sha256"] != file_hash(args.plan)
+            or bank_metadata["bank_sha256"] != manifest["bank_sha256"]
+            or bank_metadata["checkpoint_manifest_sha256"] != file_hash(args.manifest)
+            or bank_metadata["completed_utc"] > manifest["started_utc"]
+            or manifest["checkpoint_hashes"] != expected_hashes
+            or any(m["environment"] != validation["environment"] for m in (manifest, bank_metadata))
+            or any(not m["dependencies"]["compatible"] or any(m["dependencies"][key] != validation["dependencies"][key]
+                for key in ("installed", "python")) for m in (manifest, bank_metadata))):
+        raise ValueError("Study identities, dependency environment, or bank-before-outcomes ordering differ from plan")
     bank = [json.loads(line) for line in (bank_dir / "bank.jsonl").read_text().splitlines()]
     states = {r["case_id"]: r for r in bank}
+    expected_states = {f"{c.agents[0]}-{s.environment}": (c.agents, asdict(s)) for c in exp.conditions for s in exp.seeds}
+    if len(states) != len(bank) or set(states) != set(expected_states):
+        raise ValueError("State bank does not cover the exact frozen source attempts")
+    for state in bank:
+        agents, seeds = expected_states[state["case_id"]]
+        if ((state["source"], state["target"]) != agents or state["seeds"] != seeds
+                or state["source_episode"] != f"Breakout:launch:{agents[0]}:{seeds['environment']}:{seeds['exploration']}"
+                or (state["eligible"] and (state["decisions"] != exp.tau or state["context"] != classify_context(
+                    state["recent_history"], config["recent_window"], config["waiting_window"], config["motion_window"])))):
+            raise ValueError("Source seeds, clock, or category differ from the frozen cohort")
     control_cases = set()
     seen_contexts: Dict[Tuple[str, str], int] = defaultdict(int)
     for state in bank:
@@ -221,20 +247,28 @@ def plot_results(rows: Sequence[Dict[str, Any]], output: Path) -> None:
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    fig, axes = plt.subplots(1, 2, figsize=(12, 5), constrained_layout=True)
+    fig, axes = plt.subplots(1, 2, figsize=(12, 5), constrained_layout=True, sharex=True)
     for ax, source in zip(axes, ("seed0", "seed2")):
         selected = [r for r in rows if r["source"] == source]
         labels = []
         for i, row in enumerate(selected):
-            labels.append(f"{row['category']} / {row['stage']} (n={row['episodes']})")
+            title = {"waiting_launch": "Waiting", "active_no_recent_reward": "Moving, no recent reward",
+                     "active_recent_reward": "Moving, recent reward"}[row["category"]]
+            if row["stage"] == "standardized_launch":
+                title += ": common launch"
+            elif row["stage"] == "attenuation":
+                title += ": reduction"
+            labels.append(f"{title} (n={row['episodes']})")
             if row["mean_delta"] is not None:
-                ax.plot(row["mean_delta"], i, "o", color="gray" if row["small_or_missing"] else "tab:blue")
+                color = "gray" if row["small_or_missing"] else "tab:blue"
+                ax.plot(row["mean_delta"], i, "o", color=color)
                 if row["family_ci_low"] is not None:
-                    ax.hlines(i, row["family_ci_low"], row["family_ci_high"], color="tab:blue")
+                    ax.hlines(i, row["family_ci_low"], row["family_ci_high"], color=color)
         ax.axvline(0, linestyle=":", color="black")
-        ax.set(yticks=range(len(labels)), yticklabels=labels, xlabel="Effect in Breakout points", title=source + " source states")
+        target = "seed2" if source == "seed0" else "seed0"
+        ax.set(yticks=range(len(labels)), yticklabels=labels, xlabel="Effect in Breakout points", title=source + " → " + target)
         ax.invert_yaxis()
-    fig.suptitle("Controlled launch-context study: ten-comparison adjusted intervals")
+    fig.suptitle("Controlled launch study: ten-comparison adjusted intervals\nGray: fewer than ten source states")
     for suffix in ("png", "pdf"):
         fig.savefig(output / ("controlled-launch-effects." + suffix), dpi=180)
     plt.close(fig)

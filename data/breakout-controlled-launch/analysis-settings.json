@@ -1,0 +1,6 @@
+{
+  "alpha": 0.05,
+  "bootstrap_repetitions": 20000,
+  "bootstrap_seed": 2026,
+  "minimum_category_episodes": 10
+}

@@ -1,0 +1,165 @@
+{
+  "checkpoints": {
+    "seed0": "728ecfcf0c41f9b2da289861af01fa80f28080ec7ca947ca71c448c4c8342ba9",
+    "seed2": "47ee766e4d701c1f7ca1de7dd1c99c9058b93b455df011e28c98b696e53e8cc4"
+  },
+  "dependencies": {
+    "all_installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "atari-policy-switching": "0.1.0",
+      "autocommand": "2.2.2",
+      "backports.tarfile": "1.2.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "click": "8.1.8",
+      "cloudpickle": "3.1.2",
+      "contourpy": "1.1.1",
+      "cycler": "0.12.1",
+      "fonttools": "4.60.2",
+      "gym": "0.23.1",
+      "gym-notices": "0.1.0",
+      "idna": "3.20",
+      "imageio": "2.34.2",
+      "imageio-ffmpeg": "0.6.0",
+      "importlib_metadata": "8.0.0",
+      "importlib_resources": "6.5.2",
+      "inflect": "7.3.1",
+      "jaraco.collections": "5.1.0",
+      "jaraco.context": "5.3.0",
+      "jaraco.functools": "4.0.1",
+      "jaraco.text": "3.12.1",
+      "kiwisolver": "1.4.7",
+      "librt": "0.16.0",
+      "matplotlib": "3.7.5",
+      "more-itertools": "10.3.0",
+      "mypy": "1.19.1",
+      "mypy_extensions": "1.1.0",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "packaging": "24.2",
+      "pathspec": "1.1.1",
+      "pillow": "11.3.0",
+      "pip": "25.2",
+      "platformdirs": "4.2.2",
+      "psutil": "7.2.2",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "3.0.0",
+      "requests": "2.32.5",
+      "setuptools": "79.0.1",
+      "six": "1.17.0",
+      "tomli": "2.0.1",
+      "torch": "1.11.0+cpu",
+      "tqdm": "4.70.1",
+      "typeguard": "4.3.0",
+      "typing_extensions": "4.12.2",
+      "tzdata": "2026.6",
+      "urllib3": "2.6.3",
+      "wheel": "0.45.1",
+      "zipp": "3.19.2"
+    },
+    "compatible": true,
+    "expected": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0"
+    },
+    "installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0+cpu"
+    },
+    "matches": {
+      "AutoROM": true,
+      "ale-py": true,
+      "gym": true,
+      "numpy": true,
+      "opencv-python": true,
+      "torch": true
+    },
+    "matches_original_versions": true,
+    "note": "Version equality alone does not verify ALE build, inference, or snapshot fidelity.",
+    "python": "3.9.25 (main, Oct 31 2025, 23:17:52) \n[GCC 12.2.0]",
+    "runtime_import_errors": {}
+  },
+  "elapsed_seconds": 391.88549000900093,
+  "eligible_handoffs": 196,
+  "environment": {
+    "action_mapping": {
+      "0": 0,
+      "1": 1,
+      "2": 3,
+      "3": 4
+    },
+    "action_repeat": 4,
+    "device": "cpu",
+    "game": "Breakout",
+    "history_length": 4,
+    "max_frames": 108000,
+    "reward_clipping": false,
+    "rom_name": "breakout.bin",
+    "rom_sha256": "376323f051c3c373c887fd83abead39d87d844ff283d435f4addbfc1710c6fd5",
+    "sticky_action_probability": 0.25,
+    "upstream_revision": "263f877a3a77b37481af657415e53fa694035726"
+  },
+  "input_records_sha256": {
+    "calibration": "1ebf8085a35984f3b7856041531ff170cc1510c83f04b0cfebf71de838b88f81",
+    "directional": "6f9c7d31fbb465db985c85f59a6bbd90b5fd8259e6c721fc2286e60c4ebd0308"
+  },
+  "interval_scope": "pointwise exploratory; many correlated subgroups; no multiplicity adjustment",
+  "limitation": "action disagreement and subgroup effects depend on the source-state distribution and do not establish a mechanism",
+  "project": {
+    "diff_sha256": "b6df562a316198f1be4c502e4747e42de4f007b8e0d22f23e184c4674f64220d",
+    "dirty": true,
+    "revision": "18714e2e5109640e2d371236991ad8815f142281"
+  },
+  "replayed_decisions": 514986,
+  "role": "exploratory",
+  "settings": {
+    "agents": [
+      "seed0",
+      "seed2"
+    ],
+    "alpha": 0.05,
+    "analysis_role": "exploratory, designed after primary outcomes were observed",
+    "bootstrap_repetitions": 5000,
+    "bootstrap_seed": 2026,
+    "immediate_window": 10,
+    "interval_scope": "pointwise exploratory; no confirmatory subgroup claims",
+    "minimum_subgroup_episodes": 10,
+    "prefix_observation_stride": 100,
+    "prefix_reward_boundaries": [
+      25,
+      50,
+      100
+    ],
+    "recent_window": 100,
+    "reward_drought_boundaries": [
+      10,
+      100
+    ],
+    "sampling": "greedy actions on identical shared four-frame observations; separate source policies and cohorts; no post-handoff stratification",
+    "state_features": [
+      "lives",
+      "prefix_reward",
+      "recent_reward",
+      "recent_life_loss",
+      "reward_drought",
+      "greedy_agreement",
+      "stack_static"
+    ]
+  },
+  "settings_sha256": "f71e26a9791b7187aa1e958766dc334477f31eb8407ed10723bfc0f8d453ec3e",
+  "status": "complete",
+  "verified_episodes": {
+    "handoff": 200,
+    "solo-calibration": 50
+  },
+  "verified_logged_greedy_observations": 3372
+}

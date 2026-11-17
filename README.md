@@ -26,7 +26,9 @@ python3 -m switching reproduce-directional --bundle data/breakout-directional
 
 ## Full-game follow-up
 
-The next experiment is implemented in [the full-game and matching follow-up](docs/breakout-followup-protocol.md), including a completed 28-episode real-ALE pilot, frozen periodic-switching configuration, prospective solo equivalence check, and conditional matched-policy handoffs. The large follow-up collection has not started. Run the staged workflow with `bash scripts/run-followup.sh`.
+The [full-game and matching follow-up](docs/breakout-followup-protocol.md) completed 1,000 calibration and 1,000 final episodes. None of the 12 adjusted full-game comparisons established a gain or loss. Solo-score equivalence was not established, so the conditional matched-policy handoffs were skipped.
+
+The [action-disagreement and game-state analysis](docs/breakout-state-analysis.md) replays the existing checkpoints and traces. It finds substantial state-dependent disagreement and an exploratory association between seed-0 → seed-2 gains and escaping stationary zero-score behavior. The report includes state strata, requested-FIRE/reward diagnostics, figures, and a portable numerical-reproduction bundle.
 
 ## Prepared Linux runtime
 

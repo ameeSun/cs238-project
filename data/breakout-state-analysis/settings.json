@@ -1,0 +1,34 @@
+{
+  "agents": [
+    "seed0",
+    "seed2"
+  ],
+  "alpha": 0.05,
+  "analysis_role": "exploratory, designed after primary outcomes were observed",
+  "bootstrap_repetitions": 5000,
+  "bootstrap_seed": 2026,
+  "immediate_window": 10,
+  "interval_scope": "pointwise exploratory; no confirmatory subgroup claims",
+  "minimum_subgroup_episodes": 10,
+  "prefix_observation_stride": 100,
+  "prefix_reward_boundaries": [
+    25,
+    50,
+    100
+  ],
+  "recent_window": 100,
+  "reward_drought_boundaries": [
+    10,
+    100
+  ],
+  "sampling": "greedy actions on identical shared four-frame observations; separate source policies and cohorts; no post-handoff stratification",
+  "state_features": [
+    "lives",
+    "prefix_reward",
+    "recent_reward",
+    "recent_life_loss",
+    "reward_drought",
+    "greedy_agreement",
+    "stack_static"
+  ]
+}

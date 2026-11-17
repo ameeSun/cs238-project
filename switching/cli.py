@@ -368,6 +368,20 @@ def parser() -> argparse.ArgumentParser:
     directional.add_argument("--plots", action="store_true")
     reproduced = commands.add_parser("reproduce-directional")
     reproduced.add_argument("--bundle", type=Path, required=True)
+    states = commands.add_parser("analyze-handoff-states")
+    for name, default in (("directional-run", "results/breakout-directional-v2"),
+                          ("directional-config", "configs/breakout-directional-v2.json"),
+                          ("directional-plan", "configs/breakout-directional-plan-v2.json"),
+                          ("calibration-run", "results/breakout-calibration"),
+                          ("manifest", "configs/checkpoints.json"),
+                          ("validation", "docs/breakout-validation-replay.json"),
+                          ("upstream", "third_party/atari-agents"),
+                          ("settings", "configs/breakout-state-analysis.json")):
+        states.add_argument("--" + name, type=Path, default=Path(default))
+    states.add_argument("--output", type=Path, required=True)
+    states.add_argument("--max-seconds", type=float, default=1800)
+    state_reproduced = commands.add_parser("reproduce-handoff-states")
+    state_reproduced.add_argument("--bundle", type=Path, required=True)
     from .frequency_cli import configure
     configure(commands)
     return root
@@ -407,6 +421,12 @@ def main(argv: Optional[Sequence[str]] = None) -> None:
         elif args.command == "reproduce-directional":
             from .directional import reproduce_summary
             print(json.dumps(reproduce_summary(args.bundle), indent=2))
+        elif args.command == "analyze-handoff-states":
+            from .state_analysis import run_analysis
+            run_analysis(args)
+        elif args.command == "reproduce-handoff-states":
+            from .state_analysis import reproduce_summary as reproduce_states
+            print(json.dumps(reproduce_states(args.bundle), indent=2))
         elif args.command in {"frequency-grid", "analyze-frequency", "match-scores", "analyze-matched", "reproduce-frequency"}:
             from .frequency_cli import execute
             execute(args)

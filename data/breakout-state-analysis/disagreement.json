@@ -1,0 +1,278 @@
+[
+  {
+    "action_names": [
+      "NOOP",
+      "FIRE",
+      "RIGHT",
+      "LEFT"
+    ],
+    "ci_high": 0.98,
+    "ci_low": 0.88,
+    "cohort": "handoff",
+    "confusion_columns": "seed2",
+    "confusion_counts": [
+      [
+        4,
+        1,
+        1,
+        7
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        79
+      ],
+      [
+        1,
+        2,
+        0,
+        3
+      ]
+    ],
+    "confusion_rows": "seed0",
+    "disagreement_rate": 0.93,
+    "episodes": 100,
+    "equal_episode_ci_high": 0.98,
+    "equal_episode_ci_low": 0.88,
+    "equal_episode_rate": 0.93,
+    "samples": 100,
+    "source": "seed0"
+  },
+  {
+    "action_names": [
+      "NOOP",
+      "FIRE",
+      "RIGHT",
+      "LEFT"
+    ],
+    "ci_high": 0.6041666666666666,
+    "ci_low": 0.3958333333333333,
+    "cohort": "handoff",
+    "confusion_columns": "seed2",
+    "confusion_counts": [
+      [
+        27,
+        5,
+        4,
+        12
+      ],
+      [
+        2,
+        2,
+        0,
+        2
+      ],
+      [
+        7,
+        0,
+        11,
+        6
+      ],
+      [
+        7,
+        2,
+        1,
+        8
+      ]
+    ],
+    "confusion_rows": "seed0",
+    "disagreement_rate": 0.5,
+    "episodes": 96,
+    "equal_episode_ci_high": 0.6041666666666666,
+    "equal_episode_ci_low": 0.3958333333333333,
+    "equal_episode_rate": 0.5,
+    "samples": 96,
+    "source": "seed2"
+  },
+  {
+    "action_names": [
+      "NOOP",
+      "FIRE",
+      "RIGHT",
+      "LEFT"
+    ],
+    "ci_high": 0.976,
+    "ci_low": 0.934,
+    "cohort": "handoff-prefix",
+    "confusion_columns": "seed2",
+    "confusion_counts": [
+      [
+        33,
+        22,
+        4,
+        39
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        1,
+        6,
+        760
+      ],
+      [
+        9,
+        10,
+        101,
+        5
+      ]
+    ],
+    "confusion_rows": "seed0",
+    "disagreement_rate": 0.956,
+    "episodes": 100,
+    "equal_episode_ci_high": 0.976,
+    "equal_episode_ci_low": 0.934,
+    "equal_episode_rate": 0.956,
+    "samples": 1000,
+    "source": "seed0"
+  },
+  {
+    "action_names": [
+      "NOOP",
+      "FIRE",
+      "RIGHT",
+      "LEFT"
+    ],
+    "ci_high": 0.6032064128256514,
+    "ci_low": 0.5491967871485943,
+    "cohort": "handoff-prefix",
+    "confusion_columns": "seed2",
+    "confusion_counts": [
+      [
+        281,
+        88,
+        27,
+        78
+      ],
+      [
+        6,
+        3,
+        1,
+        3
+      ],
+      [
+        70,
+        28,
+        53,
+        20
+      ],
+      [
+        102,
+        43,
+        109,
+        85
+      ]
+    ],
+    "confusion_rows": "seed0",
+    "disagreement_rate": 0.5767301905717152,
+    "episodes": 100,
+    "equal_episode_ci_high": 0.6028916666666666,
+    "equal_episode_ci_low": 0.5488861111111111,
+    "equal_episode_rate": 0.5764444444444444,
+    "samples": 997,
+    "source": "seed2"
+  },
+  {
+    "action_names": [
+      "NOOP",
+      "FIRE",
+      "RIGHT",
+      "LEFT"
+    ],
+    "ci_high": 0.9122988928407813,
+    "ci_low": 0.8178305561481715,
+    "cohort": "solo-calibration",
+    "confusion_columns": "seed2",
+    "confusion_counts": [
+      [
+        154,
+        289,
+        8,
+        366
+      ],
+      [
+        12,
+        16,
+        1,
+        28
+      ],
+      [
+        77,
+        42,
+        20,
+        1162
+      ],
+      [
+        175,
+        63,
+        136,
+        148
+      ]
+    ],
+    "confusion_rows": "seed0",
+    "disagreement_rate": 0.8746755654430849,
+    "episodes": 25,
+    "equal_episode_ci_high": 0.8712343648484897,
+    "equal_episode_ci_low": 0.7647489170968115,
+    "equal_episode_rate": 0.821634126356512,
+    "samples": 2697,
+    "source": "seed0"
+  },
+  {
+    "action_names": [
+      "NOOP",
+      "FIRE",
+      "RIGHT",
+      "LEFT"
+    ],
+    "ci_high": 0.6291409331051417,
+    "ci_low": 0.42749203122614143,
+    "cohort": "solo-calibration",
+    "confusion_columns": "seed2",
+    "confusion_counts": [
+      [
+        85,
+        49,
+        9,
+        31
+      ],
+      [
+        7,
+        4,
+        0,
+        6
+      ],
+      [
+        31,
+        5,
+        28,
+        31
+      ],
+      [
+        46,
+        12,
+        30,
+        105
+      ]
+    ],
+    "confusion_rows": "seed0",
+    "disagreement_rate": 0.5365344467640919,
+    "episodes": 25,
+    "equal_episode_ci_high": 0.6245941627764783,
+    "equal_episode_ci_low": 0.5156108902492417,
+    "equal_episode_rate": 0.5735598975772457,
+    "samples": 479,
+    "source": "seed2"
+  }
+]

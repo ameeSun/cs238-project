@@ -44,6 +44,6 @@ The immediate experiment is complete: 600 attempted directional comparisons, 590
 
 ## Citation
 
-The subsequent [full-game switching and score-matching follow-up](breakout-followup-protocol.md) is implemented and pilot-validated: 28 full episodes, eight exact copy controls, and a fixed prospective protocol. Its larger calibration and final collection have not started. The current code passes 36 Linux tests and typechecking. This does not change the completed directional study's findings above.
+The subsequent [full-game switching and score-matching follow-up](breakout-followup-protocol.md) completed 1,000 calibration and 1,000 final episodes after its successful 28-episode pilot. None of the 12 adjusted full-game comparisons established a gain or loss. Solo-score equivalence was not established, so matched-policy handoffs were skipped. The later [exploratory state analysis](breakout-state-analysis.md) replayed 514,986 decisions and verified 3,372 logged greedy-action observations using the actual seed-0 and seed-2 checkpoints. It associates much of the seed-0 → seed-2 benefit with stationary zero-score behavior and different requested-FIRE behavior. These exploratory diagnostics do not replace the primary results or establish a confirmed mechanism.
 
 Pretrained agents and upstream evaluation components: Gogianu et al., Atari Agents (2022), `gogianu2022agents`. The repository-supplied bibliography entry is preserved verbatim in citation.bib.

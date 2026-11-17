@@ -1,0 +1,48 @@
+[
+  {
+    "episode_id": "paired-seed0-seed2:30001:0",
+    "features": {
+      "greedy_actions": {
+        "seed0": 2,
+        "seed2": 3
+      },
+      "greedy_agreement": "disagree",
+      "lives": "5",
+      "lives_lost": 0,
+      "prefix_reward": "0-24",
+      "prefix_reward_value": 0.0,
+      "recent_life_loss": "no",
+      "recent_reward": "zero",
+      "reward_drought": "100+",
+      "reward_drought_value": 1000,
+      "stack_motion_mae": 0.0,
+      "stack_static": "yes"
+    },
+    "filename": "seed0-static.png",
+    "label": "seed0-static",
+    "selection": "first episode ID satisfying the stated pre-handoff feature filter; no delta used"
+  },
+  {
+    "episode_id": "paired-seed2-seed0:30005:0",
+    "features": {
+      "greedy_actions": {
+        "seed0": 2,
+        "seed2": 2
+      },
+      "greedy_agreement": "agree",
+      "lives": "4",
+      "lives_lost": 1,
+      "prefix_reward": "50-99",
+      "prefix_reward_value": 54.0,
+      "recent_life_loss": "no",
+      "recent_reward": "positive",
+      "reward_drought": "0-9",
+      "reward_drought_value": 4,
+      "stack_motion_mae": 0.1665249466896057,
+      "stack_static": "no"
+    },
+    "filename": "seed2-recent-reward.png",
+    "label": "seed2-recent-reward",
+    "selection": "first episode ID satisfying the stated pre-handoff feature filter; no delta used"
+  }
+]

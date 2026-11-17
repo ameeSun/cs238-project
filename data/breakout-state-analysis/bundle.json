@@ -1,0 +1,12 @@
+{
+  "files_sha256": {
+    "action-samples.jsonl": "8c252b3c7bee28de1ecf2fcddebdc5fb413837d4bf76c50fac631029d701aee7",
+    "branch-behavior.json": "992e5eb93e10cb771b4b38f878b427a1019b0fa109f95a9b7002391a4263a04d",
+    "branch-events.jsonl": "ae81ccde6dbbd4495fe52b5614999cb1ceee8ed3448b2a825f4f1b26a1670a95",
+    "disagreement.json": "8c1cb1de613718cd7f41ea89417ff8ef99b331d21d303279913b1ec54266809b",
+    "handoff-cases.jsonl": "9de5196aa28bb8454c42278d2263438ed57f7000d02ee5aad12b9e00d04bad55",
+    "run.json": "7f9adf8638ba1ee28c231cf893ab1cf2dcde7ff625eb31aeb7eb3baa5512e064",
+    "settings.json": "4d889ce9532bf89d981d7a15cc58d67b1fd253d889212a9ac768ce28a1761f07",
+    "summary.json": "97ec5f4fe17081f05fce85fdd51297c52b64156600f4cb7e8bb91af595fdc116"
+  }
+}

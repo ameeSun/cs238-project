@@ -48,3 +48,5 @@ bash scripts/linux.sh launch-study --plan configs/breakout-launch-plan.json \
 ```
 
 This first collects and freezes the bank, then evaluates both policies, runs launch normalization/copy controls, and audits the resulting tables and figure. Use new output directories. ROMs, checkpoint binaries, and emulator state files remain excluded from Git; portable bank metadata and paired outcomes permit numerical reanalysis. Cite pretrained policies using the supplied `gogianu2022agents` bibliography entry.
+
+Numerical reproduction from the exported compact bundle uses `python3 -m switching launch-reproduce --bundle data/breakout-controlled-launch`. It verifies file hashes and recomputes all ten comparisons and within-state attenuation estimates. It does not repeat the original emulator and full-trace audit. The saved emulator recipes remain available locally under the bank's `snapshots/` directory for full environment replay.

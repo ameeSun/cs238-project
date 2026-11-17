@@ -80,7 +80,7 @@ def launch_statistics(pairs: Sequence[Dict[str, Any]], bank: Sequence[Dict[str, 
 def analyze_files(args: Any) -> None:
     from .cli import write_json
     from .launch_study import load_plan
-    _, config, _ = load_plan(args)
+    _, config, exp = load_plan(args)
     manifest = json.loads((args.run / "run.json").read_text())
     records = args.run / "records.jsonl"
     bank_dir = Path(manifest["bank_path"])
@@ -91,35 +91,71 @@ def analyze_files(args: Any) -> None:
             or not manifest["copy_controls_passed"]):
         raise ValueError("Incomplete, changed, or unplanned launch-state evaluation")
     bank = [json.loads(line) for line in (bank_dir / "bank.jsonl").read_text().splitlines()]
+    states = {r["case_id"]: r for r in bank}
+    control_cases = set()
+    seen_contexts: Dict[Tuple[str, str], int] = defaultdict(int)
+    for state in bank:
+        if state["eligible"] and state["context"] in CATEGORIES:
+            context = (state["source"], state["context"])
+            if seen_contexts[context] < config["copy_controls_per_context"]:
+                control_cases.add(state["case_id"])
+            seen_contexts[context] += 1
     starts: Dict[Tuple[str, str, str], Dict[str, Any]] = {}
     digests: Dict[Tuple[str, str, str], Any] = {}
     counts: Dict[Tuple[str, str, str], int] = defaultdict(int)
     rewards: Dict[Tuple[str, str, str], float] = defaultdict(float)
+    last_done: Dict[Tuple[str, str, str], bool] = {}
     pairs, excluded = [], set()
     with records.open() as stream:
         for line in stream:
             row = json.loads(line)
             if row["launch_plan_sha256"] != manifest["plan_sha256"] or row["checkpoint_hashes"] != manifest["checkpoint_hashes"]:
                 raise ValueError("Trace metadata differs from its frozen run")
+            state = states.get(row["case_id"])
+            if state is None or any(row[k] != state[k] for k in ("source", "source_episode", "seeds")):
+                raise ValueError("Trace source identity differs from frozen bank")
+            expected_target = state["source"] + "-copy" if row["type"] == "handoff" and row.get("branch") == "copy" else state["target"]
+            if row["target"] != expected_target:
+                raise ValueError("Handoff event or continuation receiver differs from bank")
             if row["type"] == "excluded":
                 if row["case_id"] in excluded:
                     raise ValueError("Repeated exclusion")
                 excluded.add(row["case_id"])
                 continue
+            if row["category"] != state["context"] or row["stage"] not in (
+                    ("natural", "standardized_launch") if state["context"] == "waiting_launch" else ("natural",)):
+                raise ValueError("Trace category or intervention differs from frozen bank")
+            actions = row["launch_actions"]
+            if ((row["stage"] == "natural" and actions) or (row["stage"] == "standardized_launch"
+                    and (not actions or len(actions) > config["launch_max_decisions"] or any(a != 1 for a in actions)))):
+                raise ValueError("Invalid common launch action sequence")
             key = (row["case_id"], row["stage"], row.get("branch", ""))
             if row["type"] == "branch_start":
                 if key in starts:
                     raise ValueError("Repeated continuation start")
                 starts[key] = row
                 digests[key] = hashlib.sha256()
+                if row["decision"] != state["decisions"] + len(actions):
+                    raise ValueError("Handoff clock changed or launch duration was omitted")
+                if row["stage"] == "natural" and any(row[k] != state[k] for k in ("native_state_sha256", "observation_sha256")):
+                    raise ValueError("Natural continuation changed the bank state")
+                if row["stage"] == "standardized_launch" and not row["ball"]["present"]:
+                    raise ValueError("Common launch did not produce an active ball")
             elif row["type"] == "step":
-                if key not in starts or row["decision"] != starts[key]["decision"] + counts[key]:
+                if (key not in starts or row["decision"] != starts[key]["decision"] + counts[key]
+                        or last_done.get(key, False)):
                     raise ValueError("Non-contiguous branch trace")
+                controller = {"continue": row["source"], "handoff": row["target"], "copy": row["source"] + "-copy"}.get(row["branch"])
+                if row["controller"] != controller:
+                    raise ValueError("Wrong continuation policy identity")
                 digests[key].update(json.dumps([row[k] for k in
                     ("decision", "action", "reward", "lives", "frames", "done", "observation_sha256")]).encode())
                 counts[key] += 1
                 rewards[key] += row["reward"]
+                last_done[key] = row["done"]
             elif row["type"] == "paired":
+                if row["copy_control"] != (row["case_id"] in control_cases):
+                    raise ValueError("Copy-control assignment differs from frozen rule")
                 branch_names = ("continue", "handoff", "copy") if row["copy_control"] else ("continue", "handoff")
                 reference = starts[(row["case_id"], row["stage"], "continue")]
                 for branch in branch_names:
@@ -131,23 +167,52 @@ def analyze_files(args: Any) -> None:
                         raise ValueError("Branch starting states or saved traces differ")
                     if branch != "copy" and (counts[identity] != row[branch + "_decisions"] or rewards[identity] != row[branch + "_return"]):
                         raise ValueError("Continuation rewards/lengths differ from traces")
+                    if counts[identity] > exp.horizon or (counts[identity] < exp.horizon and not last_done[identity]):
+                        raise ValueError("Continuation did not complete its horizon or terminate")
                 if row["copy_control"] and row["trace_sha256"]["copy"] != row["trace_sha256"]["continue"]:
                     raise ValueError("Copy control failed")
                 pairs.append(row)
     expected_excluded = {r["case_id"] for r in bank if not r["eligible"] or r["context"] is None}
     if excluded != expected_excluded:
         raise ValueError("Excluded state coverage differs from bank")
+    expected_starts = {(r["case_id"], r["stage"], branch) for r in pairs
+                       for branch in (("continue", "handoff", "copy") if r["copy_control"] else ("continue", "handoff"))}
+    if set(starts) != expected_starts or sum(r["copy_control"] for r in pairs) != manifest["copy_controls"]:
+        raise ValueError("Orphan branches or incomplete copy-control evidence")
     result = launch_statistics(pairs, bank, config["analysis"])
     result.update(provenance=dict(plan_sha256=manifest["plan_sha256"], records_sha256=manifest["records_sha256"],
-                  bank_sha256=manifest["bank_sha256"]), copy_controls=manifest["copy_controls"], copy_controls_passed=True)
+                  bank_sha256=manifest["bank_sha256"]), copy_controls=manifest["copy_controls"], copy_controls_passed=True,
+                  inference_role="pilot diagnostics only" if exp.split == "pilot" else "prospectively specified fresh-episode comparisons")
     args.output.mkdir(parents=True, exist_ok=False)
     write_json(args.output / "launch-report.json", result)
     write_tables(result["summary"], args.output)
     for name, rows in (("paired.jsonl", pairs), ("bank.jsonl", bank)):
         (args.output / name).write_text("".join(json.dumps(r, sort_keys=True) + "\n" for r in rows))
     write_json(args.output / "analysis-settings.json", config["analysis"])
+    write_json(args.output / "evaluation-metadata.json", manifest)
+    write_json(args.output / "bank-metadata.json", json.loads((bank_dir / "bank-run.json").read_text()))
+    names = ("launch-report.json", "paired.jsonl", "bank.jsonl", "analysis-settings.json", "evaluation-metadata.json", "bank-metadata.json")
+    write_json(args.output / "bundle.json", {"files_sha256": {name: file_hash(args.output / name) for name in names}})
     plot_results(result["summary"], args.output)
     print(json.dumps({"output": str(args.output), "coverage": result["coverage"], "summary": result["summary"]}, indent=2))
+
+
+def reproduce_bundle(directory: Path) -> Dict[str, Any]:
+    names = {"launch-report.json", "paired.jsonl", "bank.jsonl", "analysis-settings.json", "evaluation-metadata.json", "bank-metadata.json"}
+    bundle = json.loads((directory / "bundle.json").read_text())
+    if set(bundle["files_sha256"]) != names:
+        raise ValueError("Incomplete controlled-launch summary bundle")
+    for name, expected in bundle["files_sha256"].items():
+        if file_hash(directory / name) != expected:
+            raise ValueError("Controlled-launch bundle changed: " + name)
+    pairs = [json.loads(line) for line in (directory / "paired.jsonl").read_text().splitlines()]
+    bank = [json.loads(line) for line in (directory / "bank.jsonl").read_text().splitlines()]
+    result = launch_statistics(pairs, bank, json.loads((directory / "analysis-settings.json").read_text()))
+    saved = json.loads((directory / "launch-report.json").read_text())
+    if any(result[key] != saved[key] for key in result):
+        raise ValueError("Recomputed launch-state statistics differ")
+    return dict(numerical_reproduction="passed", comparisons=result["family_size"],
+                caveat="Summary reproduction does not repeat emulator replay or the full trace audit")
 
 
 def plot_results(rows: Sequence[Dict[str, Any]], output: Path) -> None:

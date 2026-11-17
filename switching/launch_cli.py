@@ -27,6 +27,8 @@ def configure(commands: Any) -> None:
             parser.add_argument("--bank", type=Path, required=True)
         if name == "launch-analyze":
             parser.add_argument("--run", type=Path, required=True)
+    reproduced = commands.add_parser("launch-reproduce")
+    reproduced.add_argument("--bundle", type=Path, required=True)
 
 
 def freeze(args: argparse.Namespace) -> None:
@@ -67,7 +69,10 @@ def freeze(args: argparse.Namespace) -> None:
 
 
 def execute(args: argparse.Namespace) -> None:
-    if args.command == "launch-study":
+    if args.command == "launch-reproduce":
+        from .launch_analysis import reproduce_bundle
+        print(json.dumps(reproduce_bundle(args.bundle), indent=2))
+    elif args.command == "launch-study":
         from .cli import write_json
         from .launch_study import collect_bank, evaluate_bank
         from .launch_analysis import analyze_files

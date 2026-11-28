@@ -1,0 +1,172 @@
+[
+  {
+    "id": "sac_a",
+    "repo_url": "https://huggingface.co/qgallouedec/sac-Pendulum-v1-3420645740",
+    "revision": "c1e97b990bf6145abc5ba9397e2915d30813ff55",
+    "algorithm": "SAC",
+    "env_id": "Pendulum-v1",
+    "files_sha256": {
+      "README.md": "8fe3d99c840cc794edd5d5c81d7e1593989e5d2e91375aaf7ff267d5d188ff7b",
+      "args.yml": "3c09a608f8b6b5058d060c1c4a9d952ff364303f7e62e5dc25c0d86d297f8dfb",
+      "config.yml": "9d80fd5f45537aceeb16c85b3fb4c34905d6cb321b04614ef0c294dda2e4360e",
+      "env_kwargs.yml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "results.json": "43bdab82dfb77bb55631369a18398baeb8d7fadadc6577f7420ac5c7e42e8ea5",
+      "sac-Pendulum-v1.zip": "f94b87213be1d963273ba882478db96e94cc39525c152aff58cbbb74d9281cb9",
+      "sac-Pendulum-v1/system_info.txt": "809cd4ce1d7d44841f4ebac4a3b0bbed074be02c7a0c01a87588ee66cb4ac41f",
+      "sac-Pendulum-v1/_stable_baselines3_version": "5315ce4e38be6fed2386851cbcd5e29736bf9a6c77623392e935da2be1934e3c"
+    },
+    "policy_pth_sha256": "f21da632103d9f4920729f1af96e5821da1f70c5ceb1bcbe0a7c42e870672fd5",
+    "training_seed_in_args": "3420645740",
+    "seed_in_saved_model": 0,
+    "saved_num_timesteps": 20000,
+    "training_budget": "20000",
+    "policy": "MlpPolicy",
+    "policy_kwargs": "{'use_sde': False}",
+    "training_wrappers": "unknown; RL Zoo dummy vector environment noted in args",
+    "normalization": "model card says normalize=False; no saved VecNormalize statistics",
+    "action_scaling": "SB3 policy output rescaled to action-space bounds [-2, 2]; Pendulum clips to [-2, 2]",
+    "training_system_info": "- OS: Linux-5.19.0-32-generic-x86_64-with-glibc2.35 # 33~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Mon Jan 30 17:03:34 UTC 2\n- Python: 3.9.12\n- Stable-Baselines3: 1.8.0a6\n- PyTorch: 1.13.1+cu117\n- GPU Enabled: True\n- Numpy: 1.24.1\n- Gym: 0.21.0\n",
+    "missing_metadata": [
+      "complete training wrapper stack",
+      "evaluation seed set"
+    ],
+    "seed_discrepancy": "args seed and saved model seed disagree",
+    "actor_architecture": "MLP 3-256-256, ReLU; SAC actor heads"
+  },
+  {
+    "id": "sac_b",
+    "repo_url": "https://huggingface.co/qgallouedec/sac-Pendulum-v1-1194698695",
+    "revision": "823bde609e7386ed8d2726fefb62dde7b9b04706",
+    "algorithm": "SAC",
+    "env_id": "Pendulum-v1",
+    "files_sha256": {
+      "README.md": "d0ca9643403192fa8e76833e39465b0252489dc9b884ba07cdde8e9f7b44f183",
+      "args.yml": "d051137d3f4973da633b3f9e41431f024c8b96015ea9ac73712001485f8fa4cf",
+      "config.yml": "9d80fd5f45537aceeb16c85b3fb4c34905d6cb321b04614ef0c294dda2e4360e",
+      "env_kwargs.yml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "results.json": "6d7e0e299280e34639722a4842848244bb92a7ee24337e46f626ea37f6f4721d",
+      "sac-Pendulum-v1.zip": "3d4f7bb8adea69f2ac2e9541268b8bb166bbd206d9e30b0eb87ee07bb55864e0",
+      "sac-Pendulum-v1/system_info.txt": "809cd4ce1d7d44841f4ebac4a3b0bbed074be02c7a0c01a87588ee66cb4ac41f",
+      "sac-Pendulum-v1/_stable_baselines3_version": "5315ce4e38be6fed2386851cbcd5e29736bf9a6c77623392e935da2be1934e3c"
+    },
+    "policy_pth_sha256": "f2684372c303920120763207dd0c4c49adf49e43a3b2889c30ddafb6a8f37283",
+    "training_seed_in_args": "1194698695",
+    "seed_in_saved_model": 0,
+    "saved_num_timesteps": 20000,
+    "training_budget": "20000",
+    "policy": "MlpPolicy",
+    "policy_kwargs": "{'use_sde': False}",
+    "training_wrappers": "unknown; RL Zoo dummy vector environment noted in args",
+    "normalization": "model card says normalize=False; no saved VecNormalize statistics",
+    "action_scaling": "SB3 policy output rescaled to action-space bounds [-2, 2]; Pendulum clips to [-2, 2]",
+    "training_system_info": "- OS: Linux-5.19.0-32-generic-x86_64-with-glibc2.35 # 33~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Mon Jan 30 17:03:34 UTC 2\n- Python: 3.9.12\n- Stable-Baselines3: 1.8.0a6\n- PyTorch: 1.13.1+cu117\n- GPU Enabled: True\n- Numpy: 1.24.1\n- Gym: 0.21.0\n",
+    "missing_metadata": [
+      "complete training wrapper stack",
+      "evaluation seed set"
+    ],
+    "seed_discrepancy": "args seed and saved model seed disagree",
+    "actor_architecture": "MLP 3-256-256, ReLU; SAC actor heads"
+  },
+  {
+    "id": "sb3_sac",
+    "repo_url": "https://huggingface.co/sb3/sac-Pendulum-v1",
+    "revision": "b44ee96f93ff2e296156b002a2ca4646e197ba32",
+    "algorithm": "SAC",
+    "env_id": "Pendulum-v1",
+    "files_sha256": {
+      "README.md": "077faef52ce6ed117d4213068fda423ec49af52f4a44a8980a3b4cfaa85ed269",
+      "args.yml": "53316882fa07513b0591f0bf3ba4fcc2ecda68164cee52e54f8af32b65bd3f58",
+      "config.yml": "9d80fd5f45537aceeb16c85b3fb4c34905d6cb321b04614ef0c294dda2e4360e",
+      "env_kwargs.yml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "results.json": "4a7842cdd0f91e7e9dadad6ae7e9c44249ae9d35011c01473804648b0ca0b1ff",
+      "sac-Pendulum-v1.zip": "2db35a1adf90a69633940e71bad1f481edc75208342d9fa18509f418fadaa51c",
+      "sac-Pendulum-v1/system_info.txt": "f475137bf9c56f7dc0a4104e7b3eb936072424d765fe4280403304d9b3550519",
+      "sac-Pendulum-v1/_stable_baselines3_version": "0be0af7eb200538fff88710be16200028f94663d4ecc72989771603131f99aeb"
+    },
+    "policy_pth_sha256": "756a5ba0a333d5e71d09c549d872a8a8d81470e1389ad88ac2c0f29c321b9058",
+    "training_seed_in_args": "561540835",
+    "seed_in_saved_model": 0,
+    "saved_num_timesteps": 20000,
+    "training_budget": "20000",
+    "policy": "MlpPolicy",
+    "policy_kwargs": "{'use_sde': False}",
+    "training_wrappers": "unknown; RL Zoo dummy vector environment noted in args",
+    "normalization": "model card says normalize=False; no saved VecNormalize statistics",
+    "action_scaling": "SB3 policy output rescaled to action-space bounds [-2, 2]; Pendulum clips to [-2, 2]",
+    "training_system_info": "OS: Linux-5.4.0-110-generic-x86_64-with-debian-bullseye-sid #124-Ubuntu SMP Thu Apr 14 19:46:19 UTC 2022\nPython: 3.7.12\nStable-Baselines3: 1.5.1a6\nPyTorch: 1.11.0+cpu\nGPU Enabled: False\nNumpy: 1.21.6\nGym: 0.21.0\n",
+    "missing_metadata": [
+      "complete training wrapper stack",
+      "evaluation seed set"
+    ],
+    "seed_discrepancy": "args seed and saved model seed disagree",
+    "actor_architecture": "MLP 3-256-256, ReLU; SAC actor heads"
+  },
+  {
+    "id": "sb3_td3",
+    "repo_url": "https://huggingface.co/sb3/td3-Pendulum-v1",
+    "revision": "f200e871a887a68eec2265f1c6ff366cfbf40ea8",
+    "algorithm": "TD3",
+    "env_id": "Pendulum-v1",
+    "files_sha256": {
+      "README.md": "83b97fb261fe8c5a9102c826c5b423a519b78835b4ff1dce2a8efe7d444d16a8",
+      "args.yml": "63c01e7a8c689f85171d639397db4f170889e8ca1e6429b81f77c04e013bf506",
+      "config.yml": "cd79fe3590638c39ded9affb180ea614356d332c290a8e88b23b50d99c5344f4",
+      "env_kwargs.yml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "results.json": "2bb8362e1d7daed3bf4b7619df9fa733ea79bd9183844d24a54f534b83495736",
+      "td3-Pendulum-v1.zip": "9597e5a20703d74786afc8e5f48d98b378816ad8743ee62e2a278483bc565823",
+      "td3-Pendulum-v1/system_info.txt": "fcab35536e952bf2bf1ae9a5fbcd370cdb2ba8f08de1b00b581142881c8ae339",
+      "td3-Pendulum-v1/_stable_baselines3_version": "5cf937551d77e87c76ca139cfa3ea733fca631de02639ff41d864c518711fc33"
+    },
+    "policy_pth_sha256": "e8793693a0db571c5f9ee5df192ea18d4e6aee70989e5a0e26a91b1a3d9df592",
+    "training_seed_in_args": "4156017648",
+    "seed_in_saved_model": 0,
+    "saved_num_timesteps": 20000,
+    "training_budget": "20000",
+    "policy": "MlpPolicy",
+    "policy_kwargs": "{'net_arch': [400, 300]}",
+    "training_wrappers": "unknown; RL Zoo dummy vector environment noted in args",
+    "normalization": "model card says normalize=False; no saved VecNormalize statistics",
+    "action_scaling": "SB3 policy output rescaled to action-space bounds [-2, 2]; Pendulum clips to [-2, 2]",
+    "training_system_info": "OS: Linux-5.13.0-44-generic-x86_64-with-debian-bullseye-sid #49~20.04.1-Ubuntu SMP Wed May 18 18:44:28 UTC 2022\nPython: 3.7.10\nStable-Baselines3: 1.5.1a8\nPyTorch: 1.11.0\nGPU Enabled: True\nNumpy: 1.21.2\nGym: 0.21.0\n",
+    "missing_metadata": [
+      "complete training wrapper stack",
+      "evaluation seed set"
+    ],
+    "seed_discrepancy": "args seed and saved model seed disagree",
+    "actor_architecture": "MLP 3-400-300, from model card"
+  },
+  {
+    "id": "sb3_ppo",
+    "repo_url": "https://huggingface.co/sb3/ppo-Pendulum-v1",
+    "revision": "bd9b4a2525f2440eadd95c26ba1de01b6e0cdc13",
+    "algorithm": "PPO",
+    "env_id": "Pendulum-v1",
+    "files_sha256": {
+      "README.md": "9c4f7a9856934b3c4919883287b917644d411a3f4cb18887010b44ce06bf6aaa",
+      "args.yml": "0a57aa4e0a8c9475ebe6a7563809895c83695f74506faa8b763184bfe7b2bda7",
+      "config.yml": "82a358e749ef80897dffe03a3a613296d7955a185473c54906494b910f2efdca",
+      "env_kwargs.yml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "results.json": "267dd826e574cfeeac9685366a9a1c064ab62a9d96ad82e65a918622d8005118",
+      "ppo-Pendulum-v1.zip": "c09e61dbf45ef98ad5f8a615b430144f5b1e7233f97ec304aba079920996eb17",
+      "ppo-Pendulum-v1/system_info.txt": "f475137bf9c56f7dc0a4104e7b3eb936072424d765fe4280403304d9b3550519",
+      "ppo-Pendulum-v1/_stable_baselines3_version": "0be0af7eb200538fff88710be16200028f94663d4ecc72989771603131f99aeb"
+    },
+    "policy_pth_sha256": "e1af2047696c1fabfabd154e08c09f753d48dfb5e6209186cf81994d1c86239d",
+    "training_seed_in_args": "620965731",
+    "seed_in_saved_model": 0,
+    "saved_num_timesteps": 102400,
+    "training_budget": "100000",
+    "policy": "MlpPolicy",
+    "policy_kwargs": "{}",
+    "training_wrappers": "unknown; RL Zoo dummy vector environment noted in args",
+    "normalization": "model card says normalize=False; no saved VecNormalize statistics",
+    "action_scaling": "SB3 policy output rescaled to action-space bounds [-2, 2]; Pendulum clips to [-2, 2]",
+    "training_system_info": "OS: Linux-5.4.0-110-generic-x86_64-with-debian-bullseye-sid #124-Ubuntu SMP Thu Apr 14 19:46:19 UTC 2022\nPython: 3.7.12\nStable-Baselines3: 1.5.1a6\nPyTorch: 1.11.0+cpu\nGPU Enabled: False\nNumpy: 1.21.6\nGym: 0.21.0\n",
+    "missing_metadata": [
+      "complete training wrapper stack",
+      "evaluation seed set"
+    ],
+    "seed_discrepancy": "args seed and saved model seed disagree",
+    "actor_architecture": "unknown"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "last_u": -0.614834189414978,
+  "raw_observation": [
+    0.9108172059059143,
+    -0.41280996799468994,
+    1.6902035474777222
+  ],
+  "rng_state": {
+    "bit_generator": "PCG64",
+    "has_uint32": 0,
+    "state": {
+      "inc": 261136684632268670825940853076396136793,
+      "state": 27918536718431171529490245195331880398
+    },
+    "uinteger": 0
+  },
+  "snapshot_id": "snap-e8025edb810fb0921b3d",
+  "state": [
+    5.857648290395017,
+    1.690203604618383
+  ],
+  "version": 1,
+  "wrappers": [
+    {
+      "fields": {
+        "_elapsed_steps": 25,
+        "_max_episode_steps": 200
+      },
+      "type": "TimeLimit"
+    },
+    {
+      "fields": {
+        "_disable_render_order_enforcing": false,
+        "_has_reset": true
+      },
+      "type": "OrderEnforcing"
+    },
+    {
+      "fields": {
+        "checked_render": false,
+        "checked_reset": true,
+        "checked_step": true,
+        "close_called": false
+      },
+      "type": "PassiveEnvChecker"
+    }
+  ]
+}

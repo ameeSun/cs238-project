@@ -1,0 +1,16 @@
+stdout:
+
+stderr:
+Error processing line 1 of <home>/.pyenv/versions/3.12.0/lib/python3.12/site-packages/zope_schema-4.6.0.dev0-nspkg.pth:
+
+  Traceback (most recent call last):
+    File "<frozen site>", line 186, in addpackage
+    File "<string>", line 1, in <module>
+    File "<frozen importlib._bootstrap>", line 810, in module_from_spec
+  AttributeError: 'NoneType' object has no attribute 'loader'
+
+Remainder of file ignored
+<workspace>/handoff/.venv/lib/python3.12/site-packages/stable_baselines3/common/vec_env/patch_gym.py:95: UserWarning: You loaded a model that was trained using OpenAI Gym. We strongly recommend transitioning to Gymnasium by saving that model again.
+  warnings.warn(
+<workspace>/handoff/.venv/lib/python3.12/site-packages/stable_baselines3/common/vec_env/patch_gym.py:95: UserWarning: You loaded a model that was trained using OpenAI Gym. We strongly recommend transitioning to Gymnasium by saving that model again.
+  warnings.warn(

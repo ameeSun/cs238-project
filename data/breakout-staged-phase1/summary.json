@@ -1,0 +1,80 @@
+[
+  {
+    "game": "Breakout",
+    "split": "calibration",
+    "epsilon": 0.001,
+    "config_sha256": "8f5450935e9efab1991414b95885fd44ce11a3a908b03a8a8b85f791591772c6",
+    "checkpoint_set_sha256": "5ca0ebde4dcf7dd84d408a5c0c33aba4c5fdeb4fa2316fab8887f43b42ecb8ee",
+    "environment_sha256": "01fb8992186172243ebb638814af709a9ea12742324cb7fad85f4d8aee568700",
+    "condition": "seed0",
+    "schedule_kind": "solo",
+    "interval": 1000,
+    "source": "",
+    "target": "",
+    "controllers": [
+      "seed0"
+    ],
+    "tau": null,
+    "horizon": null,
+    "metric": "return",
+    "mean": 181.44,
+    "ci_low": 141.799,
+    "ci_high": 221.64,
+    "source_episodes": 25,
+    "observations": 25,
+    "alpha": 0.05,
+    "interval_scope": "pointwise descriptive; no multiplicity adjustment"
+  },
+  {
+    "game": "Breakout",
+    "split": "calibration",
+    "epsilon": 0.001,
+    "config_sha256": "8f5450935e9efab1991414b95885fd44ce11a3a908b03a8a8b85f791591772c6",
+    "checkpoint_set_sha256": "5ca0ebde4dcf7dd84d408a5c0c33aba4c5fdeb4fa2316fab8887f43b42ecb8ee",
+    "environment_sha256": "01fb8992186172243ebb638814af709a9ea12742324cb7fad85f4d8aee568700",
+    "condition": "seed1",
+    "schedule_kind": "solo",
+    "interval": 1000,
+    "source": "",
+    "target": "",
+    "controllers": [
+      "seed1"
+    ],
+    "tau": null,
+    "horizon": null,
+    "metric": "return",
+    "mean": 196.72,
+    "ci_low": 156.8,
+    "ci_high": 238.44199999999984,
+    "source_episodes": 25,
+    "observations": 25,
+    "alpha": 0.05,
+    "interval_scope": "pointwise descriptive; no multiplicity adjustment"
+  },
+  {
+    "game": "Breakout",
+    "split": "calibration",
+    "epsilon": 0.001,
+    "config_sha256": "8f5450935e9efab1991414b95885fd44ce11a3a908b03a8a8b85f791591772c6",
+    "checkpoint_set_sha256": "5ca0ebde4dcf7dd84d408a5c0c33aba4c5fdeb4fa2316fab8887f43b42ecb8ee",
+    "environment_sha256": "01fb8992186172243ebb638814af709a9ea12742324cb7fad85f4d8aee568700",
+    "condition": "seed2",
+    "schedule_kind": "solo",
+    "interval": 1000,
+    "source": "",
+    "target": "",
+    "controllers": [
+      "seed2"
+    ],
+    "tau": null,
+    "horizon": null,
+    "metric": "return",
+    "mean": 177.12,
+    "ci_low": 140.8,
+    "ci_high": 215.52,
+    "source_episodes": 25,
+    "observations": 25,
+    "alpha": 0.05,
+    "interval_scope": "pointwise descriptive; no multiplicity adjustment"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "files_sha256": {
+    "bank-metadata.json": "7ebbe46c4eedb7deb11d38ae4f1e061529704a8bdd780fb2b823f3e0fe8dde35",
+    "bank.jsonl": "35159e5fb8aad8137efaab9b131e4c0d6aca5487db09ae26765fe28254c00b54",
+    "evaluation-metadata.json": "4a14bfeacc569541df033e42075690afb0e0886b988f9dd3bc3696708947a537",
+    "frozen-plan.json": "42b888ffee50a9891a3693fa2d9647ee7bbf72ff7c5b024b2a8f48d5e6cb0ddc",
+    "paired.jsonl": "67949296ada6b1880bd416738c3664fbf5c9c5b107721f310eb97d2168575c96",
+    "pilot-planning.json": "49e3aa311cbb5855c3dbfc762e2289e8856f60da85e437f04f97b356a3a582c9"
+  }
+}

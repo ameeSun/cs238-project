@@ -1,0 +1,335 @@
+{
+  "checkpoint_hashes": {
+    "seed0": "728ecfcf0c41f9b2da289861af01fa80f28080ec7ca947ca71c448c4c8342ba9",
+    "seed1": "e4c1b9bb80ec335e17c495e8d25b4be8c88cf08f7319aac6a92f49354023a955",
+    "seed2": "47ee766e4d701c1f7ca1de7dd1c99c9058b93b455df011e28c98b696e53e8cc4"
+  },
+  "checkpoint_set_sha256": "5ca0ebde4dcf7dd84d408a5c0c33aba4c5fdeb4fa2316fab8887f43b42ecb8ee",
+  "cohort_status": {
+    "algorithm": "DQN",
+    "available": 3,
+    "complete": false,
+    "missing": 2,
+    "policies": [
+      "seed0",
+      "seed1",
+      "seed2"
+    ],
+    "protocol": "modern",
+    "target": 5
+  },
+  "configuration": {
+    "conditions": [
+      {
+        "agents": [
+          "seed0"
+        ],
+        "balanced": false,
+        "interval": 1000,
+        "kind": "solo",
+        "name": "seed0"
+      },
+      {
+        "agents": [
+          "seed1"
+        ],
+        "balanced": false,
+        "interval": 1000,
+        "kind": "solo",
+        "name": "seed1"
+      },
+      {
+        "agents": [
+          "seed2"
+        ],
+        "balanced": false,
+        "interval": 1000,
+        "kind": "solo",
+        "name": "seed2"
+      }
+    ],
+    "epsilon": 0.001,
+    "event_window": 10,
+    "game": "Breakout",
+    "horizon": 1000,
+    "max_frames": 108000,
+    "observation_stride": 0,
+    "seeds": [
+      {
+        "environment": 80000,
+        "exploration": 1080000,
+        "schedule": 2080000
+      },
+      {
+        "environment": 80001,
+        "exploration": 1080001,
+        "schedule": 2080001
+      },
+      {
+        "environment": 80002,
+        "exploration": 1080002,
+        "schedule": 2080002
+      },
+      {
+        "environment": 80003,
+        "exploration": 1080003,
+        "schedule": 2080003
+      },
+      {
+        "environment": 80004,
+        "exploration": 1080004,
+        "schedule": 2080004
+      },
+      {
+        "environment": 80005,
+        "exploration": 1080005,
+        "schedule": 2080005
+      },
+      {
+        "environment": 80006,
+        "exploration": 1080006,
+        "schedule": 2080006
+      },
+      {
+        "environment": 80007,
+        "exploration": 1080007,
+        "schedule": 2080007
+      },
+      {
+        "environment": 80008,
+        "exploration": 1080008,
+        "schedule": 2080008
+      },
+      {
+        "environment": 80009,
+        "exploration": 1080009,
+        "schedule": 2080009
+      },
+      {
+        "environment": 80010,
+        "exploration": 1080010,
+        "schedule": 2080010
+      },
+      {
+        "environment": 80011,
+        "exploration": 1080011,
+        "schedule": 2080011
+      },
+      {
+        "environment": 80012,
+        "exploration": 1080012,
+        "schedule": 2080012
+      },
+      {
+        "environment": 80013,
+        "exploration": 1080013,
+        "schedule": 2080013
+      },
+      {
+        "environment": 80014,
+        "exploration": 1080014,
+        "schedule": 2080014
+      },
+      {
+        "environment": 80015,
+        "exploration": 1080015,
+        "schedule": 2080015
+      },
+      {
+        "environment": 80016,
+        "exploration": 1080016,
+        "schedule": 2080016
+      },
+      {
+        "environment": 80017,
+        "exploration": 1080017,
+        "schedule": 2080017
+      },
+      {
+        "environment": 80018,
+        "exploration": 1080018,
+        "schedule": 2080018
+      },
+      {
+        "environment": 80019,
+        "exploration": 1080019,
+        "schedule": 2080019
+      },
+      {
+        "environment": 80020,
+        "exploration": 1080020,
+        "schedule": 2080020
+      },
+      {
+        "environment": 80021,
+        "exploration": 1080021,
+        "schedule": 2080021
+      },
+      {
+        "environment": 80022,
+        "exploration": 1080022,
+        "schedule": 2080022
+      },
+      {
+        "environment": 80023,
+        "exploration": 1080023,
+        "schedule": 2080023
+      },
+      {
+        "environment": 80024,
+        "exploration": 1080024,
+        "schedule": 2080024
+      }
+    ],
+    "split": "calibration",
+    "tau": 1000,
+    "trace": true
+  },
+  "configuration_sha256": "8f5450935e9efab1991414b95885fd44ce11a3a908b03a8a8b85f791591772c6",
+  "control_records_sha256": "d8db6e954cfe275d856894da92c3b89380bcedfc373f850fed95eb55b9173afb",
+  "dependencies": {
+    "all_installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "atari-policy-switching": "0.1.0",
+      "autocommand": "2.2.2",
+      "backports.tarfile": "1.2.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "click": "8.1.8",
+      "cloudpickle": "3.1.2",
+      "contourpy": "1.1.1",
+      "cycler": "0.12.1",
+      "fonttools": "4.60.2",
+      "gym": "0.23.1",
+      "gym-notices": "0.1.0",
+      "idna": "3.20",
+      "imageio": "2.34.2",
+      "imageio-ffmpeg": "0.6.0",
+      "importlib_metadata": "8.0.0",
+      "importlib_resources": "6.5.2",
+      "inflect": "7.3.1",
+      "jaraco.collections": "5.1.0",
+      "jaraco.context": "5.3.0",
+      "jaraco.functools": "4.0.1",
+      "jaraco.text": "3.12.1",
+      "kiwisolver": "1.4.7",
+      "librt": "0.16.0",
+      "matplotlib": "3.7.5",
+      "more-itertools": "10.3.0",
+      "mypy": "1.19.1",
+      "mypy_extensions": "1.1.0",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "packaging": "24.2",
+      "pathspec": "1.1.1",
+      "pillow": "11.3.0",
+      "pip": "25.2",
+      "platformdirs": "4.2.2",
+      "psutil": "7.2.2",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "3.0.0",
+      "requests": "2.32.5",
+      "setuptools": "79.0.1",
+      "six": "1.17.0",
+      "tomli": "2.0.1",
+      "torch": "1.11.0+cpu",
+      "tqdm": "4.70.1",
+      "typeguard": "4.3.0",
+      "typing_extensions": "4.12.2",
+      "tzdata": "2026.6",
+      "urllib3": "2.6.3",
+      "wheel": "0.45.1",
+      "zipp": "3.19.2"
+    },
+    "compatible": true,
+    "expected": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0"
+    },
+    "installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0+cpu"
+    },
+    "matches": {
+      "AutoROM": true,
+      "ale-py": true,
+      "gym": true,
+      "numpy": true,
+      "opencv-python": true,
+      "torch": true
+    },
+    "matches_original_versions": true,
+    "note": "Version equality alone does not verify ALE build, inference, or snapshot fidelity.",
+    "python": "3.9.25 (main, Oct 31 2025, 23:17:52) \n[GCC 12.2.0]",
+    "runtime_import_errors": {}
+  },
+  "elapsed_seconds": 192.31081026999163,
+  "environment": {
+    "action_mapping": {
+      "0": 0,
+      "1": 1,
+      "2": 3,
+      "3": 4
+    },
+    "action_repeat": 4,
+    "device": "cpu",
+    "game": "Breakout",
+    "history_length": 4,
+    "max_frames": 108000,
+    "reward_clipping": false,
+    "rom_name": "breakout.bin",
+    "rom_sha256": "376323f051c3c373c887fd83abead39d87d844ff283d435f4addbfc1710c6fd5",
+    "sticky_action_probability": 0.25,
+    "upstream_revision": "263f877a3a77b37481af657415e53fa694035726"
+  },
+  "environment_sha256": "01fb8992186172243ebb638814af709a9ea12742324cb7fad85f4d8aee568700",
+  "fullgame_audit": {
+    "complete_episodes": 75,
+    "exact_copy_episodes": 0,
+    "passed": true
+  },
+  "plan_sha256": "b920353acaa2735aa8837d602d68bda213c117b882d10201af6834a6098dbcaf",
+  "project": {
+    "diff_sha256": "bc2bde792b71647e3adce0f5780cebbe48d5f541f01d72b975c2e33d11cda4c7",
+    "dirty": true,
+    "revision": "44c8ea1c5f717b01a5af77789d5081088e2b1497"
+  },
+  "records_sha256": "26a9e98438db1259ceee89d65bf9139073ba8ff6505d4f58016f4cb7940ce3b4",
+  "self_switch_controls": [
+    {
+      "agent": "seed0",
+      "compared_decisions": 60,
+      "interval": 10,
+      "passed": true
+    },
+    {
+      "agent": "seed1",
+      "compared_decisions": 60,
+      "interval": 10,
+      "passed": true
+    },
+    {
+      "agent": "seed2",
+      "compared_decisions": 60,
+      "interval": 10,
+      "passed": true
+    }
+  ],
+  "serve_audit": {
+    "forced_decisions": 282,
+    "passed": true,
+    "serve_rule": "breakout-ram101-zero-force-FIRE-v1; counts as ordinary scheduled decision; no exploration draw"
+  },
+  "serve_rule": "breakout-ram101-zero-force-FIRE-v1; counts as ordinary scheduled decision; no exploration draw",
+  "started_utc": "2026-11-18T21:24:02Z",
+  "status": "complete"
+}

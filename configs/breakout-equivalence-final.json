@@ -1,0 +1,17 @@
+{
+  "attempts_per_source": 230,
+  "collection_seconds": 900,
+  "copies_per_source": 2,
+  "epsilon": 0.001,
+  "evaluation_seconds": 3600,
+  "horizon": 1000,
+  "margin": 10,
+  "phase": "final",
+  "pilot_planning": "docs/breakout-equivalence-pilot-planning.json",
+  "source_seed_bases": {
+    "seed0": 60000,
+    "seed2": 61000
+  },
+  "warmup_max": 500,
+  "warmup_min": 250
+}

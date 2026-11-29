@@ -1,0 +1,10 @@
+{
+  "files_sha256": {
+    "episodes.jsonl": "c573f5146455df562a89edb59c558d1de9b3960e21b827c0a5a5b1d634feaaa6",
+    "frozen-plan.json": "b920353acaa2735aa8837d602d68bda213c117b882d10201af6834a6098dbcaf",
+    "phase1-report.json": "25f3dee50cb16d3471d63a9610ad75f82266a92599816061ac199b20a0e79a6c",
+    "run.json": "8aa48c501bd080e81200f1904e84e4bafcc17665bba6ad0ec819e891aa8716ff",
+    "summary.csv": "12dc6649b58e2a96e2f8dd4755c2f6c16571dbfcb51ae485d444c63649f69bb0",
+    "summary.json": "f5edcc2ddfaa86a07a2e119834c26e71e524cb4b2ad4f160caa6eca16dcdc1c9"
+  }
+}

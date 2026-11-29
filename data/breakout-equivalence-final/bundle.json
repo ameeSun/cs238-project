@@ -1,0 +1,10 @@
+{
+  "files_sha256": {
+    "bank-metadata.json": "7fad470c5e690717dbc7694a380264064feb6dcfa6f7e27b2c31018c5e81da4f",
+    "bank.jsonl": "c44dab5ea6470e7b4ba8a5c5a5bf34cc9c4b12b7424d81a3e3351f98a6f16a94",
+    "equivalence-report.json": "87749ef430de540131b8a8195659980095cc2f3b49003b1f190c41f0ebc3b41c",
+    "evaluation-metadata.json": "97a52adc2dda2507339eebb4341782d8b978e2e15553be87f6708a41570b9e2a",
+    "frozen-plan.json": "48dee430f5dc6b61c26d56451b338e4f480a1ab42f67fa8a409437c018a4e01b",
+    "paired.jsonl": "3ed52e8efe52bb58e3899a4aaf80a4fa34f333c70beba4ed84bbcf64969e91cd"
+  }
+}

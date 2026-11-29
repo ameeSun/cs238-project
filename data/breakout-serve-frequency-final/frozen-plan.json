@@ -1,0 +1,647 @@
+{
+  "config_path": "configs/breakout-serve-frequency-final.json",
+  "configuration": {
+    "analysis": {
+      "agents": [
+        "seed0",
+        "seed2"
+      ],
+      "alpha": 0.05,
+      "bootstrap_repetitions": 20000,
+      "bootstrap_seed": 2026,
+      "comparison_family": "four intervals x each solo and descriptive solo mean = 12 contrasts",
+      "intervals": [
+        1,
+        10,
+        100,
+        1000
+      ],
+      "schedule_kinds": [
+        "periodic"
+      ],
+      "stopping": "fixed sample count; no outcome-dependent extension"
+    },
+    "experiment": {
+      "conditions": [
+        {
+          "agents": [
+            "seed0"
+          ],
+          "balanced": false,
+          "interval": 1000,
+          "kind": "solo",
+          "name": "seed0"
+        },
+        {
+          "agents": [
+            "seed2"
+          ],
+          "balanced": false,
+          "interval": 1000,
+          "kind": "solo",
+          "name": "seed2"
+        },
+        {
+          "agents": [
+            "seed0",
+            "seed2"
+          ],
+          "balanced": true,
+          "interval": 1,
+          "kind": "periodic",
+          "name": "periodic-1"
+        },
+        {
+          "agents": [
+            "seed0",
+            "seed2"
+          ],
+          "balanced": true,
+          "interval": 10,
+          "kind": "periodic",
+          "name": "periodic-10"
+        },
+        {
+          "agents": [
+            "seed0",
+            "seed2"
+          ],
+          "balanced": true,
+          "interval": 100,
+          "kind": "periodic",
+          "name": "periodic-100"
+        },
+        {
+          "agents": [
+            "seed0",
+            "seed2"
+          ],
+          "balanced": true,
+          "interval": 1000,
+          "kind": "periodic",
+          "name": "periodic-1000"
+        }
+      ],
+      "epsilon": 0.001,
+      "event_window": 10,
+      "game": "Breakout",
+      "horizon": 1000,
+      "max_frames": 108000,
+      "observation_stride": 0,
+      "seeds": [
+        {
+          "environment": 70000,
+          "exploration": 1070000,
+          "schedule": 2070000
+        },
+        {
+          "environment": 70001,
+          "exploration": 1070001,
+          "schedule": 2070001
+        },
+        {
+          "environment": 70002,
+          "exploration": 1070002,
+          "schedule": 2070002
+        },
+        {
+          "environment": 70003,
+          "exploration": 1070003,
+          "schedule": 2070003
+        },
+        {
+          "environment": 70004,
+          "exploration": 1070004,
+          "schedule": 2070004
+        },
+        {
+          "environment": 70005,
+          "exploration": 1070005,
+          "schedule": 2070005
+        },
+        {
+          "environment": 70006,
+          "exploration": 1070006,
+          "schedule": 2070006
+        },
+        {
+          "environment": 70007,
+          "exploration": 1070007,
+          "schedule": 2070007
+        },
+        {
+          "environment": 70008,
+          "exploration": 1070008,
+          "schedule": 2070008
+        },
+        {
+          "environment": 70009,
+          "exploration": 1070009,
+          "schedule": 2070009
+        },
+        {
+          "environment": 70010,
+          "exploration": 1070010,
+          "schedule": 2070010
+        },
+        {
+          "environment": 70011,
+          "exploration": 1070011,
+          "schedule": 2070011
+        },
+        {
+          "environment": 70012,
+          "exploration": 1070012,
+          "schedule": 2070012
+        },
+        {
+          "environment": 70013,
+          "exploration": 1070013,
+          "schedule": 2070013
+        },
+        {
+          "environment": 70014,
+          "exploration": 1070014,
+          "schedule": 2070014
+        },
+        {
+          "environment": 70015,
+          "exploration": 1070015,
+          "schedule": 2070015
+        },
+        {
+          "environment": 70016,
+          "exploration": 1070016,
+          "schedule": 2070016
+        },
+        {
+          "environment": 70017,
+          "exploration": 1070017,
+          "schedule": 2070017
+        },
+        {
+          "environment": 70018,
+          "exploration": 1070018,
+          "schedule": 2070018
+        },
+        {
+          "environment": 70019,
+          "exploration": 1070019,
+          "schedule": 2070019
+        },
+        {
+          "environment": 70020,
+          "exploration": 1070020,
+          "schedule": 2070020
+        },
+        {
+          "environment": 70021,
+          "exploration": 1070021,
+          "schedule": 2070021
+        },
+        {
+          "environment": 70022,
+          "exploration": 1070022,
+          "schedule": 2070022
+        },
+        {
+          "environment": 70023,
+          "exploration": 1070023,
+          "schedule": 2070023
+        },
+        {
+          "environment": 70024,
+          "exploration": 1070024,
+          "schedule": 2070024
+        },
+        {
+          "environment": 70025,
+          "exploration": 1070025,
+          "schedule": 2070025
+        },
+        {
+          "environment": 70026,
+          "exploration": 1070026,
+          "schedule": 2070026
+        },
+        {
+          "environment": 70027,
+          "exploration": 1070027,
+          "schedule": 2070027
+        },
+        {
+          "environment": 70028,
+          "exploration": 1070028,
+          "schedule": 2070028
+        },
+        {
+          "environment": 70029,
+          "exploration": 1070029,
+          "schedule": 2070029
+        },
+        {
+          "environment": 70030,
+          "exploration": 1070030,
+          "schedule": 2070030
+        },
+        {
+          "environment": 70031,
+          "exploration": 1070031,
+          "schedule": 2070031
+        },
+        {
+          "environment": 70032,
+          "exploration": 1070032,
+          "schedule": 2070032
+        },
+        {
+          "environment": 70033,
+          "exploration": 1070033,
+          "schedule": 2070033
+        },
+        {
+          "environment": 70034,
+          "exploration": 1070034,
+          "schedule": 2070034
+        },
+        {
+          "environment": 70035,
+          "exploration": 1070035,
+          "schedule": 2070035
+        },
+        {
+          "environment": 70036,
+          "exploration": 1070036,
+          "schedule": 2070036
+        },
+        {
+          "environment": 70037,
+          "exploration": 1070037,
+          "schedule": 2070037
+        },
+        {
+          "environment": 70038,
+          "exploration": 1070038,
+          "schedule": 2070038
+        },
+        {
+          "environment": 70039,
+          "exploration": 1070039,
+          "schedule": 2070039
+        },
+        {
+          "environment": 70040,
+          "exploration": 1070040,
+          "schedule": 2070040
+        },
+        {
+          "environment": 70041,
+          "exploration": 1070041,
+          "schedule": 2070041
+        },
+        {
+          "environment": 70042,
+          "exploration": 1070042,
+          "schedule": 2070042
+        },
+        {
+          "environment": 70043,
+          "exploration": 1070043,
+          "schedule": 2070043
+        },
+        {
+          "environment": 70044,
+          "exploration": 1070044,
+          "schedule": 2070044
+        },
+        {
+          "environment": 70045,
+          "exploration": 1070045,
+          "schedule": 2070045
+        },
+        {
+          "environment": 70046,
+          "exploration": 1070046,
+          "schedule": 2070046
+        },
+        {
+          "environment": 70047,
+          "exploration": 1070047,
+          "schedule": 2070047
+        },
+        {
+          "environment": 70048,
+          "exploration": 1070048,
+          "schedule": 2070048
+        },
+        {
+          "environment": 70049,
+          "exploration": 1070049,
+          "schedule": 2070049
+        },
+        {
+          "environment": 70050,
+          "exploration": 1070050,
+          "schedule": 2070050
+        },
+        {
+          "environment": 70051,
+          "exploration": 1070051,
+          "schedule": 2070051
+        },
+        {
+          "environment": 70052,
+          "exploration": 1070052,
+          "schedule": 2070052
+        },
+        {
+          "environment": 70053,
+          "exploration": 1070053,
+          "schedule": 2070053
+        },
+        {
+          "environment": 70054,
+          "exploration": 1070054,
+          "schedule": 2070054
+        },
+        {
+          "environment": 70055,
+          "exploration": 1070055,
+          "schedule": 2070055
+        },
+        {
+          "environment": 70056,
+          "exploration": 1070056,
+          "schedule": 2070056
+        },
+        {
+          "environment": 70057,
+          "exploration": 1070057,
+          "schedule": 2070057
+        },
+        {
+          "environment": 70058,
+          "exploration": 1070058,
+          "schedule": 2070058
+        },
+        {
+          "environment": 70059,
+          "exploration": 1070059,
+          "schedule": 2070059
+        },
+        {
+          "environment": 70060,
+          "exploration": 1070060,
+          "schedule": 2070060
+        },
+        {
+          "environment": 70061,
+          "exploration": 1070061,
+          "schedule": 2070061
+        },
+        {
+          "environment": 70062,
+          "exploration": 1070062,
+          "schedule": 2070062
+        },
+        {
+          "environment": 70063,
+          "exploration": 1070063,
+          "schedule": 2070063
+        },
+        {
+          "environment": 70064,
+          "exploration": 1070064,
+          "schedule": 2070064
+        },
+        {
+          "environment": 70065,
+          "exploration": 1070065,
+          "schedule": 2070065
+        },
+        {
+          "environment": 70066,
+          "exploration": 1070066,
+          "schedule": 2070066
+        },
+        {
+          "environment": 70067,
+          "exploration": 1070067,
+          "schedule": 2070067
+        },
+        {
+          "environment": 70068,
+          "exploration": 1070068,
+          "schedule": 2070068
+        },
+        {
+          "environment": 70069,
+          "exploration": 1070069,
+          "schedule": 2070069
+        },
+        {
+          "environment": 70070,
+          "exploration": 1070070,
+          "schedule": 2070070
+        },
+        {
+          "environment": 70071,
+          "exploration": 1070071,
+          "schedule": 2070071
+        },
+        {
+          "environment": 70072,
+          "exploration": 1070072,
+          "schedule": 2070072
+        },
+        {
+          "environment": 70073,
+          "exploration": 1070073,
+          "schedule": 2070073
+        },
+        {
+          "environment": 70074,
+          "exploration": 1070074,
+          "schedule": 2070074
+        },
+        {
+          "environment": 70075,
+          "exploration": 1070075,
+          "schedule": 2070075
+        },
+        {
+          "environment": 70076,
+          "exploration": 1070076,
+          "schedule": 2070076
+        },
+        {
+          "environment": 70077,
+          "exploration": 1070077,
+          "schedule": 2070077
+        },
+        {
+          "environment": 70078,
+          "exploration": 1070078,
+          "schedule": 2070078
+        },
+        {
+          "environment": 70079,
+          "exploration": 1070079,
+          "schedule": 2070079
+        },
+        {
+          "environment": 70080,
+          "exploration": 1070080,
+          "schedule": 2070080
+        },
+        {
+          "environment": 70081,
+          "exploration": 1070081,
+          "schedule": 2070081
+        },
+        {
+          "environment": 70082,
+          "exploration": 1070082,
+          "schedule": 2070082
+        },
+        {
+          "environment": 70083,
+          "exploration": 1070083,
+          "schedule": 2070083
+        },
+        {
+          "environment": 70084,
+          "exploration": 1070084,
+          "schedule": 2070084
+        },
+        {
+          "environment": 70085,
+          "exploration": 1070085,
+          "schedule": 2070085
+        },
+        {
+          "environment": 70086,
+          "exploration": 1070086,
+          "schedule": 2070086
+        },
+        {
+          "environment": 70087,
+          "exploration": 1070087,
+          "schedule": 2070087
+        },
+        {
+          "environment": 70088,
+          "exploration": 1070088,
+          "schedule": 2070088
+        },
+        {
+          "environment": 70089,
+          "exploration": 1070089,
+          "schedule": 2070089
+        },
+        {
+          "environment": 70090,
+          "exploration": 1070090,
+          "schedule": 2070090
+        },
+        {
+          "environment": 70091,
+          "exploration": 1070091,
+          "schedule": 2070091
+        },
+        {
+          "environment": 70092,
+          "exploration": 1070092,
+          "schedule": 2070092
+        },
+        {
+          "environment": 70093,
+          "exploration": 1070093,
+          "schedule": 2070093
+        },
+        {
+          "environment": 70094,
+          "exploration": 1070094,
+          "schedule": 2070094
+        },
+        {
+          "environment": 70095,
+          "exploration": 1070095,
+          "schedule": 2070095
+        },
+        {
+          "environment": 70096,
+          "exploration": 1070096,
+          "schedule": 2070096
+        },
+        {
+          "environment": 70097,
+          "exploration": 1070097,
+          "schedule": 2070097
+        },
+        {
+          "environment": 70098,
+          "exploration": 1070098,
+          "schedule": 2070098
+        },
+        {
+          "environment": 70099,
+          "exploration": 1070099,
+          "schedule": 2070099
+        }
+      ],
+      "split": "final",
+      "tau": 1000,
+      "trace": true
+    },
+    "max_bytes": 12884901888,
+    "max_seconds": 14400,
+    "serve_rule": "breakout-ram101-zero-force-FIRE-v1; counts as ordinary scheduled decision; no exploration draw"
+  },
+  "created_utc": "2026-11-18T07:33:51Z",
+  "files_sha256": {
+    "configs/breakout-serve-frequency-final.json": "521e7867909541d225dee73020ae595ac66249683990c7365fd3d7c78f1076cc",
+    "configs/checkpoints.json": "af6483e2cb60e0180a441d92b4b6236d8419fbcd7897c7ec53a8db2968177030",
+    "docs/breakout-serve-frequency-pilot-evidence.json": "f71a226f223d5116f033b6de50ba23e8490a2513625d7e8261fec0f3fd83952c",
+    "docs/breakout-serve-frequency-protocol.md": "2ebacced08acb0fc482000e438ec474d45032f257692a61434e70104af3d5455",
+    "docs/breakout-validation-replay.json": "5bb5ae9089dff45120af738a35737a8a44a86c3ce006345820c70c8c1b753503",
+    "switching/__init__.py": "7c04a47a0bc10c4991a766d9905084bcc9a51750a7aad6f979cc98edbb179db9",
+    "switching/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "switching/analysis.py": "ccb64f66cf69615b6ff3c6a0ce331cdc14affd5939fb298d8c54b5b678f7589b",
+    "switching/checkpoints.py": "3fd1ea158edf3227c0d3aa72e1c0aa1c594a9141589385ef4c1f17230f819076",
+    "switching/cli.py": "b4b42ecf46ae4b5fb93af5bc84b81f426b80a7429120ac007e6e9ae812a20b76",
+    "switching/config.py": "c0ee061ee3cb508d3b52503cbe9742e0cef71f9b58b2c3f1430bf7d256f02289",
+    "switching/diagnostics.py": "d038a6790597993a2b49577c40a394971f8f530a88fa847565d35835883b6d5b",
+    "switching/directional.py": "a98f05c76de07ff06b070ba6162826b577fa4b114262b8a102a00e065eb778f6",
+    "switching/equivalence_analysis.py": "9082e1b7a6199b786d60acfbb88ceb97ad1dc458c50955eab7314567bcc38b4a",
+    "switching/equivalence_plot.py": "d6e920ea681974fa6b1a363f7c4085bae1e15a0186464694918bae444ba7f848",
+    "switching/equivalence_study.py": "33239f085f158bfeb239140fb16a9a27421377c350c85ea72835b8d93ecca679",
+    "switching/figures.py": "356d21aa0328a55986eebb73decf5e2368d0d750b00d06e2a062cf35cf69bf74",
+    "switching/frequency.py": "2dcf0c0e8560db58580c1534fd34afb077eef45996953e7771447dc407a95d14",
+    "switching/frequency_cli.py": "646a0cdf24290fdc7feeb2747d1faab2e15f0e1a2036aedebe50b15afa9285e6",
+    "switching/home_analysis.py": "ee02a12d49360220e647cc478162053ee7b8b5c39c91c8deb530158205cbbb32",
+    "switching/launch_analysis.py": "544cad0d8a1bd038ddef7cb3a3a6a48b292866530ee763327e0024e8ad5fd24a",
+    "switching/launch_cli.py": "4d112579b99dbc409ec39956e5266bbfa3cbb76bef13df7cbe07aa783d27ff2b",
+    "switching/launch_diagnosis.py": "f90107027927665fe435a448061412851b2b68eff256d38332655e57b08c202d",
+    "switching/launch_images.py": "e03ee90c51abda04edfad86fca878ac1e78091b44e018b7f7753907c973bf489",
+    "switching/launch_study.py": "29df8762ef8dbcfd2dccec881b6a82c460be81c88b1aeff48df359ab8435578b",
+    "switching/policies.py": "82360ffb1088aac8cc0cbd9d5d962bb8f320554371264f91a51b4ef128df8567",
+    "switching/provenance.py": "eca10731abe809e3a540c8aa94320e7e262aacb47f13746dfa0dedc71a238c58",
+    "switching/runner.py": "a60d3cf247ab0b8b233423e1ac13515f8485575b34000a1d56fc94720b289a24",
+    "switching/schedules.py": "34b862f0c4b2c15171e9d564e0d9aec7b831accb8fcf1624454972cf0e2024f2",
+    "switching/serve_frequency.py": "9892bdcb46fdb2f6544b3734569caf3b9012787ba12cc5628d140d1728fd10f7",
+    "switching/snapshots.py": "0eba291a671d381ad47d1f475dc8a9efe6b23b39287b3fce1fd8d7f804dc4f36",
+    "switching/state_analysis.py": "52ef832d8bcf63d69933dabdf4ad3818c06eec57778571a606b956d4d7531074",
+    "switching/study.py": "d5ee64922b1b9cbae00ad89362a2ac9dfc05281b1d53fcb35d32e92f569184f8",
+    "switching/upstream.py": "b2737c8e79ef7310dfa8b96f05cadedf2cba1e1f2e24c6f4cb0d53fd9d9a3f1d",
+    "switching/validation.py": "da96ba58fda0b4794b636c3b1915f171fa000d9649e2276e900fca17411ec67e",
+    "switching/videos.py": "bf6dbef5b775218ab0e7899c884b698bd142763ee5830146611b84c727bd0b08"
+  },
+  "population": "two independently trained policies with similar observed active-play performance; equivalence not established",
+  "project": {
+    "diff_sha256": "237ddcd7431ac48e94f8069530559c34cf9c40787e022b11d0c2f1efc243964c",
+    "dirty": true,
+    "revision": "44c8ea1c5f717b01a5af77789d5081088e2b1497"
+  },
+  "registration": "locally hash-frozen before pilot/primary collection, not externally registered"
+}

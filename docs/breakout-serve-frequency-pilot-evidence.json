@@ -1,0 +1,21 @@
+{
+  "complete_episodes": 28,
+  "decisions": 43850,
+  "decisions_per_second": 649.2872232126012,
+  "elapsed_seconds": 67.53559662399493,
+  "exact_copy_episodes": 8,
+  "long_interval_handoffs": {
+    "seed0": true,
+    "seed2": true
+  },
+  "passed": true,
+  "projected_primary_seconds": 2411.9855937141047,
+  "records_sha256": "3b75c276d590f2ea57656d9306dc0ad5f78d4e7381f5160b6582c7dc92295df2",
+  "serve_audit": {
+    "forced_decisions": 135,
+    "passed": true,
+    "serve_rule": "breakout-ram101-zero-force-FIRE-v1; counts as ordinary scheduled decision; no exploration draw"
+  },
+  "serve_rule": "breakout-ram101-zero-force-FIRE-v1; counts as ordinary scheduled decision; no exploration draw",
+  "trace_bytes": 76577416
+}

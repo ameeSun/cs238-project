@@ -1,0 +1,71 @@
+{
+  "audit_passed": true,
+  "bootstrap_repetitions": 20000,
+  "bootstrap_seed": 2026,
+  "ci_high": 11.745706521739127,
+  "ci_low": 0.48038043478260867,
+  "confidence": 0.95,
+  "copy_controls": 4,
+  "coverage": {
+    "seed0": {
+      "attempted": 230,
+      "eligible": 230
+    },
+    "seed2": {
+      "attempted": 230,
+      "eligible": 230
+    }
+  },
+  "descriptive_90_ci": [
+    1.4106521739130435,
+    10.854347826086956
+  ],
+  "limits": [
+    "equivalence restricted to the declared active-state mixture, horizon, and automatic-serve rule",
+    "aggregate equivalence may conceal opposite source-specific effects",
+    "95% interval criterion is conservative relative to conventional 90% TOST interval; bootstrap coverage is approximate",
+    "failure to establish equivalence does not by itself establish a practically important difference"
+  ],
+  "margin": 10,
+  "mean_delta": 6.108695652173913,
+  "mean_returns": {
+    "seed0": 76.42608695652174,
+    "seed2": 70.31739130434784
+  },
+  "method": "stratified source-episode percentile bootstrap; one snapshot per independent episode",
+  "plan_sha256": "48dee430f5dc6b61c26d56451b338e4f480a1ab42f67fa8a409437c018a4e01b",
+  "sign": "seed0 minus seed2, paired within saved evaluation state",
+  "source_results": [
+    {
+      "ci_high": 13.130434782608695,
+      "ci_low": -5.960869565217391,
+      "mean_delta": 3.526086956521739,
+      "mean_returns": {
+        "seed0": 77.6608695652174,
+        "seed2": 74.13478260869566
+      },
+      "source": "seed0",
+      "states": 230,
+      "verdict": "inconclusive"
+    },
+    {
+      "ci_high": 17.482771739130445,
+      "ci_low": 0.017391304347826087,
+      "mean_delta": 8.691304347826087,
+      "mean_returns": {
+        "seed0": 75.19130434782609,
+        "seed2": 66.5
+      },
+      "source": "seed2",
+      "states": 230,
+      "verdict": "inconclusive"
+    }
+  ],
+  "source_weights": {
+    "seed0": 0.5,
+    "seed2": 0.5
+  },
+  "states": 460,
+  "stricter_margin_5": "inconclusive",
+  "verdict": "inconclusive"
+}

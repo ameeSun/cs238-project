@@ -1,0 +1,14 @@
+{
+  "target_policies": 5,
+  "primary_algorithm": "DQN",
+  "primary_protocol": "modern",
+  "game": "Breakout",
+  "policies": [
+    {"checkpoint": "seed0", "training_run": "atari-agents:DQN_modern:Breakout:0"},
+    {"checkpoint": "seed1", "training_run": "atari-agents:DQN_modern:Breakout:1"},
+    {"checkpoint": "seed2", "training_run": "atari-agents:DQN_modern:Breakout:2"}
+  ],
+  "missing_independent_runs": 2,
+  "status": "partial cohort; do not fabricate additional policies from correlated checkpoints",
+  "availability_evidence": "Upstream README reports three modern DQN seeds; HEAD requests for Breakout/3.tar and Breakout/4.tar returned HTTP 404"
+}

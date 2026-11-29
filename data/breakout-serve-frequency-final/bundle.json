@@ -1,0 +1,12 @@
+{
+  "files_sha256": {
+    "analysis-settings.json": "3d465d4b1cbecd87f2706e02cdee466e1503246a35e9be93f60a16faad930f7b",
+    "episodes.jsonl": "975be516562b37c78fc01c6856cbdf693da1f88120356b37af49e436f2f76943",
+    "frequency-report.json": "0fea79c5191b9310ae823c0b5eaf222ea6802cecd7dd826444d819a3e7d41542",
+    "frozen-plan.json": "7cd8adb1b3cae30691aa1fe2b17a01c2c7824094ff722afab974aa1f0dcaddad",
+    "return-summary.json": "a2e715d41ca149be41ade9be6c57d7e04c332114e5c26027631d6e80fba551f6",
+    "run.json": "85eb5b6fd2094cfb1eaf16ff62645b9e0b63ae4f10b66afcad8a2249ff380a40",
+    "summary.csv": "ef3bc8264ae5aebd5e47df761454463e7bbdda2fea803d5da4cdc23b3fcb6c17",
+    "summary.json": "9dedab3b108482159ba04cdc3f8f2c4e96ac62253918eb4958d551d1ae36ad53"
+  }
+}

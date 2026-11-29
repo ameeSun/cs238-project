@@ -1,0 +1,19 @@
+{
+  "capped": false,
+  "caveat": "Approximate 80% power at true difference zero; not a guarantee, especially if capped or the true difference is nonzero",
+  "copy_controls_passed": true,
+  "eligible_fraction": 1.0,
+  "evaluation_seconds": 150.55176299400046,
+  "final_attempts": 460,
+  "paired_sd_by_source": {
+    "seed0": 72.22559686222928,
+    "seed2": 57.1129075649832
+  },
+  "pilot_attempts": 40,
+  "pilot_plan_sha256": "42b888ffee50a9891a3693fa2d9647ee7bbf72ff7c5b024b2a8f48d5e6cb0ddc",
+  "pilot_states": 40,
+  "planning_sd": 65.10921997932236,
+  "records_sha256": "e3934b93a82bb0d42314570dcdfeba1cb516f57c73250eb89a25a1ad8d902a4f",
+  "rule": "N=ceil20(((1.959964+1.281552)*pilot_SD/10)^2 / eligibility), bounded to [200,600]; pilot means unused",
+  "target_eligible_states": 446
+}

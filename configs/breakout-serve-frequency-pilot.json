@@ -1,0 +1,148 @@
+{
+  "analysis": {
+    "agents": [
+      "seed0",
+      "seed2"
+    ],
+    "alpha": 0.05,
+    "bootstrap_repetitions": 20000,
+    "bootstrap_seed": 2026,
+    "comparison_family": "four intervals x each solo and descriptive solo mean = 12 contrasts",
+    "intervals": [
+      1,
+      10,
+      100,
+      1000
+    ],
+    "schedule_kinds": [
+      "periodic"
+    ],
+    "stopping": "fixed sample count; no outcome-dependent extension"
+  },
+  "experiment": {
+    "conditions": [
+      {
+        "agents": [
+          "seed0"
+        ],
+        "balanced": false,
+        "interval": 1000,
+        "kind": "solo",
+        "name": "seed0"
+      },
+      {
+        "agents": [
+          "seed2"
+        ],
+        "balanced": false,
+        "interval": 1000,
+        "kind": "solo",
+        "name": "seed2"
+      },
+      {
+        "agents": [
+          "seed0",
+          "seed0-copy"
+        ],
+        "balanced": false,
+        "interval": 1,
+        "kind": "periodic",
+        "name": "copy-seed0-1"
+      },
+      {
+        "agents": [
+          "seed0",
+          "seed0-copy"
+        ],
+        "balanced": false,
+        "interval": 1000,
+        "kind": "periodic",
+        "name": "copy-seed0-1000"
+      },
+      {
+        "agents": [
+          "seed2",
+          "seed2-copy"
+        ],
+        "balanced": false,
+        "interval": 1,
+        "kind": "periodic",
+        "name": "copy-seed2-1"
+      },
+      {
+        "agents": [
+          "seed2",
+          "seed2-copy"
+        ],
+        "balanced": false,
+        "interval": 1000,
+        "kind": "periodic",
+        "name": "copy-seed2-1000"
+      },
+      {
+        "agents": [
+          "seed0",
+          "seed2"
+        ],
+        "balanced": true,
+        "interval": 1,
+        "kind": "periodic",
+        "name": "periodic-1"
+      },
+      {
+        "agents": [
+          "seed0",
+          "seed2"
+        ],
+        "balanced": true,
+        "interval": 10,
+        "kind": "periodic",
+        "name": "periodic-10"
+      },
+      {
+        "agents": [
+          "seed0",
+          "seed2"
+        ],
+        "balanced": true,
+        "interval": 100,
+        "kind": "periodic",
+        "name": "periodic-100"
+      },
+      {
+        "agents": [
+          "seed0",
+          "seed2"
+        ],
+        "balanced": true,
+        "interval": 1000,
+        "kind": "periodic",
+        "name": "periodic-1000"
+      }
+    ],
+    "epsilon": 0.001,
+    "event_window": 10,
+    "game": "Breakout",
+    "horizon": 1000,
+    "max_frames": 108000,
+    "observation_stride": 0,
+    "seeds": [
+      {
+        "environment": 69000,
+        "exploration": 1069000,
+        "schedule": 2069000
+      },
+      {
+        "environment": 69001,
+        "exploration": 1069001,
+        "schedule": 2069001
+      }
+    ],
+    "split": "pilot",
+    "tau": 1000,
+    "trace": true
+  },
+  "max_bytes": 1073741824,
+  "max_seconds": 900,
+  "serve_rule": "breakout-ram101-zero-force-FIRE-v1; counts as ordinary scheduled decision; no exploration draw"
+}

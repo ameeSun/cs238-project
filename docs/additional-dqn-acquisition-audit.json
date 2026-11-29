@@ -1,0 +1,81 @@
+{
+  "additional_release_families": [
+    "MDQN_modern",
+    "DQN_classic_adam",
+    "C51_classic"
+  ],
+  "admitted_to_primary_cohort": 0,
+  "author_contacted": false,
+  "cleanrl_archived_source_sha256": "a62da65df6333d0c9c6f70062f960c60be75f34d7f55cbc2535cd4fd4cbc6979",
+  "cleanrl_candidates": [
+    {
+      "accepted": false,
+      "repository": "sdpkjc/BreakoutNoFrameskip-v4-dqn_atari-seed2",
+      "revision": "080a00863670765c1d9d0338d3cfa15cc44f687c",
+      "training_decisions": 1000000,
+      "training_seed": 2
+    },
+    {
+      "accepted": false,
+      "repository": "sdpkjc/BreakoutNoFrameskip-v4-dqn_atari-seed3",
+      "revision": "cd10e9f766f53b2eedfe3cbfdfc87ffa7eba759e",
+      "training_decisions": 1000000,
+      "training_seed": 3
+    }
+  ],
+  "dopamine": {
+    "accepted": false,
+    "jax_run1_and_run2_head_status": 403,
+    "listing_status": 401,
+    "range_get_reason": "Anonymous caller lacks storage.objects.get, or object may not exist",
+    "range_get_run1_status": 403,
+    "tf_run1_and_run2_index_head_status": 403,
+    "training_mismatch": [
+      "release-era Huber rather than MSE",
+      "SAME rather than VALID convolution padding"
+    ]
+  },
+  "downloaded": 0,
+  "draft_only_request": "docs/additional-dqn-author-request.md",
+  "existing_experiment_configs_changed": false,
+  "modern_run_3_and_4_head_status": 404,
+  "note": "HTTP results document the checked public URLs at investigation time, not an exhaustive proof that no matching runs exist anywhere",
+  "objective": "Obtain two further independent pretrained Breakout modern-DQN runs compatible with the existing cohort",
+  "outcome": "not_obtained",
+  "publisher_classic_objects": [
+    {
+      "name": "reinforcement_learning/atari_agents/DQN_classic_adam/Breakout/0.tar",
+      "size_bytes": 319831552
+    },
+    {
+      "name": "reinforcement_learning/atari_agents/DQN_classic_adam/Breakout/1.tar",
+      "size_bytes": 319959040
+    }
+  ],
+  "publisher_modern_listing_pagination": false,
+  "publisher_modern_objects": [
+    {
+      "name": "reinforcement_learning/atari_agents/DQN_modern/Breakout/0.tar",
+      "size_bytes": 319741952
+    },
+    {
+      "name": "reinforcement_learning/atari_agents/DQN_modern/Breakout/1.tar",
+      "size_bytes": 319741440
+    },
+    {
+      "name": "reinforcement_learning/atari_agents/DQN_modern/Breakout/2.tar",
+      "size_bytes": 319779840
+    }
+  ],
+  "recorded_utc": "2026-11-20T23:12:48.941239+00:00",
+  "reincarnating_rl": {
+    "accepted": false,
+    "exact_object_manifest_verified": false,
+    "inferred_run1_run2_ckpt399_head_status": 404,
+    "prefix_listing_status": 404,
+    "training_budget_frames": 400000000
+  },
+  "report": "docs/additional-dqn-source-research.md",
+  "requested": 2,
+  "training_performed": false
+}

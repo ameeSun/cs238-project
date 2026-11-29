@@ -1,0 +1,1030 @@
+{
+  "cases": [
+    {
+      "case_id": "seed0-50000",
+      "exploration_events": [
+        {
+          "action": 2,
+          "decision": 517,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50001",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 123,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 123,
+      "first_fire": {
+        "decision": 123,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 123
+    },
+    {
+      "case_id": "seed0-50002",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 598,
+          "greedy": 2
+        },
+        {
+          "action": 1,
+          "decision": 608,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 608,
+      "first_fire": {
+        "decision": 608,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 608
+    },
+    {
+      "case_id": "seed0-50003",
+      "exploration_events": [
+        {
+          "action": 0,
+          "decision": 311,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50006",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50007",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50008",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 162,
+          "greedy": 2
+        },
+        {
+          "action": 2,
+          "decision": 184,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50009",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50010",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50011",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 311,
+          "greedy": 2
+        },
+        {
+          "action": 3,
+          "decision": 373,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50012",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 647,
+          "greedy": 0
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50013",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50015",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 247,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 247,
+      "first_fire": {
+        "decision": 247,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 247
+    },
+    {
+      "case_id": "seed0-50016",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50017",
+      "exploration_events": [
+        {
+          "action": 2,
+          "decision": 476,
+          "greedy": 2
+        },
+        {
+          "action": 1,
+          "decision": 882,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 882,
+      "first_fire": {
+        "decision": 882,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 882
+    },
+    {
+      "case_id": "seed0-50018",
+      "exploration_events": [
+        {
+          "action": 0,
+          "decision": 281,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50019",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 516,
+          "greedy": 2
+        },
+        {
+          "action": 1,
+          "decision": 968,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 968,
+      "first_fire": {
+        "decision": 968,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 968
+    },
+    {
+      "case_id": "seed0-50021",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 350,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50022",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50023",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 51,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50024",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 703,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 703,
+      "first_fire": {
+        "decision": 703,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 703
+    },
+    {
+      "case_id": "seed0-50025",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 131,
+          "greedy": 2
+        },
+        {
+          "action": 2,
+          "decision": 831,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50027",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50029",
+      "exploration_events": [
+        {
+          "action": 0,
+          "decision": 915,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50030",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50031",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50033",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 287,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 287,
+      "first_fire": {
+        "decision": 287,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 287
+    },
+    {
+      "case_id": "seed0-50034",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 555,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50035",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 5,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50036",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50039",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 444,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 444,
+      "first_fire": {
+        "decision": 444,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 444
+    },
+    {
+      "case_id": "seed0-50040",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50041",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 877,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 877,
+      "first_fire": {
+        "decision": 877,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 877
+    },
+    {
+      "case_id": "seed0-50042",
+      "exploration_events": [
+        {
+          "action": 2,
+          "decision": 59,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50043",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50044",
+      "exploration_events": [
+        {
+          "action": 2,
+          "decision": 500,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50047",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50048",
+      "exploration_events": [
+        {
+          "action": 2,
+          "decision": 19,
+          "greedy": 2
+        },
+        {
+          "action": 0,
+          "decision": 481,
+          "greedy": 2
+        },
+        {
+          "action": 0,
+          "decision": 666,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50050",
+      "exploration_events": [
+        {
+          "action": 0,
+          "decision": 204,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50051",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 733,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 733,
+      "first_fire": {
+        "decision": 733,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 733
+    },
+    {
+      "case_id": "seed0-50052",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 489,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50053",
+      "exploration_events": [
+        {
+          "action": 0,
+          "decision": 970,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50054",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 676,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50055",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 598,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 598,
+      "first_fire": {
+        "decision": 598,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 598
+    },
+    {
+      "case_id": "seed0-50056",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 225,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 225,
+      "first_fire": {
+        "decision": 225,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 225
+    },
+    {
+      "case_id": "seed0-50057",
+      "exploration_events": [
+        {
+          "action": 0,
+          "decision": 336,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50058",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50060",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50061",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50062",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 790,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 790,
+      "first_fire": {
+        "decision": 790,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 790
+    },
+    {
+      "case_id": "seed0-50063",
+      "exploration_events": [
+        {
+          "action": 0,
+          "decision": 536,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50064",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 808,
+          "greedy": 2
+        },
+        {
+          "action": 2,
+          "decision": 936,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50065",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 691,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 691,
+      "first_fire": {
+        "decision": 691,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 691
+    },
+    {
+      "case_id": "seed0-50066",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 915,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50067",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50068",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50069",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 246,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50070",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50071",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50073",
+      "exploration_events": [
+        {
+          "action": 2,
+          "decision": 136,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50074",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 366,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 366,
+      "first_fire": {
+        "decision": 366,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 366
+    },
+    {
+      "case_id": "seed0-50075",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50076",
+      "exploration_events": [
+        {
+          "action": 0,
+          "decision": 825,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50077",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50078",
+      "exploration_events": [
+        {
+          "action": 0,
+          "decision": 145,
+          "greedy": 0
+        },
+        {
+          "action": 2,
+          "decision": 661,
+          "greedy": 0
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50079",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 420,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 420,
+      "first_fire": {
+        "decision": 420,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 420
+    },
+    {
+      "case_id": "seed0-50080",
+      "exploration_events": [
+        {
+          "action": 2,
+          "decision": 360,
+          "greedy": 2
+        },
+        {
+          "action": 1,
+          "decision": 936,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 936,
+      "first_fire": {
+        "decision": 936,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 936
+    },
+    {
+      "case_id": "seed0-50081",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50082",
+      "exploration_events": [
+        {
+          "action": 0,
+          "decision": 331,
+          "greedy": 2
+        },
+        {
+          "action": 0,
+          "decision": 929,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50083",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50084",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50085",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50086",
+      "exploration_events": [
+        {
+          "action": 3,
+          "decision": 149,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50087",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50089",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50091",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50092",
+      "exploration_events": [],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50094",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 597,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 597,
+      "first_fire": {
+        "decision": 597,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 597
+    },
+    {
+      "case_id": "seed0-50096",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 41,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 41,
+      "first_fire": {
+        "decision": 41,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 41
+    },
+    {
+      "case_id": "seed0-50097",
+      "exploration_events": [
+        {
+          "action": 1,
+          "decision": 132,
+          "greedy": 2
+        }
+      ],
+      "first_ball": 132,
+      "first_fire": {
+        "decision": 132,
+        "exploratory": true,
+        "greedy": 2
+      },
+      "verified_decisions": 132
+    },
+    {
+      "case_id": "seed0-50098",
+      "exploration_events": [
+        {
+          "action": 2,
+          "decision": 228,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    },
+    {
+      "case_id": "seed0-50099",
+      "exploration_events": [
+        {
+          "action": 0,
+          "decision": 42,
+          "greedy": 2
+        }
+      ],
+      "first_ball": null,
+      "first_fire": null,
+      "verified_decisions": 1000
+    }
+  ],
+  "exploratory_first_fire": 20,
+  "greedy_first_fire": 0,
+  "records_sha256": "90e4267e258a1a37610871027942ef044de64f32dcf08d3cb72d72be41dd681b",
+  "served": 20,
+  "unique_observations": 19,
+  "verified_decisions": 72668
+}

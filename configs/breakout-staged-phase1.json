@@ -1,0 +1,18 @@
+{
+  "cohort": "configs/breakout-staged-cohort.json",
+  "manifest": "configs/checkpoints.json",
+  "episodes_per_policy": 25,
+  "seed_start": 80000,
+  "serve_rule": "breakout-ram101-zero-force-FIRE-v1; counts as ordinary scheduled decision; no exploration draw",
+  "diagnostic_waiting_seeds": [83000,83001,83002,83003,83004],
+  "diagnostic_waiting_prefix_noops": 30,
+  "diagnostic_waiting_horizon": 200,
+  "diagnostic_waiting_epsilon": 0,
+  "copy_control_seeds": [82000,82001,82002],
+  "copy_control_interval": 10,
+  "copy_control_post_handoff_decisions": 50,
+  "bootstrap_seed": 2026,
+  "bootstrap_repetitions": 20000,
+  "confidence": 0.95,
+  "next_stage": "manual cohort completion and prospective Phase-2 freeze; no automatic switching launch"
+}

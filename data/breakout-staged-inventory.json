@@ -1,0 +1,13 @@
+{
+  "algorithm": "DQN",
+  "available": 3,
+  "complete": false,
+  "missing": 2,
+  "policies": [
+    "seed0",
+    "seed1",
+    "seed2"
+  ],
+  "protocol": "modern",
+  "target": 5
+}

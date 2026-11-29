@@ -1,0 +1,11 @@
+{
+  "files_sha256": {
+    "diagnosis.json": "6dd8fc5b837d7ae5d326c5ccd8e9c4e5a9352e8ec13aebb9c15b8bf714cf9ff0",
+    "probes.jsonl": "81968657f5b4d59a865741b95284f58f10617a31f79cb0ec6f5561d76980bc5c",
+    "exploration-audit.json": "d39ff8f732efec2ebfd8bee988b645634ea0634cb2e1cfb99185817649ba064c"
+  },
+  "notes": [
+    "Exploratory diagnostics on the existing 82 seed-0 waiting states; no new training or primary inference",
+    "Native state binaries and ROM/checkpoint assets remain outside Git"
+  ]
+}

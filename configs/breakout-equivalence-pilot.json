@@ -1,0 +1,13 @@
+{
+  "phase": "pilot",
+  "attempts_per_source": 20,
+  "source_seed_bases": {"seed0": 59000, "seed2": 59100},
+  "warmup_min": 250,
+  "warmup_max": 500,
+  "horizon": 1000,
+  "epsilon": 0.001,
+  "margin": 10,
+  "copies_per_source": 2,
+  "collection_seconds": 300,
+  "evaluation_seconds": 600
+}

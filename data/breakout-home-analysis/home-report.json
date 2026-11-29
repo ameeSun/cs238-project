@@ -1,0 +1,542 @@
+{
+  "distribution": "fixed decision 1000, conditional on survival and successful category classification",
+  "estimand": "up to 1000 decisions of unclipped continuation reward, stopping at episode termination",
+  "exploratory": true,
+  "family_size": 18,
+  "input_bundle_sha256": "0139573b60e6c1528fdee730509a86db1b06cb04cee5ed5ba5e55cf9e077d56b",
+  "limitations": [
+    "post-hoc analysis of existing outcomes",
+    "observational source-state distributions",
+    "common-launch states form an intervened distribution, not natural on-policy states",
+    "coarse matching leaves latent ball, paddle, brick, and trajectory differences",
+    "two policies; solo-score equivalence unestablished; no training-state coverage claim"
+  ],
+  "matched_strata": [
+    {
+      "V_other": 46.0,
+      "V_own": 243.0,
+      "category": "active_no_recent_reward",
+      "ci_high": null,
+      "ci_low": null,
+      "comparison": "shared_progress_stratum",
+      "home_advantage": 197.0,
+      "lives": 4,
+      "overlap_mass": 1,
+      "score_band": "50-99",
+      "source": "seed0",
+      "source_episodes": 1,
+      "sparse": true,
+      "states": 1
+    },
+    {
+      "V_other": 237.66666666666666,
+      "V_own": 258.0,
+      "category": "active_no_recent_reward",
+      "ci_high": 123.0,
+      "ci_low": -39.0,
+      "comparison": "shared_progress_stratum",
+      "home_advantage": 20.333333333333332,
+      "lives": 4,
+      "overlap_mass": 1,
+      "score_band": "50-99",
+      "source": "seed2",
+      "source_episodes": 3,
+      "sparse": true,
+      "states": 3
+    },
+    {
+      "V_other": 28.0,
+      "V_own": 147.0,
+      "category": "active_recent_reward",
+      "ci_high": null,
+      "ci_low": null,
+      "comparison": "shared_progress_stratum",
+      "home_advantage": 119.0,
+      "lives": 4,
+      "overlap_mass": 1,
+      "score_band": "25-49",
+      "source": "seed0",
+      "source_episodes": 1,
+      "sparse": true,
+      "states": 1
+    },
+    {
+      "V_other": 138.6,
+      "V_own": 146.7,
+      "category": "active_recent_reward",
+      "ci_high": 114.56708333333373,
+      "ci_low": -106.0,
+      "comparison": "shared_progress_stratum",
+      "home_advantage": 8.1,
+      "lives": 4,
+      "overlap_mass": 1,
+      "score_band": "25-49",
+      "source": "seed2",
+      "source_episodes": 10,
+      "sparse": false,
+      "states": 10
+    },
+    {
+      "V_other": 136.0,
+      "V_own": 342.0,
+      "category": "active_recent_reward",
+      "ci_high": null,
+      "ci_low": null,
+      "comparison": "shared_progress_stratum",
+      "home_advantage": 206.0,
+      "lives": 5,
+      "overlap_mass": 1,
+      "score_band": "25-49",
+      "source": "seed0",
+      "source_episodes": 1,
+      "sparse": true,
+      "states": 1
+    },
+    {
+      "V_other": 195.0,
+      "V_own": 278.0,
+      "category": "active_recent_reward",
+      "ci_high": null,
+      "ci_low": null,
+      "comparison": "shared_progress_stratum",
+      "home_advantage": 83.0,
+      "lives": 5,
+      "overlap_mass": 1,
+      "score_band": "25-49",
+      "source": "seed2",
+      "source_episodes": 1,
+      "sparse": true,
+      "states": 1
+    }
+  ],
+  "matching": "category x score band (<25,25-49,50-99,100+) x exact lives; shared fixed weights proportional to min source count",
+  "overlap": [
+    {
+      "adequately_supported": false,
+      "category": "active_no_recent_reward",
+      "counts": {
+        "seed0": 0,
+        "seed2": 3
+      },
+      "lives": 1,
+      "score_band": "25-49",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_no_recent_reward",
+      "counts": {
+        "seed0": 0,
+        "seed2": 11
+      },
+      "lives": 2,
+      "score_band": "25-49",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_no_recent_reward",
+      "counts": {
+        "seed0": 0,
+        "seed2": 21
+      },
+      "lives": 3,
+      "score_band": "25-49",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_no_recent_reward",
+      "counts": {
+        "seed0": 0,
+        "seed2": 8
+      },
+      "lives": 4,
+      "score_band": "25-49",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_no_recent_reward",
+      "counts": {
+        "seed0": 1,
+        "seed2": 0
+      },
+      "lives": 5,
+      "score_band": "25-49",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_no_recent_reward",
+      "counts": {
+        "seed0": 0,
+        "seed2": 2
+      },
+      "lives": 2,
+      "score_band": "50-99",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_no_recent_reward",
+      "counts": {
+        "seed0": 0,
+        "seed2": 4
+      },
+      "lives": 3,
+      "score_band": "50-99",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_no_recent_reward",
+      "counts": {
+        "seed0": 1,
+        "seed2": 3
+      },
+      "lives": 4,
+      "score_band": "50-99",
+      "shared": true
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_no_recent_reward",
+      "counts": {
+        "seed0": 0,
+        "seed2": 1
+      },
+      "lives": 5,
+      "score_band": "50-99",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_no_recent_reward",
+      "counts": {
+        "seed0": 1,
+        "seed2": 0
+      },
+      "lives": 3,
+      "score_band": "<25",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_no_recent_reward",
+      "counts": {
+        "seed0": 3,
+        "seed2": 0
+      },
+      "lives": 4,
+      "score_band": "<25",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_no_recent_reward",
+      "counts": {
+        "seed0": 7,
+        "seed2": 0
+      },
+      "lives": 5,
+      "score_band": "<25",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_recent_reward",
+      "counts": {
+        "seed0": 0,
+        "seed2": 3
+      },
+      "lives": 2,
+      "score_band": "25-49",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_recent_reward",
+      "counts": {
+        "seed0": 0,
+        "seed2": 16
+      },
+      "lives": 3,
+      "score_band": "25-49",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_recent_reward",
+      "counts": {
+        "seed0": 1,
+        "seed2": 10
+      },
+      "lives": 4,
+      "score_band": "25-49",
+      "shared": true
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_recent_reward",
+      "counts": {
+        "seed0": 1,
+        "seed2": 1
+      },
+      "lives": 5,
+      "score_band": "25-49",
+      "shared": true
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_recent_reward",
+      "counts": {
+        "seed0": 0,
+        "seed2": 1
+      },
+      "lives": 1,
+      "score_band": "50-99",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_recent_reward",
+      "counts": {
+        "seed0": 0,
+        "seed2": 5
+      },
+      "lives": 2,
+      "score_band": "50-99",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_recent_reward",
+      "counts": {
+        "seed0": 0,
+        "seed2": 2
+      },
+      "lives": 3,
+      "score_band": "50-99",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_recent_reward",
+      "counts": {
+        "seed0": 0,
+        "seed2": 1
+      },
+      "lives": 4,
+      "score_band": "50-99",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_recent_reward",
+      "counts": {
+        "seed0": 0,
+        "seed2": 1
+      },
+      "lives": 5,
+      "score_band": "50-99",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "active_recent_reward",
+      "counts": {
+        "seed0": 3,
+        "seed2": 0
+      },
+      "lives": 5,
+      "score_band": "<25",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "waiting_launch",
+      "counts": {
+        "seed0": 0,
+        "seed2": 1
+      },
+      "lives": 4,
+      "score_band": "25-49",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "waiting_launch",
+      "counts": {
+        "seed0": 4,
+        "seed2": 0
+      },
+      "lives": 4,
+      "score_band": "<25",
+      "shared": false
+    },
+    {
+      "adequately_supported": false,
+      "category": "waiting_launch",
+      "counts": {
+        "seed0": 78,
+        "seed2": 0
+      },
+      "lives": 5,
+      "score_band": "<25",
+      "shared": false
+    }
+  ],
+  "repetitions": 20000,
+  "seed": 2026,
+  "sign": "own continuation minus receiving-policy continuation; positive favors home policy",
+  "standardized": [
+    {
+      "V_other": 70.0,
+      "V_own": 244.0,
+      "ci_high": null,
+      "ci_low": null,
+      "home_advantage": 174.0,
+      "inference_supported": false,
+      "overlap_mass": 3,
+      "shared_strata": 3,
+      "source": "seed0",
+      "warning": "Insufficient source episodes in shared progress strata"
+    },
+    {
+      "V_other": 190.42222222222222,
+      "V_own": 227.5666666666667,
+      "ci_high": null,
+      "ci_low": null,
+      "home_advantage": 37.144444444444446,
+      "inference_supported": false,
+      "overlap_mass": 3,
+      "shared_strata": 3,
+      "source": "seed2",
+      "warning": "Insufficient source episodes in shared progress strata"
+    }
+  ],
+  "summary": [
+    {
+      "V_other": 52.66,
+      "V_own": 18.38,
+      "ci_high": -17.68329166666663,
+      "ci_low": -48.36,
+      "comparison": "all_classified_natural",
+      "home_advantage": -34.28,
+      "source": "seed0",
+      "source_episodes": 100,
+      "sparse": false,
+      "states": 100
+    },
+    {
+      "V_other": 43.926829268292686,
+      "V_own": 3.475609756097561,
+      "ci_high": -34.07044376693765,
+      "ci_low": -47.890243902439025,
+      "comparison": "waiting_launch",
+      "home_advantage": -40.451219512195124,
+      "source": "seed0",
+      "source_episodes": 82,
+      "sparse": false,
+      "states": 82
+    },
+    {
+      "V_other": 82.84615384615384,
+      "V_own": 64.61538461538461,
+      "ci_high": 56.74391025641056,
+      "ci_low": -83.47970085470085,
+      "comparison": "active_no_recent_reward",
+      "home_advantage": -18.23076923076923,
+      "source": "seed0",
+      "source_episodes": 13,
+      "sparse": false,
+      "states": 13
+    },
+    {
+      "V_other": 117.4,
+      "V_own": 142.6,
+      "ci_high": 188.6,
+      "ci_low": -169.6,
+      "comparison": "active_recent_reward",
+      "home_advantage": 25.2,
+      "source": "seed0",
+      "source_episodes": 5,
+      "sparse": true,
+      "states": 5
+    },
+    {
+      "V_other": 42.353658536585364,
+      "V_own": 45.548780487804876,
+      "ci_high": 18.64778116531173,
+      "ci_low": -8.681639566395663,
+      "comparison": "common_launch_from_waiting",
+      "home_advantage": 3.1951219512195124,
+      "source": "seed0",
+      "source_episodes": 82,
+      "sparse": false,
+      "states": 82
+    },
+    {
+      "V_other": 118.72340425531915,
+      "V_own": 139.59574468085106,
+      "ci_high": 63.78498817966914,
+      "ci_low": -22.244813829787233,
+      "comparison": "all_classified_natural",
+      "home_advantage": 20.872340425531913,
+      "source": "seed2",
+      "source_episodes": 94,
+      "sparse": false,
+      "states": 94
+    },
+    {
+      "V_other": 0.0,
+      "V_own": 0.0,
+      "ci_high": null,
+      "ci_low": null,
+      "comparison": "waiting_launch",
+      "home_advantage": 0.0,
+      "source": "seed2",
+      "source_episodes": 1,
+      "sparse": true,
+      "states": 1
+    },
+    {
+      "V_other": 113.75471698113208,
+      "V_own": 146.71698113207546,
+      "ci_high": 89.83440775681345,
+      "ci_low": -26.67303459119497,
+      "comparison": "active_no_recent_reward",
+      "home_advantage": 32.9622641509434,
+      "source": "seed2",
+      "source_episodes": 53,
+      "sparse": false,
+      "states": 53
+    },
+    {
+      "V_other": 128.275,
+      "V_own": 133.65,
+      "ci_high": 71.30621527777839,
+      "ci_low": -60.62795138888889,
+      "comparison": "active_recent_reward",
+      "home_advantage": 5.375,
+      "source": "seed2",
+      "source_episodes": 40,
+      "sparse": false,
+      "states": 40
+    },
+    {
+      "V_other": 108.0,
+      "V_own": 206.0,
+      "ci_high": null,
+      "ci_low": null,
+      "comparison": "common_launch_from_waiting",
+      "home_advantage": 98.0,
+      "source": "seed2",
+      "source_episodes": 1,
+      "sparse": true,
+      "states": 1
+    }
+  ],
+  "uncertainty": "source-episode paired bootstrap; Bonferroni across ten marginal, two per shared stratum, and two standardized contrasts"
+}

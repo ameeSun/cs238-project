@@ -1,10 +1,25 @@
-# Frozen-policy Atari handoff study
+# CS238 Project: Policy Handoff Experiments
+
+## CS238 Project: Pendulum Policy Handoffs
+
+How does a reinforcement learning policy continue from a state reached by another policy? In this experiment, two pretrained Soft Actor-Critic policies each ran `Pendulum-v1` episodes from the same ten reset seeds. Both policies then continued from each simulator state saved after steps 25 and 150. The experiment recorded 20 original episodes, 40 snapshots, 80 continuations, and 13,000 transitions.
+
+The policies averaged −131.17 and −132.74 on their standalone episodes. Relative to the original donor's continuation from the same state, switching from A to B changed mean return by −0.151 after step 25 and −0.054 after step 150. Switching from B to A changed it by +0.109 and +0.055, respectively. A separate restoration check reproduced all 1,350 transitions when the donor resumed its own saved state. The two policies have different weights, but conflicting seed metadata leave their independent training unconfirmed.
+
+- [Experiment setup and reproduction commands](handoff/README.md)
+- [Observations and limitations](handoff/observations.md)
+- [Results index](handoff/results/README.md) with raw data, tables, figures, and restoration diagnostics
+- [Evaluation code](handoff/src/) and [state adapter tests](handoff/tests/)
+
+---
+
+## Frozen-policy Atari handoff study
 
 Evaluate how frozen modern DQN policies perform after a controller handoff. The primary experiment compares two continuations from the same saved state at tau=1,000 decisions for H=1,000 decisions. No new RL training is performed. The immediate Breakout study tests the existing three policies without asserting equal skill; the original score-matched study remains a separate scope.
 
 Implementation and methods are in [the spec](docs/frozen-policy-evaluation-spec.md) and [methods/status](docs/methods-and-status.md). **The 600-attempt Breakout handoff study is complete.** It does not establish a general switching penalty: two directions improved continuation returns, and four negative estimates remained uncertain. See [the directional results and intervals](docs/breakout-directional-report.md) and [the earlier calibration report](docs/breakout-calibration-report.md). The protocol was frozen before inspecting different-policy outcomes.
 
-## Directional handoff study
+### Directional handoff study
 
 The current question is whether replacing one existing policy with another changes continuation reward. It does not require an equal-skill claim. The frozen protocol tests all six directions among three training seeds, with 100 source attempts per direction at tau=H=1,000 decisions and epsilon=0.001. It reports eligibility, each directional effect, six-comparison Bonferroni-adjusted bootstrap intervals, and a dependence-preserving secondary aggregate.
 
@@ -24,7 +39,7 @@ Full trace audits require the local ignored run directories. Output directories 
 python3 -m switching reproduce-directional --bundle data/breakout-directional
 ```
 
-## Full-game follow-up
+### Full-game follow-up
 
 The [full-game and matching follow-up](docs/breakout-followup-protocol.md) completed 1,000 calibration and 1,000 final episodes. None of the 12 adjusted full-game comparisons established a gain or loss. Solo-score equivalence was not established, so the conditional matched-policy handoffs were skipped.
 
@@ -44,14 +59,14 @@ The [staged Phase-1 calibration](docs/breakout-staged-phase1-report.md) is compl
 
 The [additional-checkpoint acquisition audit](docs/additional-dqn-source-research.md) found no two verified compatible additions in the checked public sources. The complete publisher inventory contains only modern-DQN runs 0–2; other documented DQN releases differ in training protocol or have inaccessible artifacts. No candidate weights were admitted and no training was started. A [maintainer request](docs/additional-dqn-author-request.md) is drafted but has not been sent.
 
-## Prepared Linux runtime
+### Prepared Linux runtime
 
 The local `atari-study` Colima profile runs an isolated Linux VM using 2 CPUs and 4 GiB RAM. Its Docker context is `colima-atari-study`; the default context is unchanged. The image `cs238-atari:modern` uses Linux/amd64 under existing Rosetta support and passes the dependency import checks, including OpenCV. Python is 3.9.25 and Torch is the 1.11.0 CPU build; this is compatible with the original version families, not a reproduction of the original Python patch level or CUDA build. See [the Linux compatibility report](docs/compatibility-linux.json).
 
 The three final step-50000000 Breakout checkpoints have been retrieved and hash-verified; [the candidate manifest](configs/checkpoints.json) records their provenance. They are candidates, not yet score-matched agents. Binary weights and ROMs are ignored by Git and excluded from Docker builds.
 
 ```sh
-# Start the prepared profile if it is stopped.
+## Start the prepared profile if it is stopped.
 colima start atari-study
 bash scripts/linux.sh doctor
 bash scripts/linux.sh validate --manifest configs/checkpoints.json --output results/validation
@@ -62,7 +77,7 @@ This workspace has the authorized ROM installed locally. Fresh checkouts need a 
 
 To rebuild on another compatible Docker host, run `docker build --platform linux/amd64 -t cs238-atari:modern .`. The Linux launcher is offline and limits each evaluation container to 2 CPUs and 3 GiB RAM. Set `ATARI_DOCKER_CONTEXT` if using another Docker context. Stop the local VM with `colima stop atari-study` when finished.
 
-## Environment and checks
+### Environment and checks
 
 Use Python 3.9. The original dependency versions are pinned; their CUDA-specific upstream build is not assumed equivalent to this CPU execution environment. The core runner/statistics require only the standard library. Real inference requires the optional original environment.
 
@@ -79,7 +94,7 @@ python3 -m venv .venv
 
 Source retrieval uses `gh` and pins atari-agents revision `263f877a3a77b37481af657415e53fa694035726`. Sources remain unmodified under ignored `third_party/`. The optional original-inference test uses synthetic weights and does not require a ROM; it skips when sources/dependencies are absent. Install a licensed ROM through ALE's supported import mechanism, or review AutoROM's license and run AutoROM yourself. `doctor` reports ROM availability.
 
-## Checkpoints and pilot
+### Checkpoints and pilot
 
 Start with one consistently selected checkpoint from each modern DQN training seed, rather than treating snapshots of a run as independent agents. Inspect archive headers, then retrieve a named member with HTTP ranges. The tool rejects servers that try to return a full archive and enforces a transfer budget.
 
@@ -97,7 +112,7 @@ Repeat only for needed seeds/candidates. Copy `configs/checkpoints.template.json
 
 The pilot records wall time and full-episode decisions per second. Use it to budget the entire condition grid before fixing counts. Defaults cap a pilot/calibration command at ten minutes and 256 MiB of trace data; a cap aborts with a failed run manifest, rather than reporting partial data as completed episodes. Output directories must be new.
 
-## Original score-matched scope: calibration, selection, and final plan
+### Original score-matched scope: calibration, selection, and final plan
 
 The following counts and seed ranges are examples, not accepted final study settings. Review the selection rule template and choose its reference score and minimum acceptable solo score. Generate calibration solo conditions, then analyze only completed, hash-verified runs.
 
@@ -119,7 +134,7 @@ Freeze reviewed choices explicitly. Substitute actual positive numerical limits 
 
 Final execution rejects overlapping calibration/final environment seeds, unselected agents, changed checkpoints/configurations/validation reports, an incompatible current environment, or missing real-ALE validation. Caps apply per command when a plan contains several configurations. Keep stopping decisions independent of final effect estimates. Epsilon-zero diagnostics require their own frozen configuration.
 
-## Analysis and example videos
+### Analysis and example videos
 
 ```sh
 .venv/bin/python -m pip install -e '.[plots]'
@@ -131,7 +146,7 @@ Generic `analyze` writes JSON/CSV summaries, source-episode bootstrap intervals,
 
 Videos replay saved requested actions and verify observations, rewards, and termination against the original trace. They require trace logging and matching ROM/environment settings. Largest observed losses/gains are labeled descriptive extremes. Visitation mismatch uses receiving-agent calibration solo observations and does not prove absence from training. Three training seeds limit generalization; pairs sharing an agent are dependent.
 
-## Provenance
+### Provenance
 
 Each run writes its configuration, seeds, project revision/dirty status, upstream source hashes, checkpoint hashes, dependencies, ROM hash, action mapping, environment settings, status, and result-file hash. Full traces distinguish agent decisions from emulator frames and record requested actions, rewards, lives, controllers, handoffs, and termination reasons. ALE's frame-limit/game-over ambiguity at the cap is recorded explicitly. Runs are single-process and single-threaded because upstream action selection uses global Torch RNG state.
 

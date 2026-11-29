@@ -1,0 +1,28 @@
+{
+  "run_id": "pendulum-handoff-v1",
+  "started_utc": "2026-11-15T07:20:48.683093+00:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "python": "3.12.0 (main, Apr  2 2026, 16:11:23) [Clang 17.0.0 (clang-1700.6.3.2)]",
+  "git_commit_at_start": "acbc9db2dc013caf645340161ef1badc7eda12c7",
+  "git_error": "",
+  "pip_freeze_stderr": "Error processing line 1 of <home>/.pyenv/versions/3.12.0/lib/python3.12/site-packages/zope_schema-4.6.0.dev0-nspkg.pth:\n\n  Traceback (most recent call last):\n    File \"<frozen site>\", line 186, in addpackage\n    File \"<string>\", line 1, in <module>\n    File \"<frozen importlib._bootstrap>\", line 810, in module_from_spec\n  AttributeError: 'NoneType' object has no attribute 'loader'\n\nRemainder of file ignored\nWARNING: The directory '<home>/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.\n",
+  "pip_freeze_exit_code": 0,
+  "checkpoint_inventory": "checkpoint_inventory.json",
+  "device": "cpu",
+  "rng": "Gymnasium reset(seed); deterministic policy, torch CPU threads=1; bootstrap separate",
+  "python_environment_note": "venv uses system site packages; see pip freeze and startup warning",
+  "wall_seconds": 3.009608833002858,
+  "warnings": [
+    "UserWarning: You loaded a model that was trained using OpenAI Gym. We strongly recommend transitioning to Gymnasium by saving that model again. (<workspace>/handoff/.venv/lib/python3.12/site-packages/stable_baselines3/common/vec_env/patch_gym.py:95)",
+    "UserWarning: You loaded a model that was trained using OpenAI Gym. We strongly recommend transitioning to Gymnasium by saving that model again. (<workspace>/handoff/.venv/lib/python3.12/site-packages/stable_baselines3/common/vec_env/patch_gym.py:95)",
+    "UserWarning: You loaded a model that was trained using OpenAI Gym. We strongly recommend transitioning to Gymnasium by saving that model again. (<workspace>/handoff/.venv/lib/python3.12/site-packages/stable_baselines3/common/vec_env/patch_gym.py:95)",
+    "UserWarning: You loaded a model that was trained using OpenAI Gym. We strongly recommend transitioning to Gymnasium by saving that model again. (<workspace>/handoff/.venv/lib/python3.12/site-packages/stable_baselines3/common/vec_env/patch_gym.py:95)"
+  ],
+  "exception": null,
+  "completed_utc": "2026-11-15T07:20:50.831379+00:00",
+  "experiment_source_commit": "ca50ac7 (source was uncommitted at run start; this later commit contains the same bytes)",
+  "experiment_source_sha256": "9629d80fabeb71c260dd5398b2d97e37b4131e48e1822fc980157df20fb8db8e",
+  "config_sha256": "c6f85da00f97ca563250a774ebe28e82f9ad153f8f19a94d6b02033d9da56080",
+  "post_run_provenance_note": "Source and configuration hashes were added after the run; experiment data was not regenerated.",
+  "public_copy_note": "Local paths in diagnostic logs were replaced with <home> and <workspace>. The public freeze includes the experiment dependencies. The commit identifiers refer to the original workspace history."
+}

@@ -1,0 +1,29 @@
+{
+  "selection": "one final checkpoint per independent training run, no full-archive payload downloads",
+  "records": [
+    {
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Seaquest/0.tar",
+      "member": "DQN_modern/Seaquest/0/model_50000000.gz",
+      "sha256": "39e30b7b69f0713074fb116675f2b2572964e208777cb4cdea3577e05e7ee3ce",
+      "path": "checkpoints/Seaquest/0/model_50000000.gz",
+      "bytes_transferred": 6401188,
+      "archive_etag": "\"a3578d9e470c2a0438eacb9a86535424\""
+    },
+    {
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Seaquest/1.tar",
+      "member": "DQN_modern/Seaquest/1/model_50000000.gz",
+      "sha256": "800217dae044829865493de29f0eab1bc2972eb6c5ba754d55df12a9a04a4c56",
+      "path": "checkpoints/Seaquest/1/model_50000000.gz",
+      "bytes_transferred": 6409083,
+      "archive_etag": "\"c8e41a32c8ec36bb948f221afd00a058\""
+    },
+    {
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Seaquest/2.tar",
+      "member": "DQN_modern/Seaquest/2/model_50000000.gz",
+      "sha256": "13ce52b1ac4c3b439e419f6d2a631a715877a67ad457c22fac62f820a854cd84",
+      "path": "checkpoints/Seaquest/2/model_50000000.gz",
+      "bytes_transferred": 6403478,
+      "archive_etag": "\"1f9c1cbf963b0c552d167f0cdcf1c756\""
+    }
+  ]
+}

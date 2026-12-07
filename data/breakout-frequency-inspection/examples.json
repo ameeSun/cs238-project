@@ -1,0 +1,46 @@
+[
+  {
+    "episode_id": "periodic-1:70060:0",
+    "return_": 204.0,
+    "event": {
+      "start_decision": 143,
+      "initial_gap": 34.0,
+      "large_gap": true,
+      "outcome": "rebound",
+      "end_decision": 150
+    }
+  },
+  {
+    "episode_id": "periodic-1:70060:0",
+    "return_": 204.0,
+    "event": {
+      "start_decision": 505,
+      "initial_gap": 20.0,
+      "large_gap": false,
+      "outcome": "life_loss",
+      "end_decision": 515
+    }
+  },
+  {
+    "episode_id": "periodic-100:70060:0",
+    "return_": 135.0,
+    "event": {
+      "start_decision": 104,
+      "initial_gap": 84.0,
+      "large_gap": true,
+      "outcome": "rebound",
+      "end_decision": 112
+    }
+  },
+  {
+    "episode_id": "periodic-100:70060:0",
+    "return_": 135.0,
+    "event": {
+      "start_decision": 176,
+      "initial_gap": 5.0,
+      "large_gap": false,
+      "outcome": "life_loss",
+      "end_decision": 186
+    }
+  }
+]

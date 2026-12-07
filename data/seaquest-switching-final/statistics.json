@@ -1,0 +1,1269 @@
+{
+  "family_scope": "Full-game and paired questions have separately declared error-control families; no pooled cross-family significance claim",
+  "full_game": {
+    "comparisons": [
+      {
+        "baseline": "seed0",
+        "condition": "periodic-seed0-seed1-K1",
+        "constant": false,
+        "family_ci_high": -1885.4,
+        "family_ci_low": -3065.25625,
+        "interval": 1,
+        "mean_delta": -2491.7,
+        "pair": [
+          "seed0",
+          "seed1"
+        ],
+        "pointwise_ci_high": -2126.2,
+        "pointwise_ci_low": -2848.3025000000002,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed1",
+        "condition": "periodic-seed0-seed1-K1",
+        "constant": false,
+        "family_ci_high": -2966.7775000000024,
+        "family_ci_low": -3997.51125,
+        "interval": 1,
+        "mean_delta": -3489.8,
+        "pair": [
+          "seed0",
+          "seed1"
+        ],
+        "pointwise_ci_high": -3172.0,
+        "pointwise_ci_low": -3807.0,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "solo_mean_descriptive",
+        "condition": "periodic-seed0-seed1-K1",
+        "constant": false,
+        "family_ci_high": -2544.1721875000003,
+        "family_ci_low": -3405.4568750000003,
+        "interval": 1,
+        "mean_delta": -2990.75,
+        "pair": [
+          "seed0",
+          "seed1"
+        ],
+        "pointwise_ci_high": -2723.5,
+        "pointwise_ci_low": -3251.6525,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed0",
+        "condition": "periodic-seed0-seed1-K10",
+        "constant": false,
+        "family_ci_high": -498.1,
+        "family_ci_low": -1818.97875,
+        "interval": 10,
+        "mean_delta": -1169.5,
+        "pair": [
+          "seed0",
+          "seed1"
+        ],
+        "pointwise_ci_high": -761.2,
+        "pointwise_ci_low": -1569.4,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed1",
+        "condition": "periodic-seed0-seed1-K10",
+        "constant": false,
+        "family_ci_high": -1579.4887500000011,
+        "family_ci_low": -2748.1349999999998,
+        "interval": 10,
+        "mean_delta": -2167.6,
+        "pair": [
+          "seed0",
+          "seed1"
+        ],
+        "pointwise_ci_high": -1808.3950000000013,
+        "pointwise_ci_low": -2524.2,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "solo_mean_descriptive",
+        "condition": "periodic-seed0-seed1-K10",
+        "constant": false,
+        "family_ci_high": -1142.0775000000024,
+        "family_ci_low": -2173.2953125,
+        "interval": 10,
+        "mean_delta": -1668.55,
+        "pair": [
+          "seed0",
+          "seed1"
+        ],
+        "pointwise_ci_high": -1351.8,
+        "pointwise_ci_low": -1982.4,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed0",
+        "condition": "periodic-seed0-seed1-K100",
+        "constant": false,
+        "family_ci_high": -1247.9443750000007,
+        "family_ci_low": -2517.300625,
+        "interval": 100,
+        "mean_delta": -1873.0,
+        "pair": [
+          "seed0",
+          "seed1"
+        ],
+        "pointwise_ci_high": -1485.6,
+        "pointwise_ci_low": -2263.0,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed1",
+        "condition": "periodic-seed0-seed1-K100",
+        "constant": false,
+        "family_ci_high": -2235.433125000002,
+        "family_ci_low": -3505.766875,
+        "interval": 100,
+        "mean_delta": -2871.1,
+        "pair": [
+          "seed0",
+          "seed1"
+        ],
+        "pointwise_ci_high": -2475.3,
+        "pointwise_ci_low": -3266.1,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "solo_mean_descriptive",
+        "condition": "periodic-seed0-seed1-K100",
+        "constant": false,
+        "family_ci_high": -1835.65,
+        "family_ci_low": -2915.3668749999997,
+        "interval": 100,
+        "mean_delta": -2372.05,
+        "pair": [
+          "seed0",
+          "seed1"
+        ],
+        "pointwise_ci_high": -2044.8987500000003,
+        "pointwise_ci_low": -2701.4,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed0",
+        "condition": "periodic-seed0-seed1-K1000",
+        "constant": false,
+        "family_ci_high": -101.67687500000757,
+        "family_ci_low": -1395.77875,
+        "interval": 1000,
+        "mean_delta": -757.5,
+        "pair": [
+          "seed0",
+          "seed1"
+        ],
+        "pointwise_ci_high": -357.2,
+        "pointwise_ci_low": -1153.6025,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed1",
+        "condition": "periodic-seed0-seed1-K1000",
+        "constant": false,
+        "family_ci_high": -1184.8662500000034,
+        "family_ci_low": -2329.5475,
+        "interval": 1000,
+        "mean_delta": -1755.6,
+        "pair": [
+          "seed0",
+          "seed1"
+        ],
+        "pointwise_ci_high": -1400.3975000000007,
+        "pointwise_ci_low": -2111.1,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "solo_mean_descriptive",
+        "condition": "periodic-seed0-seed1-K1000",
+        "constant": false,
+        "family_ci_high": -749.8109375000015,
+        "family_ci_low": -1760.2678125,
+        "interval": 1000,
+        "mean_delta": -1256.55,
+        "pair": [
+          "seed0",
+          "seed1"
+        ],
+        "pointwise_ci_high": -945.2987500000003,
+        "pointwise_ci_low": -1566.25,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed0",
+        "condition": "periodic-seed0-seed2-K1",
+        "constant": false,
+        "family_ci_high": -1445.1550000000045,
+        "family_ci_low": -2700.989375,
+        "interval": 1,
+        "mean_delta": -2079.1,
+        "pair": [
+          "seed0",
+          "seed2"
+        ],
+        "pointwise_ci_high": -1684.4,
+        "pointwise_ci_low": -2467.2,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed2",
+        "condition": "periodic-seed0-seed2-K1",
+        "constant": false,
+        "family_ci_high": -4077.5443750000004,
+        "family_ci_low": -5031.6224999999995,
+        "interval": 1,
+        "mean_delta": -4566.6,
+        "pair": [
+          "seed0",
+          "seed2"
+        ],
+        "pointwise_ci_high": -4267.4,
+        "pointwise_ci_low": -4857.4,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "solo_mean_descriptive",
+        "condition": "periodic-seed0-seed2-K1",
+        "constant": false,
+        "family_ci_high": -2894.8887500000014,
+        "family_ci_low": -3744.5834375,
+        "interval": 1,
+        "mean_delta": -3322.85,
+        "pair": [
+          "seed0",
+          "seed2"
+        ],
+        "pointwise_ci_high": -3055.8987500000003,
+        "pointwise_ci_low": -3586.35,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed0",
+        "condition": "periodic-seed0-seed2-K10",
+        "constant": false,
+        "family_ci_high": -478.8443750000006,
+        "family_ci_low": -1841.645,
+        "interval": 10,
+        "mean_delta": -1161.3,
+        "pair": [
+          "seed0",
+          "seed2"
+        ],
+        "pointwise_ci_high": -740.4975000000006,
+        "pointwise_ci_low": -1577.6,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed2",
+        "condition": "periodic-seed0-seed2-K10",
+        "constant": false,
+        "family_ci_high": -3045.6550000000047,
+        "family_ci_low": -4221.12375,
+        "interval": 10,
+        "mean_delta": -3648.8,
+        "pair": [
+          "seed0",
+          "seed2"
+        ],
+        "pointwise_ci_high": -3283.4,
+        "pointwise_ci_low": -4005.7,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "solo_mean_descriptive",
+        "condition": "periodic-seed0-seed2-K10",
+        "constant": false,
+        "family_ci_high": -1881.7831250000017,
+        "family_ci_low": -2921.11125,
+        "interval": 10,
+        "mean_delta": -2405.05,
+        "pair": [
+          "seed0",
+          "seed2"
+        ],
+        "pointwise_ci_high": -2081.9,
+        "pointwise_ci_low": -2724.2012499999996,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed0",
+        "condition": "periodic-seed0-seed2-K100",
+        "constant": false,
+        "family_ci_high": -402.17687500000756,
+        "family_ci_low": -1887.945,
+        "interval": 100,
+        "mean_delta": -1155.0,
+        "pair": [
+          "seed0",
+          "seed2"
+        ],
+        "pointwise_ci_high": -690.1,
+        "pointwise_ci_low": -1612.4,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed2",
+        "condition": "periodic-seed0-seed2-K100",
+        "constant": false,
+        "family_ci_high": -2955.5443750000004,
+        "family_ci_low": -4293.33375,
+        "interval": 100,
+        "mean_delta": -3642.5,
+        "pair": [
+          "seed0",
+          "seed2"
+        ],
+        "pointwise_ci_high": -3225.2975000000006,
+        "pointwise_ci_low": -4051.4025,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "solo_mean_descriptive",
+        "condition": "periodic-seed0-seed2-K100",
+        "constant": false,
+        "family_ci_high": -1771.7887500000013,
+        "family_ci_low": -3006.0228125000003,
+        "interval": 100,
+        "mean_delta": -2398.75,
+        "pair": [
+          "seed0",
+          "seed2"
+        ],
+        "pointwise_ci_high": -2017.6487500000003,
+        "pointwise_ci_low": -2774.6012499999997,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed0",
+        "condition": "periodic-seed0-seed2-K1000",
+        "constant": false,
+        "family_ci_high": -116.44437500000059,
+        "family_ci_low": -1440.323125,
+        "interval": 1000,
+        "mean_delta": -789.6,
+        "pair": [
+          "seed0",
+          "seed2"
+        ],
+        "pointwise_ci_high": -377.99750000000057,
+        "pointwise_ci_low": -1195.8,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed2",
+        "condition": "periodic-seed0-seed2-K1000",
+        "constant": false,
+        "family_ci_high": -2613.8887500000014,
+        "family_ci_low": -3908.645,
+        "interval": 1000,
+        "mean_delta": -3277.1,
+        "pair": [
+          "seed0",
+          "seed2"
+        ],
+        "pointwise_ci_high": -2879.1,
+        "pointwise_ci_low": -3670.0,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "solo_mean_descriptive",
+        "condition": "periodic-seed0-seed2-K1000",
+        "constant": false,
+        "family_ci_high": -1485.4831250000018,
+        "family_ci_low": -2565.655625,
+        "interval": 1000,
+        "mean_delta": -2033.35,
+        "pair": [
+          "seed0",
+          "seed2"
+        ],
+        "pointwise_ci_high": -1695.85,
+        "pointwise_ci_low": -2365.65,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed1",
+        "condition": "periodic-seed1-seed2-K1",
+        "constant": false,
+        "family_ci_high": 1561.3337499999964,
+        "family_ci_low": 87.3775,
+        "interval": 1,
+        "mean_delta": 819.8,
+        "pair": [
+          "seed1",
+          "seed2"
+        ],
+        "pointwise_ci_high": 1270.6,
+        "pointwise_ci_low": 368.0,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed2",
+        "condition": "periodic-seed1-seed2-K1",
+        "constant": false,
+        "family_ci_high": 79.91124999999883,
+        "family_ci_low": -1412.4012500000001,
+        "interval": 1,
+        "mean_delta": -669.6,
+        "pair": [
+          "seed1",
+          "seed2"
+        ],
+        "pointwise_ci_high": -215.6,
+        "pointwise_ci_low": -1118.2,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "solo_mean_descriptive",
+        "condition": "periodic-seed1-seed2-K1",
+        "constant": false,
+        "family_ci_high": 737.2556249999994,
+        "family_ci_low": -603.568125,
+        "interval": 1,
+        "mean_delta": 75.1,
+        "pair": [
+          "seed1",
+          "seed2"
+        ],
+        "pointwise_ci_high": 481.00249999999943,
+        "pointwise_ci_low": -331.30249999999995,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed1",
+        "condition": "periodic-seed1-seed2-K10",
+        "constant": false,
+        "family_ci_high": 1061.8224999999977,
+        "family_ci_low": -53.8,
+        "interval": 10,
+        "mean_delta": 499.8,
+        "pair": [
+          "seed1",
+          "seed2"
+        ],
+        "pointwise_ci_high": 842.8,
+        "pointwise_ci_low": 157.99500000000006,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed2",
+        "condition": "periodic-seed1-seed2-K10",
+        "constant": false,
+        "family_ci_high": -377.7100000000093,
+        "family_ci_low": -1580.1575,
+        "interval": 10,
+        "mean_delta": -989.6,
+        "pair": [
+          "seed1",
+          "seed2"
+        ],
+        "pointwise_ci_high": -618.0,
+        "pointwise_ci_low": -1355.0,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "solo_mean_descriptive",
+        "condition": "periodic-seed1-seed2-K10",
+        "constant": false,
+        "family_ci_high": 245.23499999998603,
+        "family_ci_low": -722.93375,
+        "interval": 10,
+        "mean_delta": -244.9,
+        "pair": [
+          "seed1",
+          "seed2"
+        ],
+        "pointwise_ci_high": 53.002499999999415,
+        "pointwise_ci_low": -543.5,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed1",
+        "condition": "periodic-seed1-seed2-K100",
+        "constant": false,
+        "family_ci_high": 876.2,
+        "family_ci_low": -376.66749999999996,
+        "interval": 100,
+        "mean_delta": 247.4,
+        "pair": [
+          "seed1",
+          "seed2"
+        ],
+        "pointwise_ci_high": 634.4049999999988,
+        "pointwise_ci_low": -136.8,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed2",
+        "condition": "periodic-seed1-seed2-K100",
+        "constant": false,
+        "family_ci_high": -614.2862500000222,
+        "family_ci_low": -1839.35625,
+        "interval": 100,
+        "mean_delta": -1242.0,
+        "pair": [
+          "seed1",
+          "seed2"
+        ],
+        "pointwise_ci_high": -864.4,
+        "pointwise_ci_low": -1615.405,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "solo_mean_descriptive",
+        "condition": "periodic-seed1-seed2-K100",
+        "constant": false,
+        "family_ci_high": 39.17812499999709,
+        "family_ci_low": -1032.589375,
+        "interval": 100,
+        "mean_delta": -497.3,
+        "pair": [
+          "seed1",
+          "seed2"
+        ],
+        "pointwise_ci_high": -169.09750000000057,
+        "pointwise_ci_low": -822.3,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed1",
+        "condition": "periodic-seed1-seed2-K1000",
+        "constant": false,
+        "family_ci_high": 1203.1337499999966,
+        "family_ci_low": 54.243750000000006,
+        "interval": 1000,
+        "mean_delta": 627.2,
+        "pair": [
+          "seed1",
+          "seed2"
+        ],
+        "pointwise_ci_high": 977.8049999999988,
+        "pointwise_ci_low": 273.8,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "seed2",
+        "condition": "periodic-seed1-seed2-K1000",
+        "constant": false,
+        "family_ci_high": -324.8,
+        "family_ci_low": -1402.4,
+        "interval": 1000,
+        "mean_delta": -862.2,
+        "pair": [
+          "seed1",
+          "seed2"
+        ],
+        "pointwise_ci_high": -530.6,
+        "pointwise_ci_low": -1194.2,
+        "seed_blocks": 100
+      },
+      {
+        "baseline": "solo_mean_descriptive",
+        "condition": "periodic-seed1-seed2-K1000",
+        "constant": false,
+        "family_ci_high": 333.0562499999942,
+        "family_ci_low": -582.9449999999999,
+        "interval": 1000,
+        "mean_delta": -117.5,
+        "pair": [
+          "seed1",
+          "seed2"
+        ],
+        "pointwise_ci_high": 158.8,
+        "pointwise_ci_low": -398.9,
+        "seed_blocks": 100
+      }
+    ],
+    "episodes": 1500,
+    "family": "36 prespecified full-game contrasts; two-sided Bonferroni intervals; common environment-seed-block bootstrap",
+    "handoff_coverage": {
+      "periodic-seed0-seed1-K1": {
+        "episodes": 100,
+        "exposed": 100,
+        "starting_controllers": {
+          "seed0": 50,
+          "seed1": 50,
+          "seed2": 0
+        }
+      },
+      "periodic-seed0-seed1-K10": {
+        "episodes": 100,
+        "exposed": 100,
+        "starting_controllers": {
+          "seed0": 50,
+          "seed1": 50,
+          "seed2": 0
+        }
+      },
+      "periodic-seed0-seed1-K100": {
+        "episodes": 100,
+        "exposed": 100,
+        "starting_controllers": {
+          "seed0": 50,
+          "seed1": 50,
+          "seed2": 0
+        }
+      },
+      "periodic-seed0-seed1-K1000": {
+        "episodes": 100,
+        "exposed": 100,
+        "starting_controllers": {
+          "seed0": 50,
+          "seed1": 50,
+          "seed2": 0
+        }
+      },
+      "periodic-seed0-seed2-K1": {
+        "episodes": 100,
+        "exposed": 100,
+        "starting_controllers": {
+          "seed0": 50,
+          "seed1": 0,
+          "seed2": 50
+        }
+      },
+      "periodic-seed0-seed2-K10": {
+        "episodes": 100,
+        "exposed": 100,
+        "starting_controllers": {
+          "seed0": 50,
+          "seed1": 0,
+          "seed2": 50
+        }
+      },
+      "periodic-seed0-seed2-K100": {
+        "episodes": 100,
+        "exposed": 100,
+        "starting_controllers": {
+          "seed0": 50,
+          "seed1": 0,
+          "seed2": 50
+        }
+      },
+      "periodic-seed0-seed2-K1000": {
+        "episodes": 100,
+        "exposed": 99,
+        "starting_controllers": {
+          "seed0": 50,
+          "seed1": 0,
+          "seed2": 50
+        }
+      },
+      "periodic-seed1-seed2-K1": {
+        "episodes": 100,
+        "exposed": 100,
+        "starting_controllers": {
+          "seed0": 0,
+          "seed1": 50,
+          "seed2": 50
+        }
+      },
+      "periodic-seed1-seed2-K10": {
+        "episodes": 100,
+        "exposed": 100,
+        "starting_controllers": {
+          "seed0": 0,
+          "seed1": 50,
+          "seed2": 50
+        }
+      },
+      "periodic-seed1-seed2-K100": {
+        "episodes": 100,
+        "exposed": 100,
+        "starting_controllers": {
+          "seed0": 0,
+          "seed1": 50,
+          "seed2": 50
+        }
+      },
+      "periodic-seed1-seed2-K1000": {
+        "episodes": 100,
+        "exposed": 100,
+        "starting_controllers": {
+          "seed0": 0,
+          "seed1": 50,
+          "seed2": 50
+        }
+      }
+    },
+    "interpretation": "Solo mean is a descriptive reference; pair/frequency comparisons are dependent; no general equal-skill claim",
+    "summaries": {
+      "periodic-seed0-seed1-K1": {
+        "ci_high": 2546.4,
+        "ci_low": 2262.4,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 2399.0
+      },
+      "periodic-seed0-seed1-K10": {
+        "ci_high": 3933.4,
+        "ci_low": 3509.0,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 3721.2
+      },
+      "periodic-seed0-seed1-K100": {
+        "ci_high": 3239.0024999999996,
+        "ci_low": 2797.5,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 3017.7
+      },
+      "periodic-seed0-seed1-K1000": {
+        "ci_high": 4400.4,
+        "ci_low": 3869.9,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 4133.2
+      },
+      "periodic-seed0-seed2-K1": {
+        "ci_high": 2969.1,
+        "ci_low": 2663.4,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 2811.6
+      },
+      "periodic-seed0-seed2-K10": {
+        "ci_high": 3974.5024999999996,
+        "ci_low": 3482.1974999999998,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 3729.4
+      },
+      "periodic-seed0-seed2-K100": {
+        "ci_high": 4044.5024999999996,
+        "ci_low": 3432.5975,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 3735.7
+      },
+      "periodic-seed0-seed2-K1000": {
+        "ci_high": 4415.202499999999,
+        "ci_low": 3791.0,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 4101.1
+      },
+      "periodic-seed1-seed2-K1": {
+        "ci_high": 7037.8,
+        "ci_low": 6374.0,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 6708.6
+      },
+      "periodic-seed1-seed2-K10": {
+        "ci_high": 6631.0,
+        "ci_low": 6139.4,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 6388.6
+      },
+      "periodic-seed1-seed2-K100": {
+        "ci_high": 6422.8,
+        "ci_low": 5841.995,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 6136.2
+      },
+      "periodic-seed1-seed2-K1000": {
+        "ci_high": 6788.8,
+        "ci_low": 6234.6,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 6516.0
+      },
+      "solo-seed0": {
+        "ci_high": 5222.7,
+        "ci_low": 4549.4,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 4890.7
+      },
+      "solo-seed1": {
+        "ci_high": 6169.2,
+        "ci_low": 5604.3949999999995,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 5888.8
+      },
+      "solo-seed2": {
+        "ci_high": 7635.4,
+        "ci_low": 7109.6,
+        "constant": false,
+        "episodes": 100,
+        "estimable": true,
+        "mean": 7378.2
+      }
+    }
+  },
+  "paired": {
+    "directions": [
+      {
+        "low_minus_normal": {
+          "ci_high": 208.88308823529394,
+          "ci_low": -225.38235294117646,
+          "estimable": true,
+          "low_episodes": 4,
+          "mean": -7.264705882352942,
+          "normal_episodes": 85,
+          "small_group": true
+        },
+        "oxygen_subgroups": {
+          "low": {
+            "ci_high": 52.5,
+            "ci_low": -15.0,
+            "constant": false,
+            "episodes": 4,
+            "estimable": true,
+            "mean": 22.5,
+            "small_group": true
+          },
+          "normal": {
+            "ci_high": 242.47352941176402,
+            "ci_low": -184.8235294117647,
+            "constant": false,
+            "episodes": 85,
+            "estimable": true,
+            "mean": 29.764705882352942,
+            "small_group": false
+          },
+          "unclassified": {
+            "ci_high": 131.25,
+            "ci_low": -1126.25,
+            "constant": false,
+            "episodes": 8,
+            "estimable": true,
+            "mean": -473.75,
+            "small_group": true
+          }
+        },
+        "pointwise": {
+          "ci_high": 183.09278350515464,
+          "ci_low": -207.11597938144328,
+          "constant": false,
+          "episodes": 97,
+          "estimable": true,
+          "mean": -12.061855670103093
+        },
+        "primary": {
+          "ci_high": 249.17525773195877,
+          "ci_low": -275.12113402061857,
+          "constant": false,
+          "episodes": 97,
+          "estimable": true,
+          "mean": -12.061855670103093
+        },
+        "receiver": "seed1",
+        "source": "seed0"
+      },
+      {
+        "low_minus_normal": {
+          "ci_high": 254.14779411764687,
+          "ci_low": -199.1470588235294,
+          "estimable": true,
+          "low_episodes": 4,
+          "mean": 27.0,
+          "normal_episodes": 85,
+          "small_group": true
+        },
+        "oxygen_subgroups": {
+          "low": {
+            "ci_high": 5.0,
+            "ci_low": -135.0,
+            "constant": false,
+            "episodes": 4,
+            "estimable": true,
+            "mean": -65.0,
+            "small_group": true
+          },
+          "normal": {
+            "ci_high": 122.0,
+            "ci_low": -307.6470588235294,
+            "constant": false,
+            "episodes": 85,
+            "estimable": true,
+            "mean": -92.0,
+            "small_group": false
+          },
+          "unclassified": {
+            "ci_high": -105.0,
+            "ci_low": -1402.5,
+            "constant": false,
+            "episodes": 8,
+            "estimable": true,
+            "mean": -726.25,
+            "small_group": true
+          }
+        },
+        "pointwise": {
+          "ci_high": 54.84793814432929,
+          "ci_low": -342.2680412371134,
+          "constant": false,
+          "episodes": 97,
+          "estimable": true,
+          "mean": -143.1958762886598
+        },
+        "primary": {
+          "ci_high": 120.3118556701085,
+          "ci_low": -414.02061855670104,
+          "constant": false,
+          "episodes": 97,
+          "estimable": true,
+          "mean": -143.1958762886598
+        },
+        "receiver": "seed2",
+        "source": "seed0"
+      },
+      {
+        "low_minus_normal": {
+          "ci_high": 870.2043918918915,
+          "ci_low": 225.30405405405406,
+          "estimable": true,
+          "low_episodes": 16,
+          "mean": 540.8108108108108,
+          "normal_episodes": 74,
+          "small_group": true
+        },
+        "oxygen_subgroups": {
+          "low": {
+            "ci_high": -96.25,
+            "ci_low": -690.0,
+            "constant": false,
+            "episodes": 16,
+            "estimable": true,
+            "mean": -400.0,
+            "small_group": true
+          },
+          "normal": {
+            "ci_high": -816.4864864864865,
+            "ci_low": -1062.972972972973,
+            "constant": false,
+            "episodes": 74,
+            "estimable": true,
+            "mean": -940.8108108108108,
+            "small_group": false
+          },
+          "unclassified": {
+            "ci_high": -294.0,
+            "ci_low": -1156.0,
+            "constant": false,
+            "episodes": 10,
+            "estimable": true,
+            "mean": -722.0,
+            "small_group": true
+          }
+        },
+        "pointwise": {
+          "ci_high": -713.8,
+          "ci_low": -950.0,
+          "constant": false,
+          "episodes": 100,
+          "estimable": true,
+          "mean": -832.4
+        },
+        "primary": {
+          "ci_high": -671.0,
+          "ci_low": -989.2,
+          "constant": false,
+          "episodes": 100,
+          "estimable": true,
+          "mean": -832.4
+        },
+        "receiver": "seed0",
+        "source": "seed1"
+      },
+      {
+        "low_minus_normal": {
+          "ci_high": 358.48057432432415,
+          "ci_low": -100.1689189189189,
+          "estimable": true,
+          "low_episodes": 16,
+          "mean": 118.68243243243244,
+          "normal_episodes": 74,
+          "small_group": true
+        },
+        "oxygen_subgroups": {
+          "low": {
+            "ci_high": 473.75,
+            "ci_low": 47.5,
+            "constant": false,
+            "episodes": 16,
+            "estimable": true,
+            "mean": 246.25,
+            "small_group": true
+          },
+          "normal": {
+            "ci_high": 220.54054054054055,
+            "ci_low": 51.62162162162162,
+            "constant": false,
+            "episodes": 74,
+            "estimable": true,
+            "mean": 127.56756756756756,
+            "small_group": false
+          },
+          "unclassified": {
+            "ci_high": 810.0,
+            "ci_low": 80.0,
+            "constant": false,
+            "episodes": 10,
+            "estimable": true,
+            "mean": 390.0,
+            "small_group": true
+          }
+        },
+        "pointwise": {
+          "ci_high": 260.8,
+          "ci_low": 96.6,
+          "constant": false,
+          "episodes": 100,
+          "estimable": true,
+          "mean": 172.8
+        },
+        "primary": {
+          "ci_high": 295.4,
+          "ci_low": 73.2,
+          "constant": false,
+          "episodes": 100,
+          "estimable": true,
+          "mean": 172.8
+        },
+        "receiver": "seed2",
+        "source": "seed1"
+      },
+      {
+        "low_minus_normal": {
+          "ci_high": 438.1632653061224,
+          "ci_low": 274.0816326530612,
+          "estimable": true,
+          "low_episodes": 1,
+          "mean": 355.1020408163265,
+          "normal_episodes": 98,
+          "small_group": true
+        },
+        "oxygen_subgroups": {
+          "low": {
+            "ci_high": -520.0,
+            "ci_low": -520.0,
+            "constant": true,
+            "episodes": 1,
+            "estimable": true,
+            "mean": -520.0,
+            "small_group": true
+          },
+          "normal": {
+            "ci_high": -794.6938775510204,
+            "ci_low": -957.7551020408164,
+            "constant": false,
+            "episodes": 98,
+            "estimable": true,
+            "mean": -875.1020408163265,
+            "small_group": false
+          },
+          "unclassified": {
+            "ci_high": -1280.0,
+            "ci_low": -1280.0,
+            "constant": true,
+            "episodes": 1,
+            "estimable": true,
+            "mean": -1280.0,
+            "small_group": true
+          }
+        },
+        "pointwise": {
+          "ci_high": -796.0,
+          "ci_low": -957.2,
+          "constant": false,
+          "episodes": 100,
+          "estimable": true,
+          "mean": -875.6
+        },
+        "primary": {
+          "ci_high": -768.9324999999982,
+          "ci_low": -987.4,
+          "constant": false,
+          "episodes": 100,
+          "estimable": true,
+          "mean": -875.6
+        },
+        "receiver": "seed0",
+        "source": "seed2"
+      },
+      {
+        "low_minus_normal": {
+          "ci_high": 351.63265306122446,
+          "ci_low": 245.91836734693877,
+          "estimable": true,
+          "low_episodes": 1,
+          "mean": 295.7142857142857,
+          "normal_episodes": 98,
+          "small_group": true
+        },
+        "oxygen_subgroups": {
+          "low": {
+            "ci_high": 240.0,
+            "ci_low": 240.0,
+            "constant": true,
+            "episodes": 1,
+            "estimable": true,
+            "mean": 240.0,
+            "small_group": true
+          },
+          "normal": {
+            "ci_high": -5.510204081632653,
+            "ci_low": -111.22448979591837,
+            "constant": false,
+            "episodes": 98,
+            "estimable": true,
+            "mean": -55.714285714285715,
+            "small_group": false
+          },
+          "unclassified": {
+            "ci_high": -380.0,
+            "ci_low": -380.0,
+            "constant": true,
+            "episodes": 1,
+            "estimable": true,
+            "mean": -380.0,
+            "small_group": true
+          }
+        },
+        "pointwise": {
+          "ci_high": -5.8,
+          "ci_low": -111.0,
+          "constant": false,
+          "episodes": 100,
+          "estimable": true,
+          "mean": -56.0
+        },
+        "primary": {
+          "ci_high": 9.8,
+          "ci_low": -132.0,
+          "constant": false,
+          "episodes": 100,
+          "estimable": true,
+          "mean": -56.0
+        },
+        "receiver": "seed1",
+        "source": "seed2"
+      }
+    ],
+    "eligibility": {
+      "seed0": {
+        "attempted": 100,
+        "eligible": 97,
+        "rate": 0.97
+      },
+      "seed1": {
+        "attempted": 100,
+        "eligible": 100,
+        "rate": 1.0
+      },
+      "seed2": {
+        "attempted": 100,
+        "eligible": 100,
+        "rate": 1.0
+      }
+    },
+    "family": "Six directions; source-episode bootstrap, shared draws for each source's primary receiver contrasts; two-sided Bonferroni",
+    "oxygen_interpretation": "Secondary pointwise 95% intervals; observational contexts; small-group warning below 20; not evidence oxygen caused death",
+    "return_matrix": {
+      "seed0": {
+        "seed0": {
+          "ci_high": 2056.8067010309273,
+          "ci_low": 1675.7731958762886,
+          "constant": false,
+          "episodes": 97,
+          "estimable": true,
+          "mean": 1863.8144329896907
+        },
+        "seed1": {
+          "ci_high": 2014.7422680412371,
+          "ci_low": 1693.0927835051546,
+          "constant": false,
+          "episodes": 97,
+          "estimable": true,
+          "mean": 1851.7525773195875
+        },
+        "seed2": {
+          "ci_high": 1888.7654639175253,
+          "ci_low": 1552.8840206185569,
+          "constant": false,
+          "episodes": 97,
+          "estimable": true,
+          "mean": 1720.618556701031
+        }
+      },
+      "seed1": {
+        "seed0": {
+          "ci_high": 1590.6,
+          "ci_low": 1402.4,
+          "constant": false,
+          "episodes": 100,
+          "estimable": true,
+          "mean": 1497.2
+        },
+        "seed1": {
+          "ci_high": 2420.4,
+          "ci_low": 2227.4,
+          "constant": false,
+          "episodes": 100,
+          "estimable": true,
+          "mean": 2329.6
+        },
+        "seed2": {
+          "ci_high": 2558.2,
+          "ci_low": 2441.2,
+          "constant": false,
+          "episodes": 100,
+          "estimable": true,
+          "mean": 2502.4
+        }
+      },
+      "seed2": {
+        "seed0": {
+          "ci_high": 1739.0,
+          "ci_low": 1593.6,
+          "constant": false,
+          "episodes": 100,
+          "estimable": true,
+          "mean": 1668.2
+        },
+        "seed1": {
+          "ci_high": 2531.0,
+          "ci_low": 2437.6,
+          "constant": false,
+          "episodes": 100,
+          "estimable": true,
+          "mean": 2487.8
+        },
+        "seed2": {
+          "ci_high": 2580.8,
+          "ci_low": 2502.0,
+          "constant": false,
+          "episodes": 100,
+          "estimable": true,
+          "mean": 2543.8
+        }
+      }
+    }
+  }
+}

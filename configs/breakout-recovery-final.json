@@ -1,0 +1,17 @@
+{
+  "phase": "final",
+  "attempts_per_source": 100,
+  "source_seed_bases": {"seed0": 120000, "seed2": 121000},
+  "warmup_min": 250,
+  "warmup_max": 1000,
+  "approach_y": 140,
+  "large_gap_pixels": 24,
+  "endpoint_horizon": 100,
+  "continuation_horizon": 200,
+  "epsilon": 0.001,
+  "max_seconds": 14400,
+  "max_bytes": 4294967296,
+  "bootstrap_repetitions": 20000,
+  "bootstrap_seed": 2026,
+  "controls": "results/breakout-recovery-pilot"
+}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "solo_episodes": 75,
+  "solo_decisions": 208779,
+  "oxygen_pixel_checks": 8384,
+  "oxygen_pixel_matches": 7583,
+  "identical_trace_comparisons": 12,
+  "exposed_copy_comparisons": 12,
+  "snapshot_replay_tests": 3,
+  "max_absolute_single_decision_reward": 100.0,
+  "checks": "Artifact hashes; full 75-episode grid; 18-action indices; original seeds and solo rule; clock continuity; oxygen continuity/pixel counters; startup diagnostics; unclipped return totals; terminal states; identical-copy physics digests"
+}

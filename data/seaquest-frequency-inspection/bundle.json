@@ -1,0 +1,14 @@
+{
+  "files_sha256": {
+    "episodes.jsonl": "10ca2ec5ee1e1cc063057164bf40c1063b426519a6dccf1881444325bf51dc2a",
+    "statistics.json": "b3674737d195a2c00932eb40bba2ff20914777f2814623293b0b45acbf002441",
+    "provenance.json": "89dfb9a9f5d35ee4a0f34266c455fdbc20ca35ff7396a2f3fc57a0d78a44f720",
+    "diagnostics.json": "975f4e28575e0a5eb00290790183f24775e9f4c96d70d36c1807b75df96ee452",
+    "replay-validation.json": "313a6eeb299540a77932316dc62dcb49994f91bab81d86788934071c51e0b7b9",
+    "replay-episodes.jsonl": "8c565ffc28f49fa0dfa2aa56a29714568f425c68913975837d82fd9dd70e7c1e",
+    "sampled-actions.zip": "b76976870f6beeeff476809a105aeb21524b0c43b210c54a1b10c06f742d7be5",
+    "shared-state-frame.png": "ec2e0ae9d868c14c9ecf3cc1b1ca7f6b38d0bd9ea8f22e96728afc6283b5d959",
+    "shared-state-example.json": "9363f884f6ef00b47d1cf4d69eddbcfee170e77d28e7cc89ba00a569afabf155"
+  },
+  "analysis": "Exploratory frozen-trajectory follow-up; does not replace primary study"
+}

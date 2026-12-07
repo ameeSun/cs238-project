@@ -1,0 +1,35 @@
+{
+  "episode_id": "solo-seed0:160010:0",
+  "seed": 160010,
+  "decision": 666,
+  "observation_sha256": "3efcdce2be9cd9cb0fe9a070b0a9c844edbcfdd4b1f23b3922487c61d68b7386",
+  "displayed_frame": "Latest RGB frame; every policy actually receives the identical four-frame processed stack",
+  "frame_file": "data/seaquest-frequency-inspection/shared-state-frame.png",
+  "frame_sha256": "ec2e0ae9d868c14c9ecf3cc1b1ca7f6b38d0bd9ea8f22e96728afc6283b5d959",
+  "greedy_actions": {
+    "seed0": 14,
+    "seed1": 5,
+    "seed2": 8
+  },
+  "before": {
+    "collected_divers_raw": 6,
+    "crash": 0,
+    "oxygen_context": "normal",
+    "oxygen_raw": 57,
+    "x": 58,
+    "y": 56
+  },
+  "diver_hud_slots": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "selection": "Prefer both receiving policies DOWN while seed0 UP; then at least one DOWN. Among candidates use minimum seed,decision with six visible HUD icons and active-looking underwater position. Selected for illustration, not prevalence or a causal test.",
+  "joint_down_receivers": 2,
+  "verified_prefix_decisions": 666,
+  "original_trace_sha256": "a7c60b18d2b406f137d7dd937977315df6f06819db341615dd5b97ee26af3283",
+  "replay_validation_sha256": "313a6eeb299540a77932316dc62dcb49994f91bab81d86788934071c51e0b7b9"
+}

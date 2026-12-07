@@ -1,0 +1,52 @@
+{
+  "linux_tests": 108,
+  "typechecked_modules": 41,
+  "controls_independent_audit": "data/seaquest-switching-controls-audit.json",
+  "first_full_shard_audit": {
+    "episodes": 75,
+    "decisions": 182206,
+    "passed": true
+  },
+  "presentation_smoke_test": "Synthetic fixture only, stored outside the project in /tmp/seaquest-report-smoke",
+  "video_smoke_test": {
+    "verified_real_ale_branches": 2,
+    "initial_rgb_equal": true,
+    "encoding_passed": true
+  },
+  "final_collection_complete": true,
+  "tests_command": "python -m unittest discover -s tests (original-dependency Linux image)",
+  "typecheck_command": "python -m mypy --cache-dir /tmp/mypy-seaquest switching (original-dependency Linux image)",
+  "first_paired_shard_audit": {
+    "attempts": 10,
+    "branches": 30,
+    "continuation_decisions": 27740,
+    "passed": true
+  },
+  "raw_trace_audit_passed": true,
+  "statistics_reproduced_byte_for_byte": true,
+  "frozen_plans": {
+    "configs/seaquest-switching-final-plan.json": {
+      "plan_sha256": "c726ec8c3e90cad3b4fa6766cd0bdf21c6b84bd81a8329b2214ab8abe1952e06",
+      "checked_files": 49,
+      "unchanged": true
+    },
+    "configs/seaquest-pilot-plan.json": {
+      "plan_sha256": "68b4dabb7c6a7c67ea4d59a9af1f19a3a6cdf08b42a692fcdb8be702625797a6",
+      "checked_files": 44,
+      "unchanged": true
+    },
+    "configs/breakout-recovery-panel-final-plan.json": {
+      "plan_sha256": "19533dbfab0d1f548ca2392333b9ded32c74be76033e6cbd24bb9fa7427f8f7f",
+      "checked_files": 44,
+      "unchanged": true
+    },
+    "configs/breakout-recovery-final-plan.json": {
+      "plan_sha256": "533c2a4ab9ca925bea2b19588b155a5c3987e54597f64b2e1f3b96bfe3378b60",
+      "checked_files": 41,
+      "unchanged": true
+    }
+  },
+  "development_evidence_sha256": "0607b233e2db0f79596890bceeaa894eba2d6f3655cb39a4762ee51f20a386eb",
+  "examples_sha256": "5d50b0728df0f5f1c4514d60927492dee61c2c767441a7fa48c4b330b7ddad4f",
+  "statistics_sha256": "03b065b60728a519b830b97b1f998c2fd7f732db19d6cc137343d558dcad97be"
+}

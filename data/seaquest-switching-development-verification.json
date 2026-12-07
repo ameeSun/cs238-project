@@ -1,0 +1,25 @@
+{
+  "linux_tests": 108,
+  "typechecked_modules": 41,
+  "controls_independent_audit": "data/seaquest-switching-controls-audit.json",
+  "first_full_shard_audit": {
+    "episodes": 75,
+    "decisions": 182206,
+    "passed": true
+  },
+  "presentation_smoke_test": "Synthetic fixture only, stored outside the project in /tmp/seaquest-report-smoke",
+  "video_smoke_test": {
+    "verified_real_ale_branches": 2,
+    "initial_rgb_equal": true,
+    "encoding_passed": true
+  },
+  "final_collection_complete": false,
+  "tests_command": "python -m unittest discover -s tests (original-dependency Linux image)",
+  "typecheck_command": "python -m mypy --cache-dir /tmp/mypy-seaquest switching (original-dependency Linux image)",
+  "first_paired_shard_audit": {
+    "attempts": 10,
+    "branches": 30,
+    "continuation_decisions": 27740,
+    "passed": true
+  }
+}

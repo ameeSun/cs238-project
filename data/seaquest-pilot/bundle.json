@@ -1,0 +1,8 @@
+{
+  "excluded": "Large per-decision traces remain local; portable reproduction verifies statistics, not emulator dynamics",
+  "files_sha256": {
+    "episodes.jsonl": "862bbb6f5e9829a84f7c4bca8bf9e3f559980717a3a5b67536bdf159e3e975b3",
+    "run.json": "c7849c2a0a59fa965fa934e2e7b66e2da36f8cffa3b8e6be9ccb3204b453ae8a",
+    "statistics.json": "2cc7fbc33b2016d19a4847cc4719f7ec9ff1ee07a1d15fa29b45dbcb4886dcae"
+  }
+}

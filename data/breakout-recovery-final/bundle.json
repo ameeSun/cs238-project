@@ -1,0 +1,9 @@
+{
+  "excluded": "Raw records and durable snapshots stay local; portable reproduction verifies statistics, not raw emulator replay",
+  "files_sha256": {
+    "bank.jsonl": "f5a50ca4ea0f9e01fa3a3962a480871c8da22317a41370a5813a046efcae48e8",
+    "paired.jsonl": "ac784fccd16640c00b8ebcc9a513b350b69289c1fcc3dd74ad67c43f9df22143",
+    "run.json": "b8c84e2bb692f971fc6abc32e7b98eb30373a8902da18981b37598ca182c2add",
+    "statistics.json": "a1c753c1621c949134ce3a44a80fe217ea220037df18d6b2c78c5f31541d637a"
+  }
+}

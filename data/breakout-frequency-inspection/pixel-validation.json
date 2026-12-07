@@ -1,0 +1,6 @@
+{
+  "checked_frames": 71,
+  "paddle_expected_pixels_present": 71,
+  "selection": "All exported frames from four declared illustrative clips; not a random validation sample",
+  "rule": "RAM72-47 is nominal paddle left; 16-pixel interval clipped to [8,152). Expected paddle pixels at y190 must be red. Extra pixels may be ball/walls."
+}

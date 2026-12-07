@@ -1,0 +1,35 @@
+{
+  "linux_tests_passed": 101,
+  "typechecked_modules": 39,
+  "unchanged_frozen_plans": [
+    "configs/seaquest-pilot-plan.json",
+    "configs/breakout-recovery-panel-final-plan.json",
+    "configs/breakout-recovery-final-plan.json"
+  ],
+  "portable_statistics_byte_identical": true,
+  "trace_audit": {
+    "passed": true,
+    "solo_episodes": 75,
+    "solo_decisions": 208779,
+    "oxygen_pixel_checks": 8384,
+    "oxygen_pixel_matches": 7583,
+    "identical_trace_comparisons": 12,
+    "exposed_copy_comparisons": 12,
+    "snapshot_replay_tests": 3,
+    "max_absolute_single_decision_reward": 100.0,
+    "checks": "Artifact hashes; full 75-episode grid; 18-action indices; original seeds and solo rule; clock continuity; oxygen continuity/pixel counters; startup diagnostics; unclipped return totals; terminal states; identical-copy physics digests"
+  },
+  "oxygen_validation": {
+    "rule": "seaquest-row172-x49:112-known-palette-contiguous-remaining-width-v2",
+    "verified_episodes": 75,
+    "decisions": 208779,
+    "pixel_checks": 8384,
+    "pixel_matches": 8384,
+    "original_white_only_mismatches": 801,
+    "dark_warning_checks": 801,
+    "source_run_sha256": "c7849c2a0a59fa965fa934e2e7b66e2da36f8cffa3b8e6be9ccb3204b453ae8a",
+    "implementation_sha256": "98a4fee614828fab1f54a5c87640ec95f502b74f2b563ae26a1b91cac0472f26",
+    "interpretation": "The remaining oxygen segment can render black in its warning phase. Width is the contiguous white-or-black prefix before depleted brown pixels. Original frozen pilot results and labels were not changed; this is separate measurement validation without new policy outcomes."
+  },
+  "statistics_sha256": "2cc7fbc33b2016d19a4847cc4719f7ec9ff1ee07a1d15fa29b45dbcb4886dcae"
+}

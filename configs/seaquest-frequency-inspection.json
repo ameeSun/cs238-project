@@ -1,0 +1,18 @@
+{
+  "status": "exploratory follow-up after inspecting primary results; not confirmatory",
+  "source": "results/seaquest-switching-final",
+  "bundle": "data/seaquest-switching-final",
+  "output": "data/seaquest-frequency-inspection",
+  "agents": ["seed0", "seed1", "seed2"],
+  "intervals": [1, 100],
+  "environment_seed_start": 160000,
+  "environment_seed_blocks": 100,
+  "bootstrap_repetitions": 100000,
+  "bootstrap_seed": 20261205,
+  "direct_comparison_family": 3,
+  "policy_sample_stride": 37,
+  "maximum_contiguous_motion_pixels": 16,
+  "surface_y_proxy": 46,
+  "near_surface_y_proxy": 50,
+  "interpretation": "Existing fixed trajectories only. New direct K100-minus-K1 contrasts are post hoc, adjusted across three pairs. Behavioral diagnostics are descriptive associations; no cause-of-death or diver-delivery labels are assumed."
+}

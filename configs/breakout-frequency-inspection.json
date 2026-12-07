@@ -1,0 +1,16 @@
+{
+  "status": "Exploratory definitions written after viewing return results, before computing these diagnostics",
+  "source": "results/breakout-serve-frequency-final/records.jsonl",
+  "selection": "All 1000 existing episodes, all conditions, both starting orientations; no fresh rollouts. An initial full replay finished before a runtime-limited subset was needed; repeat with border-excluding pixel validation.",
+  "seed_min": 70000,
+  "seed_max": 70099,
+  "policy_sample_stride": 50,
+  "lower_court_y": 140,
+  "large_initial_gap_pixels": 24,
+  "reversal": "Opposite nonzero RAM paddle displacements on consecutive active-ball decisions; a movement proxy, not proof of overshoot",
+  "approach": "Enter y>=140 while descending from y<140. Success is first observed upward motion while still y>=140; failure is life loss. Other exits and episode end are censored.",
+  "recovery": "Successful observed approach whose initial absolute ball-center to paddle-center gap exceeds 24 pixels; no claim about optimal interception",
+  "inference": "Pointwise exploratory percentile bootstrap, 100 common environment-seed blocks, orientations averaged within each seed; no causal interpretation of differing trajectories",
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 2026
+}

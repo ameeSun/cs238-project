@@ -1,0 +1,17 @@
+{
+  "data/seaquest-switching-final/switching-frequency.pdf": "d099c0e7b7dae3a67724e17007cc9e80f91b7b7f5800aa8a1130de1cb2da8d14",
+  "data/seaquest-switching-final/full-game-effects.png": "121c2564120d69f5d7943409f986420c250bfb138a4055b42507e5811e7eab10",
+  "data/seaquest-switching-final/full-game-effects.pdf": "796e593d380201728d568eced3e2f2d4b3b46c35a402b5953253e3899146085f",
+  "data/seaquest-switching-final/switching-frequency.png": "d0f3dee47f359614fdd957e5a8a2c856892b2409fe66374fb9006f2a3fdebba2",
+  "data/seaquest-switching-final/directional-handoffs.pdf": "a13195a651cad7bf0e7a4ee4ef818db14985bbbe702099d6e16feb1b3802c703",
+  "data/seaquest-switching-final/oxygen-contexts.png": "d0b97ca7a64c29b9684ffabd4b752e9e6beb683b2c5aae1f80af89c0b09d4474",
+  "data/seaquest-switching-final/oxygen-contexts.pdf": "8a19d7655228c456a04aad970b6fbd6778145fed1f07360e9bc68f224089e567",
+  "data/seaquest-switching-final/directional-handoffs.png": "56148d667d9b0a73887815bfc14d537fc5fa66d4300fc6bb2ac5bd05ba94f6a9",
+  "docs/seaquest-switching-report.md": "45e569d264e77f437cd2076a2bcb0d56c36ba006db4de2c25459cff1b353cf01",
+  "data/seaquest-switching-final/trace-audit.json": "bbf54910b30287d48d01f360aa10828ccc48ac43cf7695d5623861e852436ae9",
+  "data/seaquest-switching-final/verification.json": "c5bd8164043c1e1d7ca18d1ce3ece45341238b4b87ea59ac2889d5f815e5d001",
+  "data/seaquest-switching-final/examples.json": "5d50b0728df0f5f1c4514d60927492dee61c2c767441a7fa48c4b330b7ddad4f",
+  "scripts/report-seaquest-study.py": "ab4a2707136b475d6f68775136ef8d0f4799b3d0fcae39b9311f2849f35f264e",
+  "scripts/audit-seaquest-study.py": "a7211bdd99663a20185aa62e8d3a9bd9eed00bd2f5bac0ac65e56654d594978c",
+  "scripts/video-seaquest-study.py": "13da5c2199bad5a4a879e0851a67fdf5f63ba5f3b6436545231085b59332094b"
+}

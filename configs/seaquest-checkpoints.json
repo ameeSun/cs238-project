@@ -1,0 +1,40 @@
+{
+  "checkpoints": [
+    {
+      "identity": "seed0",
+      "game": "Seaquest",
+      "training_seed": 0,
+      "path": "checkpoints/Seaquest/0/model_50000000.gz",
+      "sha256": "39e30b7b69f0713074fb116675f2b2572964e208777cb4cdea3577e05e7ee3ce",
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Seaquest/0.tar#DQN_modern/Seaquest/0/model_50000000.gz",
+      "step": 50000000
+    },
+    {
+      "identity": "seed1",
+      "game": "Seaquest",
+      "training_seed": 1,
+      "path": "checkpoints/Seaquest/1/model_50000000.gz",
+      "sha256": "800217dae044829865493de29f0eab1bc2972eb6c5ba754d55df12a9a04a4c56",
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Seaquest/1.tar#DQN_modern/Seaquest/1/model_50000000.gz",
+      "step": 50000000
+    },
+    {
+      "identity": "seed2",
+      "game": "Seaquest",
+      "training_seed": 2,
+      "path": "checkpoints/Seaquest/2/model_50000000.gz",
+      "sha256": "13ce52b1ac4c3b439e419f6d2a631a715877a67ad457c22fac62f820a854cd84",
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Seaquest/2.tar#DQN_modern/Seaquest/2/model_50000000.gz",
+      "step": 50000000
+    }
+  ],
+  "identical_policy_aliases": {
+    "seed0-copy": "seed0",
+    "seed1-copy": "seed1",
+    "seed2-copy": "seed2"
+  },
+  "candidate_selection": {
+    "rule": "Final step 50000000 from each of the three distinct modern-DQN runs, selected before Seaquest calibration outcomes",
+    "status": "candidates; no skill-equivalence claim"
+  }
+}

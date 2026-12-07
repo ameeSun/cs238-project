@@ -1,0 +1,9 @@
+{
+  "excluded": "Raw source-shard traces and durable snapshots; portable reproduction validates statistics, not emulator replay",
+  "files_sha256": {
+    "bank.jsonl": "fbadcbf109a319d9fcc1530d367c14c53b8854981f2fb5648f29ba783597c8a1",
+    "paired.jsonl": "f7a371c9736d93d3a377b498dd2363dde1c30961e0abb86d8930627af2ed686f",
+    "run.json": "227e462d61f5a9109ba2a7a740fe92140ff4ce673a440f78e68ae665a6a40188",
+    "statistics.json": "61e613f9722d60e21ed488249d8ea1250af21857904ae90469f7434f3d512162"
+  }
+}

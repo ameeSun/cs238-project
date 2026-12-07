@@ -1,0 +1,97 @@
+{
+  "status": "prospective outline only; no different-policy collection started",
+  "execution_enabled": false,
+  "game": "Seaquest",
+  "manifest": "configs/seaquest-checkpoints.json",
+  "candidate_agents": [
+    "seed0",
+    "seed1",
+    "seed2"
+  ],
+  "candidate_pairs": [
+    [
+      "seed0",
+      "seed1"
+    ],
+    [
+      "seed0",
+      "seed2"
+    ],
+    [
+      "seed1",
+      "seed2"
+    ]
+  ],
+  "calibration_statistics_sha256": "2cc7fbc33b2016d19a4847cc4719f7ec9ff1ee07a1d15fa29b45dbcb4886dcae",
+  "skill_equivalence_established": false,
+  "epsilon": 0.001,
+  "interventions": "none; original evaluation rule",
+  "full_game": {
+    "environment_seed_start": 160000,
+    "seed_blocks": 100,
+    "intervals": [
+      1,
+      10,
+      100,
+      1000
+    ],
+    "episodes_per_pair_per_interval": 100,
+    "starting_order": "balanced 50/50 by prespecified seed/pair/interval parity",
+    "solo_episodes": 300,
+    "switching_episodes": 1200,
+    "total_episodes": 1500,
+    "primary_contrasts": 36,
+    "analysis": "Common episode-seed-block bootstrap across pairs and frequencies; Bonferroni across all full-game primary contrasts; compare both solos and descriptive solo mean"
+  },
+  "paired": {
+    "source_attempts_per_agent": 100,
+    "source_seed_bases": {
+      "seed0": 165000,
+      "seed1": 166000,
+      "seed2": 167000
+    },
+    "tau": 1000,
+    "horizon": 1000,
+    "primary_directions": [
+      [
+        "seed0",
+        "seed1"
+      ],
+      [
+        "seed1",
+        "seed0"
+      ],
+      [
+        "seed0",
+        "seed2"
+      ],
+      [
+        "seed2",
+        "seed0"
+      ],
+      [
+        "seed1",
+        "seed2"
+      ],
+      [
+        "seed2",
+        "seed1"
+      ]
+    ],
+    "analysis": "Paired receiver-minus-source returns; bootstrap source episodes; six-direction family if all pairs qualify",
+    "oxygen": "Record fixed low/normal/unclassified context; retain all surviving states in primary estimate; oxygen-effect breakdown secondary and conditional on observed support"
+  },
+  "oxygen_validation": {
+    "path": "data/seaquest-oxygen-validation-v2/validation.json",
+    "sha256": "3a1e1f99c6e6967ef592261860d61d9c742a37484341dbc9d39b62fd0902ceca",
+    "rule": "seaquest-row172-x49:112-known-palette-contiguous-remaining-width-v2",
+    "matches": 8384,
+    "checks": 8384
+  },
+  "runtime_planning": {
+    "pilot_wall_seconds_per_episode_including_controls": 3.4088755999733498,
+    "rough_full_game_minutes_at_same_effective_rate": 85.22188999933375,
+    "caveat": "Switching may change episode duration. This is a throughput estimate, not an approved stopping rule or precise runtime guarantee."
+  },
+  "required_before_final": "Resolve any unexposed controls or oxygen detector mismatches; implement and verify the full design; freeze final counts/configurations/implementation before outcomes"
+}

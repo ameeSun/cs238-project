@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "controls": {
+    "passed": true,
+    "eligible_midgame_states": 6,
+    "midgame_copy_comparisons": 6,
+    "durable_replays": 6,
+    "periodic_copy_comparisons": 24
+  },
+  "full_episodes": 1500,
+  "full_decisions": 3724922,
+  "paired_attempts": 300,
+  "eligible_states": 297,
+  "continuation_branches": 891,
+  "prefix_decisions": 299502,
+  "continuation_decisions": 825709,
+  "checks": "File/snapshot hashes; complete fixed grids; clocks, actual controllers, handoff windows and diagnostic counters; exact restored input/native/RNG states; return totals; raw-to-portable reconciliation"
+}

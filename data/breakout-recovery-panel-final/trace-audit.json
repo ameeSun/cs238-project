@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "attempted": 300,
+  "states": 300,
+  "branches": 3300,
+  "prefix_decisions": 80739,
+  "continuation_decisions": 660000,
+  "independent_training_runs": 3,
+  "checks": "Artifact and durable-snapshot hashes; eleven branches per eligible source; actual pair/controller roles; equal indexed initial states; clocks; continuation serves; operational endpoints; returns; trace digests; K=100 initial solo block equality"
+}

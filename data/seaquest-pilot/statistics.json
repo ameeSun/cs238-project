@@ -1,0 +1,75 @@
+{
+  "agents": {
+    "seed0": {
+      "ci_high": 5496.409999999999,
+      "ci_low": 4226.4,
+      "decisions": 54420,
+      "episode_seconds": 105.39340529699257,
+      "episodes_reaching_1000": 25,
+      "frame_limit_episodes": 0,
+      "low_oxygen_decisions": 7378,
+      "mean_return": 4864.0,
+      "median_return": 4910.0,
+      "no_positive_reward_episodes": 0,
+      "normal_oxygen_decisions": 38353,
+      "oxygen_pixel_checks": 2189,
+      "oxygen_pixel_matches": 2054,
+      "positive_episodes": 25,
+      "unclassified_decisions": 8689,
+      "usable": true
+    },
+    "seed1": {
+      "ci_high": 6969.6,
+      "ci_low": 5641.6,
+      "decisions": 70655,
+      "episode_seconds": 144.9461424690162,
+      "episodes_reaching_1000": 25,
+      "frame_limit_episodes": 0,
+      "low_oxygen_decisions": 16455,
+      "mean_return": 6342.4,
+      "median_return": 6900.0,
+      "no_positive_reward_episodes": 0,
+      "normal_oxygen_decisions": 46263,
+      "oxygen_pixel_checks": 2839,
+      "oxygen_pixel_matches": 2469,
+      "positive_episodes": 25,
+      "unclassified_decisions": 7937,
+      "usable": true
+    },
+    "seed2": {
+      "ci_high": 8080.019999999999,
+      "ci_low": 7092.78,
+      "decisions": 83704,
+      "episode_seconds": 164.8604574860001,
+      "episodes_reaching_1000": 25,
+      "frame_limit_episodes": 0,
+      "low_oxygen_decisions": 16189,
+      "mean_return": 7612.8,
+      "median_return": 8360.0,
+      "no_positive_reward_episodes": 0,
+      "normal_oxygen_decisions": 59693,
+      "oxygen_pixel_checks": 3356,
+      "oxygen_pixel_matches": 3060,
+      "positive_episodes": 25,
+      "unclassified_decisions": 7822,
+      "usable": true
+    }
+  },
+  "candidate_pairs": [
+    [
+      "seed0",
+      "seed1"
+    ],
+    [
+      "seed0",
+      "seed2"
+    ],
+    [
+      "seed1",
+      "seed2"
+    ]
+  ],
+  "episodes": 75,
+  "interpretation": "Calibration and operational screening only; not a score-equivalence or switching-effect result",
+  "interval_method": "Pointwise 95% percentile bootstrap; common episode-seed blocks across agents"
+}

@@ -1,0 +1,1575 @@
+{
+  "scope": "The three exact published Breakout modern-DQN archives referenced by the project manifest",
+  "archives": [
+    {
+      "agent": "seed0",
+      "url": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Breakout/0.tar",
+      "header_bytes_downloaded": 105062,
+      "archive_bytes": 319741952,
+      "members": [
+        {
+          "name": "DQN_modern/Breakout/0/._model_00250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_00250000.gz",
+          "size": 6242001,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_03750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_03750000.gz",
+          "size": 6254729,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_07000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_07000000.gz",
+          "size": 6261950,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_10000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_10000000.gz",
+          "size": 6260122,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_12750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_12750000.gz",
+          "size": 6261332,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_15250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_15250000.gz",
+          "size": 6262470,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_17750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_17750000.gz",
+          "size": 6263512,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_20000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_20000000.gz",
+          "size": 6263825,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_22000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_22000000.gz",
+          "size": 6264912,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_24000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_24000000.gz",
+          "size": 6265053,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_25750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_25750000.gz",
+          "size": 6265119,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_27500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_27500000.gz",
+          "size": 6265998,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_29000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_29000000.gz",
+          "size": 6266518,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_30500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_30500000.gz",
+          "size": 6266359,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_31750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_31750000.gz",
+          "size": 6266821,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_33000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_33000000.gz",
+          "size": 6266742,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_34250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_34250000.gz",
+          "size": 6267275,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_35250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_35250000.gz",
+          "size": 6267536,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_36250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_36250000.gz",
+          "size": 6267718,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_37250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_37250000.gz",
+          "size": 6267938,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_38250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_38250000.gz",
+          "size": 6267797,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_39000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_39000000.gz",
+          "size": 6268027,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_39750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_39750000.gz",
+          "size": 6267880,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_40500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_40500000.gz",
+          "size": 6268344,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_41250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_41250000.gz",
+          "size": 6268220,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_41750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_41750000.gz",
+          "size": 6268362,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_42500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_42500000.gz",
+          "size": 6268191,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_43000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_43000000.gz",
+          "size": 6268543,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_43500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_43500000.gz",
+          "size": 6268464,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_44000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_44000000.gz",
+          "size": 6268505,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_44250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_44250000.gz",
+          "size": 6268426,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_44750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_44750000.gz",
+          "size": 6268330,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_45250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_45250000.gz",
+          "size": 6268725,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_45500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_45500000.gz",
+          "size": 6268326,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_45750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_45750000.gz",
+          "size": 6268653,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_46250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_46250000.gz",
+          "size": 6268830,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_46500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_46500000.gz",
+          "size": 6269119,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_46750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_46750000.gz",
+          "size": 6268980,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_47000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_47000000.gz",
+          "size": 6268941,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_47250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_47250000.gz",
+          "size": 6268829,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_47500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_47500000.gz",
+          "size": 6268902,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_47750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_47750000.gz",
+          "size": 6268936,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_48000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_48000000.gz",
+          "size": 6268820,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_48250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_48250000.gz",
+          "size": 6269245,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_48500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_48500000.gz",
+          "size": 6269259,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_48750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_48750000.gz",
+          "size": 6269076,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_49000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_49000000.gz",
+          "size": 6268886,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_49250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_49250000.gz",
+          "size": 6269331,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_49500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_49500000.gz",
+          "size": 6269017,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_49750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_49750000.gz",
+          "size": 6269218,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/._model_50000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/0/model_50000000.gz",
+          "size": 6268985,
+          "is_file": true
+        }
+      ],
+      "summary": {
+        "model_checkpoints": 51,
+        "apple_metadata_sidecars": 51,
+        "other_files": []
+      }
+    },
+    {
+      "agent": "seed1",
+      "url": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Breakout/1.tar",
+      "header_bytes_downloaded": 105062,
+      "archive_bytes": 319741440,
+      "members": [
+        {
+          "name": "DQN_modern/Breakout/1/._model_00250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_00250000.gz",
+          "size": 6242288,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_03750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_03750000.gz",
+          "size": 6256017,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_07000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_07000000.gz",
+          "size": 6260836,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_10000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_10000000.gz",
+          "size": 6260227,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_12750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_12750000.gz",
+          "size": 6260618,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_15250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_15250000.gz",
+          "size": 6261956,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_17750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_17750000.gz",
+          "size": 6262944,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_20000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_20000000.gz",
+          "size": 6263740,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_22000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_22000000.gz",
+          "size": 6264209,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_24000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_24000000.gz",
+          "size": 6264811,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_25750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_25750000.gz",
+          "size": 6265265,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_27500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_27500000.gz",
+          "size": 6265703,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_29000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_29000000.gz",
+          "size": 6266123,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_30500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_30500000.gz",
+          "size": 6266325,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_31750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_31750000.gz",
+          "size": 6266560,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_33000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_33000000.gz",
+          "size": 6266872,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_34250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_34250000.gz",
+          "size": 6267076,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_35250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_35250000.gz",
+          "size": 6267737,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_36250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_36250000.gz",
+          "size": 6267493,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_37250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_37250000.gz",
+          "size": 6267952,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_38250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_38250000.gz",
+          "size": 6267878,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_39000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_39000000.gz",
+          "size": 6268272,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_39750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_39750000.gz",
+          "size": 6268027,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_40500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_40500000.gz",
+          "size": 6267868,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_41250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_41250000.gz",
+          "size": 6268220,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_41750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_41750000.gz",
+          "size": 6268299,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_42500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_42500000.gz",
+          "size": 6268415,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_43000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_43000000.gz",
+          "size": 6268583,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_43500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_43500000.gz",
+          "size": 6268626,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_44000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_44000000.gz",
+          "size": 6268745,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_44250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_44250000.gz",
+          "size": 6268470,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_44750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_44750000.gz",
+          "size": 6268776,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_45250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_45250000.gz",
+          "size": 6268806,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_45500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_45500000.gz",
+          "size": 6269032,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_45750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_45750000.gz",
+          "size": 6268824,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_46250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_46250000.gz",
+          "size": 6268952,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_46500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_46500000.gz",
+          "size": 6269009,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_46750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_46750000.gz",
+          "size": 6269014,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_47000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_47000000.gz",
+          "size": 6269121,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_47250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_47250000.gz",
+          "size": 6268929,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_47500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_47500000.gz",
+          "size": 6269003,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_47750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_47750000.gz",
+          "size": 6269139,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_48000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_48000000.gz",
+          "size": 6268853,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_48250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_48250000.gz",
+          "size": 6269013,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_48500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_48500000.gz",
+          "size": 6269046,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_48750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_48750000.gz",
+          "size": 6269119,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_49000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_49000000.gz",
+          "size": 6269113,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_49250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_49250000.gz",
+          "size": 6269220,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_49500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_49500000.gz",
+          "size": 6269619,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_49750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_49750000.gz",
+          "size": 6269065,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/._model_50000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/1/model_50000000.gz",
+          "size": 6269135,
+          "is_file": true
+        }
+      ],
+      "summary": {
+        "model_checkpoints": 51,
+        "apple_metadata_sidecars": 51,
+        "other_files": []
+      }
+    },
+    {
+      "agent": "seed2",
+      "url": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/Breakout/2.tar",
+      "header_bytes_downloaded": 105062,
+      "archive_bytes": 319779840,
+      "members": [
+        {
+          "name": "DQN_modern/Breakout/2/._model_00250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_00250000.gz",
+          "size": 6242071,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_03750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_03750000.gz",
+          "size": 6255809,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_07000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_07000000.gz",
+          "size": 6261649,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_10000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_10000000.gz",
+          "size": 6260275,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_12750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_12750000.gz",
+          "size": 6260317,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_15250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_15250000.gz",
+          "size": 6261528,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_17750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_17750000.gz",
+          "size": 6262963,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_20000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_20000000.gz",
+          "size": 6263922,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_22000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_22000000.gz",
+          "size": 6264656,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_24000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_24000000.gz",
+          "size": 6265758,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_25750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_25750000.gz",
+          "size": 6266002,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_27500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_27500000.gz",
+          "size": 6266365,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_29000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_29000000.gz",
+          "size": 6267258,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_30500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_30500000.gz",
+          "size": 6267658,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_31750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_31750000.gz",
+          "size": 6267647,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_33000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_33000000.gz",
+          "size": 6268156,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_34250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_34250000.gz",
+          "size": 6267840,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_35250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_35250000.gz",
+          "size": 6268382,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_36250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_36250000.gz",
+          "size": 6268287,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_37250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_37250000.gz",
+          "size": 6268651,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_38250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_38250000.gz",
+          "size": 6269114,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_39000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_39000000.gz",
+          "size": 6269149,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_39750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_39750000.gz",
+          "size": 6269243,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_40500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_40500000.gz",
+          "size": 6269042,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_41250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_41250000.gz",
+          "size": 6269447,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_41750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_41750000.gz",
+          "size": 6269431,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_42500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_42500000.gz",
+          "size": 6269384,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_43000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_43000000.gz",
+          "size": 6269149,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_43500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_43500000.gz",
+          "size": 6269489,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_44000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_44000000.gz",
+          "size": 6269836,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_44250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_44250000.gz",
+          "size": 6270190,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_44750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_44750000.gz",
+          "size": 6269689,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_45250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_45250000.gz",
+          "size": 6269681,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_45500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_45500000.gz",
+          "size": 6269808,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_45750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_45750000.gz",
+          "size": 6270000,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_46250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_46250000.gz",
+          "size": 6270032,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_46500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_46500000.gz",
+          "size": 6269822,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_46750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_46750000.gz",
+          "size": 6269707,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_47000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_47000000.gz",
+          "size": 6269487,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_47250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_47250000.gz",
+          "size": 6269691,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_47500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_47500000.gz",
+          "size": 6269900,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_47750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_47750000.gz",
+          "size": 6269933,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_48000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_48000000.gz",
+          "size": 6269814,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_48250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_48250000.gz",
+          "size": 6269669,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_48500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_48500000.gz",
+          "size": 6269788,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_48750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_48750000.gz",
+          "size": 6270108,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_49000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_49000000.gz",
+          "size": 6269820,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_49250000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_49250000.gz",
+          "size": 6270122,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_49500000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_49500000.gz",
+          "size": 6270103,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_49750000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_49750000.gz",
+          "size": 6270040,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/._model_50000000.gz",
+          "size": 206,
+          "is_file": true
+        },
+        {
+          "name": "DQN_modern/Breakout/2/model_50000000.gz",
+          "size": 6269885,
+          "is_file": true
+        }
+      ],
+      "summary": {
+        "model_checkpoints": 51,
+        "apple_metadata_sidecars": 51,
+        "other_files": []
+      }
+    }
+  ],
+  "checked_utc": "2026-12-04T17:51:34.909492+00:00"
+}

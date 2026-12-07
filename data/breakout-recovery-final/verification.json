@@ -1,0 +1,28 @@
+{
+  "linux_tests": {
+    "passed": 85,
+    "command": "python -B -m unittest discover -s tests"
+  },
+  "typecheck": {
+    "passed_modules": 35,
+    "command": "python -m mypy switching"
+  },
+  "unchanged_frozen_inputs": true,
+  "portable_statistics_byte_identical": true,
+  "statistics_sha256": "a1c753c1621c949134ce3a44a80fe217ea220037df18d6b2c78c5f31541d637a",
+  "trace_audit": {
+    "passed": true,
+    "attempted": 200,
+    "matched_states": 200,
+    "branches": 1200,
+    "prefix_decisions": 53686,
+    "continuation_decisions": 240000,
+    "checks": "File hashes; six branches per eligible source episode; exact indexed starting states; scheduled controllers; shared episode clock; forced serves; primary outcomes; returns; life losses; trajectory digests; administrative horizon; K=100 matches its starting solo through the first 100 decisions"
+  },
+  "controls": {
+    "identical_trajectory_comparisons": 40,
+    "passed": true,
+    "run_sha256": "9deb8b58934d48c37cc6c1f1b62ac2df687f64a6820980e64219fe94ae560094",
+    "states": 8
+  }
+}

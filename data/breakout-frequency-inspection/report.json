@@ -1,0 +1,867 @@
+{
+  "summary": {
+    "seed0": {
+      "return_": {
+        "mean": 203.82,
+        "ci_low": 182.66975,
+        "ci_high": 224.30025,
+        "seed_blocks": 100
+      },
+      "decisions": {
+        "mean": 1593.17,
+        "ci_low": 1539.0894999999998,
+        "ci_high": 1644.8725,
+        "seed_blocks": 100
+      },
+      "points_per_100_decisions": {
+        "mean": 12.318517093049064,
+        "ci_low": 11.196674452474555,
+        "ci_high": 13.425808945392296,
+        "seed_blocks": 100
+      },
+      "reversals_per_100_active_decisions": {
+        "mean": 4.0669257764388025,
+        "ci_low": 3.8641125856212737,
+        "ci_high": 4.275796275247025,
+        "seed_blocks": 100
+      },
+      "moving_percent": {
+        "mean": 43.95911833158886,
+        "ci_low": 43.31063065891212,
+        "ci_high": 44.6384268955043,
+        "seed_blocks": 100
+      },
+      "rebound_percent": {
+        "mean": 90.92378950788067,
+        "ci_low": 90.52285207625037,
+        "ci_high": 91.29872121327257,
+        "seed_blocks": 100
+      },
+      "large_gap_rebound_percent": {
+        "mean": 88.83180145696939,
+        "ci_low": 87.99395047948028,
+        "ci_high": 89.6462966861062,
+        "seed_blocks": 100
+      },
+      "action_disagreement_percent": {
+        "mean": 54.768590469050494,
+        "ci_low": 52.87253571572327,
+        "ci_high": 56.65201919471159,
+        "seed_blocks": 100
+      },
+      "movement_disagreement_percent": {
+        "mean": 43.20882377644553,
+        "ci_low": 41.42204860697941,
+        "ci_high": 45.015886359551864,
+        "seed_blocks": 100
+      },
+      "forced_serve_decisions": {
+        "mean": 4.3,
+        "ci_low": 4.13,
+        "ci_high": 4.46,
+        "seed_blocks": 100
+      },
+      "above_bricks_percent": {
+        "mean": 3.235788338057759,
+        "ci_low": 2.4785742499378376,
+        "ci_high": 3.984157823039181,
+        "seed_blocks": 100
+      },
+      "first_life_return": {
+        "mean": 19.41,
+        "ci_low": 13.639750000000001,
+        "ci_high": 27.480499999999992,
+        "seed_blocks": 100
+      },
+      "approaches": {
+        "mean": 57.33,
+        "ci_low": 55.17,
+        "ci_high": 59.39,
+        "seed_blocks": 100
+      }
+    },
+    "seed2": {
+      "return_": {
+        "mean": 188.75,
+        "ci_low": 170.05975,
+        "ci_high": 208.0305,
+        "seed_blocks": 100
+      },
+      "decisions": {
+        "mean": 1620.26,
+        "ci_low": 1563.6282500000002,
+        "ci_high": 1677.2105000000001,
+        "seed_blocks": 100
+      },
+      "points_per_100_decisions": {
+        "mean": 11.133295862498317,
+        "ci_low": 10.20703634349472,
+        "ci_high": 12.082577683834794,
+        "seed_blocks": 100
+      },
+      "reversals_per_100_active_decisions": {
+        "mean": 2.392335833054482,
+        "ci_low": 2.2582427401869376,
+        "ci_high": 2.5267917355844998,
+        "seed_blocks": 100
+      },
+      "moving_percent": {
+        "mean": 38.62688974415628,
+        "ci_low": 38.01532567355696,
+        "ci_high": 39.237739898026135,
+        "seed_blocks": 100
+      },
+      "rebound_percent": {
+        "mean": 91.04911171931757,
+        "ci_low": 90.56975422616324,
+        "ci_high": 91.49513479318675,
+        "seed_blocks": 100
+      },
+      "large_gap_rebound_percent": {
+        "mean": 89.84069389400312,
+        "ci_low": 89.04756113662248,
+        "ci_high": 90.58396840821415,
+        "seed_blocks": 100
+      },
+      "action_disagreement_percent": {
+        "mean": 54.39407976444791,
+        "ci_low": 52.436749560823024,
+        "ci_high": 56.30396005608836,
+        "seed_blocks": 100
+      },
+      "movement_disagreement_percent": {
+        "mean": 43.76383397292093,
+        "ci_low": 41.87559475649943,
+        "ci_high": 45.658491421826845,
+        "seed_blocks": 100
+      },
+      "forced_serve_decisions": {
+        "mean": 4.61,
+        "ci_low": 4.5,
+        "ci_high": 4.72,
+        "seed_blocks": 100
+      },
+      "above_bricks_percent": {
+        "mean": 1.9633238140324558,
+        "ci_low": 1.4884596542187158,
+        "ci_high": 2.473861511132446,
+        "seed_blocks": 100
+      },
+      "first_life_return": {
+        "mean": 13.18,
+        "ci_low": 10.93975,
+        "ci_high": 15.78,
+        "seed_blocks": 100
+      },
+      "approaches": {
+        "mean": 59.05,
+        "ci_low": 56.6,
+        "ci_high": 61.55,
+        "seed_blocks": 100
+      }
+    },
+    "periodic-1": {
+      "return_": {
+        "mean": 215.38,
+        "ci_low": 201.969875,
+        "ci_high": 228.820125,
+        "seed_blocks": 100
+      },
+      "decisions": {
+        "mean": 1668.185,
+        "ci_low": 1631.0886249999999,
+        "ci_high": 1705.145375,
+        "seed_blocks": 100
+      },
+      "points_per_100_decisions": {
+        "mean": 12.478308731450888,
+        "ci_low": 11.825288717091134,
+        "ci_high": 13.137072816911818,
+        "seed_blocks": 100
+      },
+      "reversals_per_100_active_decisions": {
+        "mean": 5.310149632171079,
+        "ci_low": 5.088021473425531,
+        "ci_high": 5.537939693239589,
+        "seed_blocks": 100
+      },
+      "moving_percent": {
+        "mean": 48.83495000101322,
+        "ci_low": 48.31282959551496,
+        "ci_high": 49.352128070340285,
+        "seed_blocks": 100
+      },
+      "rebound_percent": {
+        "mean": 91.4123314358515,
+        "ci_low": 91.16628921632456,
+        "ci_high": 91.64690577179059,
+        "seed_blocks": 100
+      },
+      "large_gap_rebound_percent": {
+        "mean": 90.17144312291968,
+        "ci_low": 89.67518770458676,
+        "ci_high": 90.66115055637265,
+        "seed_blocks": 100
+      },
+      "action_disagreement_percent": {
+        "mean": 55.10953047947006,
+        "ci_low": 53.8396804728173,
+        "ci_high": 56.29911225707071,
+        "seed_blocks": 100
+      },
+      "movement_disagreement_percent": {
+        "mean": 44.295241092664966,
+        "ci_low": 43.04772216828574,
+        "ci_high": 45.499352345058114,
+        "seed_blocks": 100
+      },
+      "forced_serve_decisions": {
+        "mean": 4.535,
+        "ci_low": 4.435,
+        "ci_high": 4.63,
+        "seed_blocks": 100
+      },
+      "above_bricks_percent": {
+        "mean": 2.9718733128450423,
+        "ci_low": 2.5514709804498334,
+        "ci_high": 3.409605695397162,
+        "seed_blocks": 100
+      },
+      "first_life_return": {
+        "mean": 23.045,
+        "ci_low": 18.565,
+        "ci_high": 28.255,
+        "seed_blocks": 100
+      },
+      "approaches": {
+        "mean": 60.535,
+        "ci_low": 58.949875000000006,
+        "ci_high": 62.09,
+        "seed_blocks": 100
+      }
+    },
+    "periodic-10": {
+      "return_": {
+        "mean": 211.28,
+        "ci_low": 197.154875,
+        "ci_high": 225.590375,
+        "seed_blocks": 100
+      },
+      "decisions": {
+        "mean": 1617.06,
+        "ci_low": 1579.18275,
+        "ci_high": 1655.1401250000001,
+        "seed_blocks": 100
+      },
+      "points_per_100_decisions": {
+        "mean": 12.595446405598569,
+        "ci_low": 11.824687401096115,
+        "ci_high": 13.383005542716706,
+        "seed_blocks": 100
+      },
+      "reversals_per_100_active_decisions": {
+        "mean": 3.4494194198654524,
+        "ci_low": 3.324417322716783,
+        "ci_high": 3.5772235374623476,
+        "seed_blocks": 100
+      },
+      "moving_percent": {
+        "mean": 43.36331452934914,
+        "ci_low": 42.88059100674358,
+        "ci_high": 43.84103338760579,
+        "seed_blocks": 100
+      },
+      "rebound_percent": {
+        "mean": 90.97357704537522,
+        "ci_low": 90.6836895036034,
+        "ci_high": 91.24871141134437,
+        "seed_blocks": 100
+      },
+      "large_gap_rebound_percent": {
+        "mean": 89.25408846488125,
+        "ci_low": 88.72549199876015,
+        "ci_high": 89.78967613582122,
+        "seed_blocks": 100
+      },
+      "action_disagreement_percent": {
+        "mean": 53.24076612840226,
+        "ci_low": 52.02751728432393,
+        "ci_high": 54.52116064593079,
+        "seed_blocks": 100
+      },
+      "movement_disagreement_percent": {
+        "mean": 42.6536607611065,
+        "ci_low": 41.41805825710371,
+        "ci_high": 43.89083674116618,
+        "seed_blocks": 100
+      },
+      "forced_serve_decisions": {
+        "mean": 4.525,
+        "ci_low": 4.42,
+        "ci_high": 4.625,
+        "seed_blocks": 100
+      },
+      "above_bricks_percent": {
+        "mean": 3.1971324185568766,
+        "ci_low": 2.7043724244215177,
+        "ci_high": 3.700213866207937,
+        "seed_blocks": 100
+      },
+      "first_life_return": {
+        "mean": 16.245,
+        "ci_low": 13.315,
+        "ci_high": 19.775,
+        "seed_blocks": 100
+      },
+      "approaches": {
+        "mean": 57.955,
+        "ci_low": 56.42,
+        "ci_high": 59.535,
+        "seed_blocks": 100
+      }
+    },
+    "periodic-100": {
+      "return_": {
+        "mean": 168.22,
+        "ci_low": 154.64950000000002,
+        "ci_high": 182.11525,
+        "seed_blocks": 100
+      },
+      "decisions": {
+        "mean": 1548.585,
+        "ci_low": 1512.679,
+        "ci_high": 1584.746375,
+        "seed_blocks": 100
+      },
+      "points_per_100_decisions": {
+        "mean": 10.34830984757742,
+        "ci_low": 9.64129702961508,
+        "ci_high": 11.085688112071919,
+        "seed_blocks": 100
+      },
+      "reversals_per_100_active_decisions": {
+        "mean": 3.449785303250562,
+        "ci_low": 3.3333136209811505,
+        "ci_high": 3.5663247570398573,
+        "seed_blocks": 100
+      },
+      "moving_percent": {
+        "mean": 42.34328161211399,
+        "ci_low": 41.89470518611823,
+        "ci_high": 42.79603836028353,
+        "seed_blocks": 100
+      },
+      "rebound_percent": {
+        "mean": 90.57168288542674,
+        "ci_low": 90.23268160678656,
+        "ci_high": 90.88992870285938,
+        "seed_blocks": 100
+      },
+      "large_gap_rebound_percent": {
+        "mean": 89.33776764627989,
+        "ci_low": 88.74397834172163,
+        "ci_high": 89.9385119118592,
+        "seed_blocks": 100
+      },
+      "action_disagreement_percent": {
+        "mean": 55.24856976767042,
+        "ci_low": 53.916324006782666,
+        "ci_high": 56.55626665527495,
+        "seed_blocks": 100
+      },
+      "movement_disagreement_percent": {
+        "mean": 44.1659351432954,
+        "ci_low": 42.71196722563082,
+        "ci_high": 45.59156120076097,
+        "seed_blocks": 100
+      },
+      "forced_serve_decisions": {
+        "mean": 4.445,
+        "ci_low": 4.345,
+        "ci_high": 4.545,
+        "seed_blocks": 100
+      },
+      "above_bricks_percent": {
+        "mean": 1.881384824671539,
+        "ci_low": 1.4729119360314602,
+        "ci_high": 2.32881279646318,
+        "seed_blocks": 100
+      },
+      "first_life_return": {
+        "mean": 13.81,
+        "ci_low": 11.894874999999999,
+        "ci_high": 15.88,
+        "seed_blocks": 100
+      },
+      "approaches": {
+        "mean": 55.755,
+        "ci_low": 54.159875,
+        "ci_high": 57.285,
+        "seed_blocks": 100
+      }
+    },
+    "periodic-1000": {
+      "return_": {
+        "mean": 187.3,
+        "ci_low": 175.02462500000001,
+        "ci_high": 199.805375,
+        "seed_blocks": 100
+      },
+      "decisions": {
+        "mean": 1611.685,
+        "ci_low": 1577.219125,
+        "ci_high": 1646.220375,
+        "seed_blocks": 100
+      },
+      "points_per_100_decisions": {
+        "mean": 11.176534023410127,
+        "ci_low": 10.526625250735497,
+        "ci_high": 11.826440157853124,
+        "seed_blocks": 100
+      },
+      "reversals_per_100_active_decisions": {
+        "mean": 3.246192772400936,
+        "ci_low": 3.136571832743056,
+        "ci_high": 3.3571703205127355,
+        "seed_blocks": 100
+      },
+      "moving_percent": {
+        "mean": 41.100715882842614,
+        "ci_low": 40.67057665511038,
+        "ci_high": 41.526753228914615,
+        "seed_blocks": 100
+      },
+      "rebound_percent": {
+        "mean": 91.01867527850528,
+        "ci_low": 90.73574440257308,
+        "ci_high": 91.29596042467267,
+        "seed_blocks": 100
+      },
+      "large_gap_rebound_percent": {
+        "mean": 89.80500459860873,
+        "ci_low": 89.2050900453705,
+        "ci_high": 90.3779738486498,
+        "seed_blocks": 100
+      },
+      "action_disagreement_percent": {
+        "mean": 54.38606553447198,
+        "ci_low": 53.0365714933287,
+        "ci_high": 55.70979555124848,
+        "seed_blocks": 100
+      },
+      "movement_disagreement_percent": {
+        "mean": 43.31777322410133,
+        "ci_low": 42.10698044509146,
+        "ci_high": 44.547673930881146,
+        "seed_blocks": 100
+      },
+      "forced_serve_decisions": {
+        "mean": 4.425,
+        "ci_low": 4.33,
+        "ci_high": 4.52,
+        "seed_blocks": 100
+      },
+      "above_bricks_percent": {
+        "mean": 2.2813624014714127,
+        "ci_low": 1.880566549937871,
+        "ci_high": 2.688548870554116,
+        "seed_blocks": 100
+      },
+      "first_life_return": {
+        "mean": 17.55,
+        "ci_low": 13.479875,
+        "ci_high": 22.765249999999998,
+        "seed_blocks": 100
+      },
+      "approaches": {
+        "mean": 58.36,
+        "ci_low": 56.874875,
+        "ci_high": 59.875,
+        "seed_blocks": 100
+      }
+    }
+  },
+  "contrasts_with_descriptive_solo_mean": {
+    "periodic-1": {
+      "return_": {
+        "mean": 19.095,
+        "ci_low": -0.015124999999999885,
+        "ci_high": 38.645624999999995,
+        "seed_blocks": 100
+      },
+      "decisions": {
+        "mean": 61.47,
+        "ci_low": 7.835,
+        "ci_high": 114.93574999999998,
+        "seed_blocks": 100
+      },
+      "points_per_100_decisions": {
+        "mean": 0.7524022536772002,
+        "ci_low": -0.19578883541387473,
+        "ci_high": 1.7126112129268087,
+        "seed_blocks": 100
+      },
+      "reversals_per_100_active_decisions": {
+        "mean": 2.080518827424438,
+        "ci_low": 1.8401669235353402,
+        "ci_high": 2.3226964948384903,
+        "seed_blocks": 100
+      },
+      "moving_percent": {
+        "mean": 7.541945963140651,
+        "ci_low": 6.849930467302285,
+        "ci_high": 8.243591443912699,
+        "seed_blocks": 100
+      },
+      "rebound_percent": {
+        "mean": 0.4258808222523973,
+        "ci_low": 0.05833080830014808,
+        "ci_high": 0.7922033593833439,
+        "seed_blocks": 100
+      },
+      "large_gap_rebound_percent": {
+        "mean": 0.8351954474334093,
+        "ci_low": 0.07607953017091391,
+        "ci_high": 1.5944489448151518,
+        "seed_blocks": 100
+      },
+      "action_disagreement_percent": {
+        "mean": 0.5281953627208721,
+        "ci_low": -1.3790570255540273,
+        "ci_high": 2.3930676387543413,
+        "seed_blocks": 100
+      },
+      "movement_disagreement_percent": {
+        "mean": 0.808912217981748,
+        "ci_low": -0.8946989876870404,
+        "ci_high": 2.437446019979124,
+        "seed_blocks": 100
+      },
+      "forced_serve_decisions": {
+        "mean": 0.08,
+        "ci_low": -0.055,
+        "ci_high": 0.215,
+        "seed_blocks": 100
+      },
+      "above_bricks_percent": {
+        "mean": 0.37231723679993517,
+        "ci_low": -0.23689039739418397,
+        "ci_high": 0.9934990322623833,
+        "seed_blocks": 100
+      },
+      "first_life_return": {
+        "mean": 6.75,
+        "ci_low": 1.24,
+        "ci_high": 12.305,
+        "seed_blocks": 100
+      },
+      "approaches": {
+        "mean": 2.345,
+        "ci_low": 0.14,
+        "ci_high": 4.565124999999998,
+        "seed_blocks": 100
+      }
+    },
+    "periodic-10": {
+      "return_": {
+        "mean": 14.995,
+        "ci_low": -5.075625,
+        "ci_high": 35.16,
+        "seed_blocks": 100
+      },
+      "decisions": {
+        "mean": 10.345,
+        "ci_low": -40.068,
+        "ci_high": 60.310125,
+        "seed_blocks": 100
+      },
+      "points_per_100_decisions": {
+        "mean": 0.8695399278248769,
+        "ci_low": -0.19384936551253415,
+        "ci_high": 1.9325261312007258,
+        "seed_blocks": 100
+      },
+      "reversals_per_100_active_decisions": {
+        "mean": 0.21978861511881156,
+        "ci_low": 0.03939626431844341,
+        "ci_high": 0.39875799312509547,
+        "seed_blocks": 100
+      },
+      "moving_percent": {
+        "mean": 2.070310491476567,
+        "ci_low": 1.4181481781218914,
+        "ci_high": 2.709185659050946,
+        "seed_blocks": 100
+      },
+      "rebound_percent": {
+        "mean": -0.012873568223884461,
+        "ci_low": -0.4163777627225304,
+        "ci_high": 0.39955399324817,
+        "seed_blocks": 100
+      },
+      "large_gap_rebound_percent": {
+        "mean": -0.0821592106050052,
+        "ci_low": -0.8890739990786426,
+        "ci_high": 0.7556897080409032,
+        "seed_blocks": 100
+      },
+      "action_disagreement_percent": {
+        "mean": -1.3405689883469456,
+        "ci_low": -3.0822915659231267,
+        "ci_high": 0.41351615991533996,
+        "seed_blocks": 100
+      },
+      "movement_disagreement_percent": {
+        "mean": -0.8326681135767202,
+        "ci_low": -2.6432988828326045,
+        "ci_high": 0.9083319647151998,
+        "seed_blocks": 100
+      },
+      "forced_serve_decisions": {
+        "mean": 0.07,
+        "ci_low": -0.07,
+        "ci_high": 0.21,
+        "seed_blocks": 100
+      },
+      "above_bricks_percent": {
+        "mean": 0.5975763425117685,
+        "ci_low": -0.04552797639957236,
+        "ci_high": 1.2439713203388878,
+        "seed_blocks": 100
+      },
+      "first_life_return": {
+        "mean": -0.05,
+        "ci_low": -5.135249999999999,
+        "ci_high": 4.515124999999998,
+        "seed_blocks": 100
+      },
+      "approaches": {
+        "mean": -0.235,
+        "ci_low": -2.4251249999999995,
+        "ci_high": 2.015,
+        "seed_blocks": 100
+      }
+    },
+    "periodic-100": {
+      "return_": {
+        "mean": -28.065,
+        "ci_low": -47.591750000000005,
+        "ci_high": -8.019875,
+        "seed_blocks": 100
+      },
+      "decisions": {
+        "mean": -58.13,
+        "ci_low": -110.81774999999999,
+        "ci_high": -5.779500000000008,
+        "seed_blocks": 100
+      },
+      "points_per_100_decisions": {
+        "mean": -1.377596630196268,
+        "ci_low": -2.382470778816019,
+        "ci_high": -0.34042775021738386,
+        "seed_blocks": 100
+      },
+      "reversals_per_100_active_decisions": {
+        "mean": 0.22015449850391988,
+        "ci_low": 0.04962919294204812,
+        "ci_high": 0.38710307334172755,
+        "seed_blocks": 100
+      },
+      "moving_percent": {
+        "mean": 1.0502775742414199,
+        "ci_low": 0.4677768812287156,
+        "ci_high": 1.6451697215011494,
+        "seed_blocks": 100
+      },
+      "rebound_percent": {
+        "mean": -0.4147677281724003,
+        "ci_low": -0.8738972392805563,
+        "ci_high": 0.024721078461496508,
+        "seed_blocks": 100
+      },
+      "large_gap_rebound_percent": {
+        "mean": 0.0015199707936211838,
+        "ci_low": -0.8287705171289539,
+        "ci_high": 0.82290152349712,
+        "seed_blocks": 100
+      },
+      "action_disagreement_percent": {
+        "mean": 0.6672346509212062,
+        "ci_low": -1.267051651343109,
+        "ci_high": 2.6197240739479772,
+        "seed_blocks": 100
+      },
+      "movement_disagreement_percent": {
+        "mean": 0.6796062686121794,
+        "ci_low": -1.1551522895491915,
+        "ci_high": 2.5143109479337564,
+        "seed_blocks": 100
+      },
+      "forced_serve_decisions": {
+        "mean": -0.01,
+        "ci_low": -0.135,
+        "ci_high": 0.125,
+        "seed_blocks": 100
+      },
+      "above_bricks_percent": {
+        "mean": -0.7181712513735684,
+        "ci_low": -1.3259714619811807,
+        "ci_high": -0.08436213606189208,
+        "seed_blocks": 100
+      },
+      "first_life_return": {
+        "mean": -2.485,
+        "ci_low": -6.940375,
+        "ci_high": 0.96,
+        "seed_blocks": 100
+      },
+      "approaches": {
+        "mean": -2.435,
+        "ci_low": -4.665125,
+        "ci_high": -0.31987500000000185,
+        "seed_blocks": 100
+      }
+    },
+    "periodic-1000": {
+      "return_": {
+        "mean": -8.985,
+        "ci_low": -25.075125,
+        "ci_high": 7.445874999999988,
+        "seed_blocks": 100
+      },
+      "decisions": {
+        "mean": 4.97,
+        "ci_low": -30.27,
+        "ci_high": 40.89574999999999,
+        "seed_blocks": 100
+      },
+      "points_per_100_decisions": {
+        "mean": -0.5493724543635612,
+        "ci_low": -1.3821682557595993,
+        "ci_high": 0.2837390360036202,
+        "seed_blocks": 100
+      },
+      "reversals_per_100_active_decisions": {
+        "mean": 0.016561967654294144,
+        "ci_low": -0.09009509674504393,
+        "ci_high": 0.12288283652137941,
+        "seed_blocks": 100
+      },
+      "moving_percent": {
+        "mean": -0.19228815502995744,
+        "ci_low": -0.6387095282665467,
+        "ci_high": 0.24833529420548645,
+        "seed_blocks": 100
+      },
+      "rebound_percent": {
+        "mean": 0.03222466490617862,
+        "ci_low": -0.23097139991674231,
+        "ci_high": 0.3044706817772723,
+        "seed_blocks": 100
+      },
+      "large_gap_rebound_percent": {
+        "mean": 0.46875692312248246,
+        "ci_low": -0.10397130189192416,
+        "ci_high": 1.0356227355033194,
+        "seed_blocks": 100
+      },
+      "action_disagreement_percent": {
+        "mean": -0.19526958227722674,
+        "ci_low": -1.1752446213386627,
+        "ci_high": 0.802272064823004,
+        "seed_blocks": 100
+      },
+      "movement_disagreement_percent": {
+        "mean": -0.16855565058189448,
+        "ci_low": -1.1893528811168612,
+        "ci_high": 0.8431417355659978,
+        "seed_blocks": 100
+      },
+      "forced_serve_decisions": {
+        "mean": -0.03,
+        "ci_low": -0.115,
+        "ci_high": 0.055,
+        "seed_blocks": 100
+      },
+      "above_bricks_percent": {
+        "mean": -0.31819367457369496,
+        "ci_low": -0.8694775610814145,
+        "ci_high": 0.24706302651323023,
+        "seed_blocks": 100
+      },
+      "first_life_return": {
+        "mean": 1.255,
+        "ci_low": -0.19,
+        "ci_high": 3.975,
+        "seed_blocks": 100
+      },
+      "approaches": {
+        "mean": 0.17,
+        "ci_low": -1.57,
+        "ci_high": 1.9351249999999982,
+        "seed_blocks": 100
+      }
+    }
+  },
+  "handoff_timing": {
+    "periodic-100": {
+      "recent": {
+        "exposure_decisions": 29829,
+        "losses": 128,
+        "losses_per_1000_decisions": 4.29112608535318,
+        "ci_low": 3.594727732658767,
+        "ci_high": 5.018804344917238
+      },
+      "other": {
+        "exposure_decisions": 259888,
+        "losses": 858,
+        "losses_per_1000_decisions": 3.3014221510804656,
+        "ci_low": 3.194271873809697,
+        "ci_high": 3.414485479676076
+      },
+      "recent_minus_other_ci": [
+        0.2254770432381909,
+        1.7836779990398162
+      ]
+    },
+    "periodic-1000": {
+      "recent": {
+        "exposure_decisions": 2050,
+        "losses": 5,
+        "losses_per_1000_decisions": 2.4390243902439024,
+        "ci_low": 0.49504950495049505,
+        "ci_high": 4.694835680751174
+      },
+      "other": {
+        "exposure_decisions": 120833,
+        "losses": 582,
+        "losses_per_1000_decisions": 4.816565011213824,
+        "ci_low": 4.589222818428986,
+        "ci_high": 5.05612131829269
+      },
+      "recent_minus_other_ci": [
+        -4.311545639008677,
+        -0.13349223011362418
+      ]
+    }
+  },
+  "audit": {
+    "episodes": 1000,
+    "verified_decisions": 1610446,
+    "nominal_center_pixel_probe": {
+      "checks": 32691,
+      "matches": 29380,
+      "interpretation": "Debug only: min/max red pixels can include a ball, and visible center differs at walls. Use pixel-validation.json for the clipped expected-paddle check."
+    },
+    "policy_samples": 31243,
+    "life_losses": [
+      5
+    ],
+    "censored_approaches": 0
+  },
+  "interval_interpretation": "Pointwise 95% exploratory intervals; no multiplicity correction; environment-seed blocks; orientations averaged within block",
+  "source_run_sha256": "85eb5b6fd2094cfb1eaf16ff62645b9e0b63ae4f10b66afcad8a2249ff380a40",
+  "analysis_sha256": "2131cd52cfc71e2cd764b6226bba1c1ff1fe8a47e89bf7f6106fd92b0ec0de7f",
+  "geometry": "RAM nominal paddle x is clipped to visible playfield [8,152); initial-gap events use this clipped center. Above-bricks means active ball top y<57, a position proxy, not a verified tunnel detector.",
+  "episodes_sha256": "63437c883422b4820cd2228cec55b7f53f8a2da0a38fdbf812d33839f7f129c9"
+}

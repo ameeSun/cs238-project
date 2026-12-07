@@ -1,0 +1,450 @@
+{
+  "conditions": {
+    "solo-seed0": {
+      "mean_return": 4890.7,
+      "mean_decisions": 2175.78,
+      "reward_per_1000_decisions": 2247.79159657686,
+      "positive_reward_events_per_1000": 69.47393578394875,
+      "mean_positive_reward": 32.35445885154803,
+      "totals": {
+        "decisions": 217578,
+        "fire_requests": 129092,
+        "up_requests": 86296,
+        "down_requests": 110785,
+        "horizontal_requests": 173887,
+        "positive_reward_decisions": 15116,
+        "negative_reward_decisions": 0,
+        "position_proxy_decisions": 208053,
+        "six_diver_proxy_decisions": 5341,
+        "motion_samples": 208053,
+        "stationary_decisions": 29107,
+        "absolute_x_motion": 560273,
+        "absolute_y_motion": 627824,
+        "requested_x_reversals": 48058,
+        "requested_y_reversals": 57326,
+        "actual_x_reversals": 44101,
+        "actual_y_reversals": 52795,
+        "diver_increase_proxy": 1070,
+        "surface_entry_proxy": 295,
+        "near_surface_diver_decrease_proxy": 759,
+        "six_to_lower_near_surface_proxy": 113
+      },
+      "depth": {
+        "surface": 26641,
+        "shallow": 56800,
+        "middle": 102711,
+        "deep": 21901
+      },
+      "diver_load": {
+        "0": 80466,
+        "1": 31364,
+        "2": 30482,
+        "3": 29788,
+        "4": 17077,
+        "5": 13535,
+        "6": 5341
+      }
+    },
+    "solo-seed1": {
+      "mean_return": 5888.8,
+      "mean_decisions": 2612.91,
+      "reward_per_1000_decisions": 2253.7324285949385,
+      "positive_reward_events_per_1000": 112.0551415854354,
+      "mean_positive_reward": 20.112708767375935,
+      "totals": {
+        "decisions": 261291,
+        "fire_requests": 158716,
+        "up_requests": 86241,
+        "down_requests": 81469,
+        "horizontal_requests": 188751,
+        "positive_reward_decisions": 29279,
+        "negative_reward_decisions": 0,
+        "position_proxy_decisions": 251711,
+        "six_diver_proxy_decisions": 0,
+        "motion_samples": 251711,
+        "stationary_decisions": 33128,
+        "absolute_x_motion": 647440,
+        "absolute_y_motion": 601607,
+        "requested_x_reversals": 33656,
+        "requested_y_reversals": 13613,
+        "actual_x_reversals": 31507,
+        "actual_y_reversals": 13491,
+        "diver_increase_proxy": 299,
+        "surface_entry_proxy": 290,
+        "near_surface_diver_decrease_proxy": 270,
+        "six_to_lower_near_surface_proxy": 0
+      },
+      "depth": {
+        "surface": 21519,
+        "shallow": 90405,
+        "middle": 123443,
+        "deep": 16344
+      },
+      "diver_load": {
+        "0": 197739,
+        "1": 45386,
+        "2": 7804,
+        "3": 782
+      }
+    },
+    "solo-seed2": {
+      "mean_return": 7378.2,
+      "mean_decisions": 3281.55,
+      "reward_per_1000_decisions": 2248.3887187457144,
+      "positive_reward_events_per_1000": 111.95319285093935,
+      "mean_positive_reward": 20.08329250367467,
+      "totals": {
+        "decisions": 328155,
+        "fire_requests": 236284,
+        "up_requests": 128387,
+        "down_requests": 127487,
+        "horizontal_requests": 245753,
+        "positive_reward_decisions": 36738,
+        "negative_reward_decisions": 0,
+        "position_proxy_decisions": 318578,
+        "six_diver_proxy_decisions": 0,
+        "motion_samples": 318578,
+        "stationary_decisions": 26879,
+        "absolute_x_motion": 861404,
+        "absolute_y_motion": 919686,
+        "requested_x_reversals": 41570,
+        "requested_y_reversals": 43131,
+        "actual_x_reversals": 37822,
+        "actual_y_reversals": 42211,
+        "diver_increase_proxy": 307,
+        "surface_entry_proxy": 292,
+        "near_surface_diver_decrease_proxy": 280,
+        "six_to_lower_near_surface_proxy": 0
+      },
+      "depth": {
+        "surface": 21970,
+        "shallow": 109664,
+        "middle": 165249,
+        "deep": 21695
+      },
+      "diver_load": {
+        "0": 204900,
+        "1": 57761,
+        "2": 38602,
+        "3": 17315
+      }
+    },
+    "periodic-seed0-seed1-K1": {
+      "mean_return": 2399.0,
+      "mean_decisions": 2229.61,
+      "reward_per_1000_decisions": 1075.972928000861,
+      "positive_reward_events_per_1000": 53.749310417516966,
+      "mean_positive_reward": 20.018357810413885,
+      "totals": {
+        "decisions": 222961,
+        "fire_requests": 124750,
+        "up_requests": 91111,
+        "down_requests": 97012,
+        "horizontal_requests": 174384,
+        "positive_reward_decisions": 11984,
+        "negative_reward_decisions": 0,
+        "position_proxy_decisions": 213391,
+        "six_diver_proxy_decisions": 0,
+        "motion_samples": 213391,
+        "stationary_decisions": 17605,
+        "absolute_x_motion": 577270,
+        "absolute_y_motion": 642787,
+        "requested_x_reversals": 81233,
+        "requested_y_reversals": 74455,
+        "actual_x_reversals": 68419,
+        "actual_y_reversals": 61618,
+        "diver_increase_proxy": 320,
+        "surface_entry_proxy": 143,
+        "near_surface_diver_decrease_proxy": 86,
+        "six_to_lower_near_surface_proxy": 0
+      },
+      "depth": {
+        "surface": 14581,
+        "shallow": 76520,
+        "middle": 112168,
+        "deep": 10122
+      },
+      "diver_load": {
+        "0": 97144,
+        "1": 49778,
+        "2": 39673,
+        "3": 24217,
+        "4": 2012,
+        "5": 567
+      }
+    },
+    "periodic-seed0-seed1-K100": {
+      "mean_return": 3017.7,
+      "mean_decisions": 1784.24,
+      "reward_per_1000_decisions": 1691.308344168946,
+      "positive_reward_events_per_1000": 82.3599964130386,
+      "mean_positive_reward": 20.535556311670636,
+      "totals": {
+        "decisions": 178424,
+        "fire_requests": 107354,
+        "up_requests": 68097,
+        "down_requests": 73993,
+        "horizontal_requests": 136543,
+        "positive_reward_decisions": 14695,
+        "negative_reward_decisions": 0,
+        "position_proxy_decisions": 168869,
+        "six_diver_proxy_decisions": 308,
+        "motion_samples": 168869,
+        "stationary_decisions": 21412,
+        "absolute_x_motion": 448017,
+        "absolute_y_motion": 469125,
+        "requested_x_reversals": 30914,
+        "requested_y_reversals": 30263,
+        "actual_x_reversals": 28296,
+        "actual_y_reversals": 28044,
+        "diver_increase_proxy": 467,
+        "surface_entry_proxy": 290,
+        "near_surface_diver_decrease_proxy": 260,
+        "six_to_lower_near_surface_proxy": 4
+      },
+      "depth": {
+        "surface": 17732,
+        "shallow": 54253,
+        "middle": 83125,
+        "deep": 13759
+      },
+      "diver_load": {
+        "0": 91783,
+        "1": 36467,
+        "2": 21759,
+        "3": 12432,
+        "4": 5107,
+        "5": 1013,
+        "6": 308
+      }
+    },
+    "periodic-seed0-seed2-K1": {
+      "mean_return": 2811.6,
+      "mean_decisions": 2519.79,
+      "reward_per_1000_decisions": 1115.8072696534234,
+      "positive_reward_events_per_1000": 54.917274852269436,
+      "mean_positive_reward": 20.31796502384738,
+      "totals": {
+        "decisions": 251979,
+        "fire_requests": 154157,
+        "up_requests": 106802,
+        "down_requests": 112960,
+        "horizontal_requests": 196976,
+        "positive_reward_decisions": 13838,
+        "negative_reward_decisions": 0,
+        "position_proxy_decisions": 242407,
+        "six_diver_proxy_decisions": 1230,
+        "motion_samples": 242407,
+        "stationary_decisions": 18866,
+        "absolute_x_motion": 662421,
+        "absolute_y_motion": 755584,
+        "requested_x_reversals": 77774,
+        "requested_y_reversals": 89642,
+        "actual_x_reversals": 66341,
+        "actual_y_reversals": 75543,
+        "diver_increase_proxy": 344,
+        "surface_entry_proxy": 374,
+        "near_surface_diver_decrease_proxy": 118,
+        "six_to_lower_near_surface_proxy": 3
+      },
+      "depth": {
+        "surface": 15884,
+        "shallow": 92259,
+        "middle": 121157,
+        "deep": 13107
+      },
+      "diver_load": {
+        "0": 103069,
+        "1": 48893,
+        "2": 64016,
+        "3": 18461,
+        "4": 3842,
+        "5": 2896,
+        "6": 1230
+      }
+    },
+    "periodic-seed0-seed2-K100": {
+      "mean_return": 3735.7,
+      "mean_decisions": 2248.85,
+      "reward_per_1000_decisions": 1661.1601485203548,
+      "positive_reward_events_per_1000": 67.34553216088223,
+      "mean_positive_reward": 24.666226477385276,
+      "totals": {
+        "decisions": 224885,
+        "fire_requests": 137164,
+        "up_requests": 88597,
+        "down_requests": 99326,
+        "horizontal_requests": 172687,
+        "positive_reward_decisions": 15145,
+        "negative_reward_decisions": 0,
+        "position_proxy_decisions": 215354,
+        "six_diver_proxy_decisions": 3415,
+        "motion_samples": 215354,
+        "stationary_decisions": 24056,
+        "absolute_x_motion": 572637,
+        "absolute_y_motion": 628298,
+        "requested_x_reversals": 41559,
+        "requested_y_reversals": 46683,
+        "actual_x_reversals": 38145,
+        "actual_y_reversals": 43522,
+        "diver_increase_proxy": 678,
+        "surface_entry_proxy": 346,
+        "near_surface_diver_decrease_proxy": 424,
+        "six_to_lower_near_surface_proxy": 43
+      },
+      "depth": {
+        "surface": 20890,
+        "shallow": 72517,
+        "middle": 104189,
+        "deep": 17758
+      },
+      "diver_load": {
+        "0": 96982,
+        "1": 33350,
+        "2": 31810,
+        "3": 22859,
+        "4": 15389,
+        "5": 11549,
+        "6": 3415
+      }
+    },
+    "periodic-seed1-seed2-K1": {
+      "mean_return": 6708.6,
+      "mean_decisions": 3178.0,
+      "reward_per_1000_decisions": 2110.9502831969794,
+      "positive_reward_events_per_1000": 105.39647577092511,
+      "mean_positive_reward": 20.028660994178235,
+      "totals": {
+        "decisions": 317800,
+        "fire_requests": 204418,
+        "up_requests": 113463,
+        "down_requests": 112210,
+        "horizontal_requests": 244309,
+        "positive_reward_decisions": 33495,
+        "negative_reward_decisions": 0,
+        "position_proxy_decisions": 308219,
+        "six_diver_proxy_decisions": 0,
+        "motion_samples": 308219,
+        "stationary_decisions": 26900,
+        "absolute_x_motion": 834678,
+        "absolute_y_motion": 809754,
+        "requested_x_reversals": 98198,
+        "requested_y_reversals": 42192,
+        "actual_x_reversals": 81161,
+        "actual_y_reversals": 37109,
+        "diver_increase_proxy": 303,
+        "surface_entry_proxy": 284,
+        "near_surface_diver_decrease_proxy": 261,
+        "six_to_lower_near_surface_proxy": 0
+      },
+      "depth": {
+        "surface": 21494,
+        "shallow": 114934,
+        "middle": 153078,
+        "deep": 18713
+      },
+      "diver_load": {
+        "0": 202526,
+        "1": 66655,
+        "2": 30926,
+        "3": 8112
+      }
+    },
+    "periodic-seed1-seed2-K100": {
+      "mean_return": 6136.2,
+      "mean_decisions": 2696.08,
+      "reward_per_1000_decisions": 2275.971039435032,
+      "positive_reward_events_per_1000": 113.2162250378327,
+      "mean_positive_reward": 20.10286987288691,
+      "totals": {
+        "decisions": 269608,
+        "fire_requests": 174543,
+        "up_requests": 97642,
+        "down_requests": 95073,
+        "horizontal_requests": 199039,
+        "positive_reward_decisions": 30524,
+        "negative_reward_decisions": 0,
+        "position_proxy_decisions": 260036,
+        "six_diver_proxy_decisions": 0,
+        "motion_samples": 260036,
+        "stationary_decisions": 26463,
+        "absolute_x_motion": 690364,
+        "absolute_y_motion": 692532,
+        "requested_x_reversals": 33208,
+        "requested_y_reversals": 24097,
+        "actual_x_reversals": 30736,
+        "actual_y_reversals": 23767,
+        "diver_increase_proxy": 300,
+        "surface_entry_proxy": 287,
+        "near_surface_diver_decrease_proxy": 276,
+        "six_to_lower_near_surface_proxy": 0
+      },
+      "depth": {
+        "surface": 20233,
+        "shallow": 89359,
+        "middle": 132727,
+        "deep": 17717
+      },
+      "diver_load": {
+        "0": 191363,
+        "1": 49089,
+        "2": 14556,
+        "3": 5028
+      }
+    }
+  },
+  "direct_comparisons": [
+    {
+      "pair": [
+        "seed0",
+        "seed1"
+      ],
+      "mean_k100_minus_k1": 618.7,
+      "family_ci": [
+        297.9,
+        936.2
+      ],
+      "pointwise_ci": [
+        356.0,
+        880.8
+      ],
+      "duration_component": -616.2320300931337,
+      "rate_component": 1234.9320300931342
+    },
+    {
+      "pair": [
+        "seed0",
+        "seed2"
+      ],
+      "mean_k100_minus_k1": 924.1,
+      "family_ci": [
+        491.92999999999995,
+        1352.6675000000002
+      ],
+      "pointwise_ci": [
+        569.9975000000001,
+        1275.8
+      ],
+      "duration_component": -376.19577614000184,
+      "rate_component": 1300.295776140002
+    },
+    {
+      "pair": [
+        "seed1",
+        "seed2"
+      ],
+      "mean_k100_minus_k1": -572.4,
+      "family_ci": [
+        -1124.4,
+        -5.664999999999417
+      ],
+      "pointwise_ci": [
+        -1024.0,
+        -111.0
+      ],
+      "duration_component": -1057.0725619014095,
+      "rate_component": 484.67256190140927
+    }
+  ],
+  "interpretation": "Exploratory three-contrast family; same environment/exploration seeds and initial agent within each comparison. Duration/rate decomposition is an arithmetic identity, not a causal mediation analysis."
+}

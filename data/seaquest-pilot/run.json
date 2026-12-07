@@ -1,0 +1,405 @@
+{
+  "checkpoint_hashes": {
+    "seed0": "39e30b7b69f0713074fb116675f2b2572964e208777cb4cdea3577e05e7ee3ce",
+    "seed1": "800217dae044829865493de29f0eab1bc2972eb6c5ba754d55df12a9a04a4c56",
+    "seed2": "13ce52b1ac4c3b439e419f6d2a631a715877a67ad457c22fac62f820a854cd84"
+  },
+  "completed_utc": "2026-12-04T19:34:23Z",
+  "configuration": {
+    "agents": [
+      "seed0",
+      "seed1",
+      "seed2"
+    ],
+    "bootstrap_repetitions": 20000,
+    "bootstrap_seed": 2026,
+    "control_horizon": 1100,
+    "control_seed_start": 149000,
+    "copy_intervals": [
+      1,
+      10,
+      100,
+      1000
+    ],
+    "episode_seed_start": 150000,
+    "episodes_per_policy": 25,
+    "epsilon": 0.001,
+    "game": "Seaquest",
+    "interventions": "none; original ALEModern reset and epsilon-greedy evaluation; no Breakout serving rule",
+    "mandatory_copy_intervals": [
+      1,
+      10,
+      100
+    ],
+    "manifest": "configs/seaquest-checkpoints.json",
+    "max_bytes_per_shard": 1073741824,
+    "max_frames": 108000,
+    "max_seconds": 14400,
+    "next_stage": "Report calibration and validation; prepare a separate prospective switching plan only for usable agents; no automatic large-scale evaluation",
+    "pixel_stride": 25,
+    "replay_prefix": 100,
+    "screening_min_median_return": 1000,
+    "screening_min_positive_episodes": 20,
+    "screening_min_reach_1000": 20,
+    "shard_size": 5,
+    "workers": 2
+  },
+  "dependencies": {
+    "all_installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "atari-policy-switching": "0.1.0",
+      "autocommand": "2.2.2",
+      "backports.tarfile": "1.2.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "click": "8.1.8",
+      "cloudpickle": "3.1.2",
+      "contourpy": "1.1.1",
+      "cycler": "0.12.1",
+      "fonttools": "4.60.2",
+      "gym": "0.23.1",
+      "gym-notices": "0.1.0",
+      "idna": "3.20",
+      "imageio": "2.34.2",
+      "imageio-ffmpeg": "0.6.0",
+      "importlib_metadata": "8.0.0",
+      "importlib_resources": "6.5.2",
+      "inflect": "7.3.1",
+      "jaraco.collections": "5.1.0",
+      "jaraco.context": "5.3.0",
+      "jaraco.functools": "4.0.1",
+      "jaraco.text": "3.12.1",
+      "kiwisolver": "1.4.7",
+      "librt": "0.16.0",
+      "matplotlib": "3.7.5",
+      "more-itertools": "10.3.0",
+      "mypy": "1.19.1",
+      "mypy_extensions": "1.1.0",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "packaging": "24.2",
+      "pathspec": "1.1.1",
+      "pillow": "11.3.0",
+      "pip": "25.2",
+      "platformdirs": "4.2.2",
+      "psutil": "7.2.2",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "3.0.0",
+      "requests": "2.32.5",
+      "setuptools": "79.0.1",
+      "six": "1.17.0",
+      "tomli": "2.0.1",
+      "torch": "1.11.0+cpu",
+      "tqdm": "4.70.1",
+      "typeguard": "4.3.0",
+      "typing_extensions": "4.12.2",
+      "tzdata": "2026.6",
+      "urllib3": "2.6.3",
+      "wheel": "0.45.1",
+      "zipp": "3.19.2"
+    },
+    "compatible": true,
+    "expected": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0"
+    },
+    "installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0+cpu"
+    },
+    "matches": {
+      "AutoROM": true,
+      "ale-py": true,
+      "gym": true,
+      "numpy": true,
+      "opencv-python": true,
+      "torch": true
+    },
+    "matches_original_versions": true,
+    "note": "Version equality alone does not verify ALE build, inference, or snapshot fidelity.",
+    "python": "3.9.25 (main, Oct 31 2025, 23:17:52) \n[GCC 12.2.0]",
+    "runtime_import_errors": {}
+  },
+  "elapsed_seconds": 255.66566999800125,
+  "environment": {
+    "action_mapping": {
+      "0": 0,
+      "1": 1,
+      "10": 10,
+      "11": 11,
+      "12": 12,
+      "13": 13,
+      "14": 14,
+      "15": 15,
+      "16": 16,
+      "17": 17,
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "5": 5,
+      "6": 6,
+      "7": 7,
+      "8": 8,
+      "9": 9
+    },
+    "action_repeat": 4,
+    "device": "cpu",
+    "game": "Seaquest",
+    "history_length": 4,
+    "max_frames": 108000,
+    "reward_clipping": false,
+    "rom_name": "seaquest.bin",
+    "rom_sha256": "fbc29f4678f69ac27fe46da298c8c22f98cba2a3e5491e6b308fd9bf68d2ee43",
+    "sticky_action_probability": 0.25,
+    "upstream_revision": "263f877a3a77b37481af657415e53fa694035726"
+  },
+  "output_sha256": {
+    "controls/seed0-records.jsonl": "72603720d7b179fb451211e29d6508ebca0f6ddf22900e64d61beef4f816efd3",
+    "controls/seed1-records.jsonl": "89e4192a25957e6a37628347cc7ada7e9a263b14638a79cffb4cb62894c45dd7",
+    "controls/seed2-records.jsonl": "044825232baf6358ac293b92acf709badcccb5b8c0a609bb16bc2141c71f7dab",
+    "controls/validation.json": "0fd0e5d63efb4799e7b8d7372685d990e315cd2fa312f256ce199435194ce0bb",
+    "episodes.jsonl": "862bbb6f5e9829a84f7c4bca8bf9e3f559980717a3a5b67536bdf159e3e975b3",
+    "shards/seed0-0000/records.jsonl": "74dec1623546d40531c6882090501b5297e2b23f3ca78c719428d9ba5ccc29c5",
+    "shards/seed0-0000/run.json": "de3e122ecbb13fd12f687d37fb8e98edb30dcfa40f0d9ffae1c86eef1a896eb8",
+    "shards/seed0-0005/records.jsonl": "7a253c7cd2a566a060b89887507ce4ead971c7d77e7dcc7c60f2fd042ddd8e28",
+    "shards/seed0-0005/run.json": "145dc78ca1485c0508cf6d6cd874b05003eecd655c2216aced1d92d6673fa5e8",
+    "shards/seed0-0010/records.jsonl": "c260e1d7211cd80e0cd675b5dfd62dc38526a9ddd641db330217e8f63fd7aed0",
+    "shards/seed0-0010/run.json": "213dc3f172a237cfcf0bd3fe80ecd88ab17ef1a2c4ec58665a458cb9e64ab9b2",
+    "shards/seed0-0015/records.jsonl": "6b8f70ebba8ab007b136a9d746250c020dc566a104a884d3c6908c26b9fbb14c",
+    "shards/seed0-0015/run.json": "aed9206e75afe3fe528250e0331af21e1ffa21c27c80df4adc5306d9d45fc901",
+    "shards/seed0-0020/records.jsonl": "f51c5c7b51371f95b063609fb83fefe5d1308ba6ce0ff03e0367c09adf013cd3",
+    "shards/seed0-0020/run.json": "777c1c1c880afcff9c6d1ef9dcfe1770bc66cf42341dabe3e8a71982f1d85494",
+    "shards/seed1-0000/records.jsonl": "29de757a2e017293097b6714cde3778994f0f9647498e78bef8a3bb6ca657e88",
+    "shards/seed1-0000/run.json": "0ea6392dedb12d4fc3604efecfada60ece1e940806aee1f3962b4b9ff008f08a",
+    "shards/seed1-0005/records.jsonl": "181b9bcb8010d713f84474ece16a2ecb4667730aef9932b23af137c8bd39a735",
+    "shards/seed1-0005/run.json": "d9e50a744718cf90f22046a575cd73e52e14923f466dff1233a3267adf93faba",
+    "shards/seed1-0010/records.jsonl": "ea5b717307a497eea95ea1d88134c156ae7f6ae2a4bbea7693b9070ad18f2848",
+    "shards/seed1-0010/run.json": "b36226c3bb305a61f52229c26c596dbfca54387dd9544393c9e37c7f8b28b368",
+    "shards/seed1-0015/records.jsonl": "586622432a56a8af1a2932a70cdd0fd9a8509cc6adfa43a22cab68c187fceea0",
+    "shards/seed1-0015/run.json": "710e74181dd648342b107d5c1b696e329e58ecec2c82412d6da632ffaddddffa",
+    "shards/seed1-0020/records.jsonl": "45a52c2c56cbed7e7d5af4ca5931590b63600f7be4751a4ff5393dd898b6cab7",
+    "shards/seed1-0020/run.json": "7668083fafc422a12e82ae4e6e55945a957c52bac5b4b01f272b53d6eb5d83a1",
+    "shards/seed2-0000/records.jsonl": "ada8f8f8cca63852068ca979dc71d329a515df1188455bb9174661f7d2c188ec",
+    "shards/seed2-0000/run.json": "929d15547d0073875fd4cd469898debb3f7156d3f1e19b31edced2a4472dd5e1",
+    "shards/seed2-0005/records.jsonl": "67d60b28217522980516bf7224454ca4d2d3d57f375fd4fb43192fa9ddc9b41d",
+    "shards/seed2-0005/run.json": "0239679d9993c84ed8ceb8f1b8d925ce0a50025a51539a2db4a8ad0a83fe6195",
+    "shards/seed2-0010/records.jsonl": "3692da3f41d63692823cb26347759ad054c42766d16ae9887219958c259d7540",
+    "shards/seed2-0010/run.json": "cd33ca4c6f06f176c130ace515b0ca57d284942e909aa71926b19a1c3d879ad6",
+    "shards/seed2-0015/records.jsonl": "e9ce1840fa7d690f7ed64de056399a04b3a82b602b40d2d124b4ef1a9a9bc72c",
+    "shards/seed2-0015/run.json": "a462d261501beb19fcb9891c4cb365aca1a0aebc95b08105202b7d466513e723",
+    "shards/seed2-0020/records.jsonl": "85237e950600f37d068f75625d650d66b62c96b4a1b9036cad42749b97f48075",
+    "shards/seed2-0020/run.json": "7910afe0bed5553935dfae236069fea8b23ee15052fcc739cd83d7ea5c243cc7"
+  },
+  "plan_sha256": "68b4dabb7c6a7c67ea4d59a9af1f19a3a6cdf08b42a692fcdb8be702625797a6",
+  "project": {
+    "diff_sha256": "decb002973af8dbc0890eae84b5ea7efd436dfeb5534c4dd218ccf6d8e4ee727",
+    "dirty": true,
+    "revision": "ebb9e65f27b585e924f0fb42bfa9ce387c649d3c"
+  },
+  "started_utc": "2026-12-04T19:30:08Z",
+  "status": "complete",
+  "validation": {
+    "agents": {
+      "seed0": {
+        "baseline_decisions": 1100,
+        "control_return": 980.0,
+        "copy": {
+          "1": {
+            "decisions": 1100,
+            "exposed": true,
+            "passed": true,
+            "trace_equal": true
+          },
+          "10": {
+            "decisions": 1100,
+            "exposed": true,
+            "passed": true,
+            "trace_equal": true
+          },
+          "100": {
+            "decisions": 1100,
+            "exposed": true,
+            "passed": true,
+            "trace_equal": true
+          },
+          "1000": {
+            "decisions": 1100,
+            "exposed": true,
+            "passed": true,
+            "trace_equal": true
+          }
+        },
+        "replay": {
+          "compared_decisions": 1000,
+          "environment_seed": 149000,
+          "exploration_seed": 1149000,
+          "passed": true
+        },
+        "startup": {
+          "first_fire_decision": 1,
+          "first_movement_decision": 31,
+          "first_positive_reward_decision": 73,
+          "initial_xy": [
+            76,
+            46
+          ],
+          "low_oxygen_decisions": 0,
+          "normal_oxygen_decisions": 836,
+          "oxygen_pixel_checks": 44,
+          "oxygen_pixel_matches": 44,
+          "positive_reward_decisions": 48,
+          "unclassified_decisions": 264
+        }
+      },
+      "seed1": {
+        "baseline_decisions": 1100,
+        "control_return": 2160.0,
+        "copy": {
+          "1": {
+            "decisions": 1100,
+            "exposed": true,
+            "passed": true,
+            "trace_equal": true
+          },
+          "10": {
+            "decisions": 1100,
+            "exposed": true,
+            "passed": true,
+            "trace_equal": true
+          },
+          "100": {
+            "decisions": 1100,
+            "exposed": true,
+            "passed": true,
+            "trace_equal": true
+          },
+          "1000": {
+            "decisions": 1100,
+            "exposed": true,
+            "passed": true,
+            "trace_equal": true
+          }
+        },
+        "replay": {
+          "compared_decisions": 1000,
+          "environment_seed": 149001,
+          "exploration_seed": 1149001,
+          "passed": true
+        },
+        "startup": {
+          "first_fire_decision": 0,
+          "first_movement_decision": 31,
+          "first_positive_reward_decision": 74,
+          "initial_xy": [
+            76,
+            46
+          ],
+          "low_oxygen_decisions": 123,
+          "normal_oxygen_decisions": 812,
+          "oxygen_pixel_checks": 44,
+          "oxygen_pixel_matches": 43,
+          "positive_reward_decisions": 108,
+          "unclassified_decisions": 165
+        }
+      },
+      "seed2": {
+        "baseline_decisions": 1100,
+        "control_return": 1540.0,
+        "copy": {
+          "1": {
+            "decisions": 1100,
+            "exposed": true,
+            "passed": true,
+            "trace_equal": true
+          },
+          "10": {
+            "decisions": 1100,
+            "exposed": true,
+            "passed": true,
+            "trace_equal": true
+          },
+          "100": {
+            "decisions": 1100,
+            "exposed": true,
+            "passed": true,
+            "trace_equal": true
+          },
+          "1000": {
+            "decisions": 1100,
+            "exposed": true,
+            "passed": true,
+            "trace_equal": true
+          }
+        },
+        "replay": {
+          "compared_decisions": 1000,
+          "environment_seed": 149002,
+          "exploration_seed": 1149002,
+          "passed": true
+        },
+        "startup": {
+          "first_fire_decision": 0,
+          "first_movement_decision": 31,
+          "first_positive_reward_decision": 73,
+          "initial_xy": [
+            76,
+            46
+          ],
+          "low_oxygen_decisions": 93,
+          "normal_oxygen_decisions": 929,
+          "oxygen_pixel_checks": 44,
+          "oxygen_pixel_matches": 42,
+          "positive_reward_decisions": 77,
+          "unclassified_decisions": 78
+        }
+      }
+    },
+    "environment": {
+      "action_mapping": {
+        "0": 0,
+        "1": 1,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14,
+        "15": 15,
+        "16": 16,
+        "17": 17,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9
+      },
+      "action_repeat": 4,
+      "device": "cpu",
+      "game": "Seaquest",
+      "history_length": 4,
+      "max_frames": 108000,
+      "reward_clipping": false,
+      "rom_name": "seaquest.bin",
+      "rom_sha256": "fbc29f4678f69ac27fe46da298c8c22f98cba2a3e5491e6b308fd9bf68d2ee43",
+      "sticky_action_probability": 0.25,
+      "upstream_revision": "263f877a3a77b37481af657415e53fa694035726"
+    },
+    "file_sha256": {
+      "seed0-records.jsonl": "72603720d7b179fb451211e29d6508ebca0f6ddf22900e64d61beef4f816efd3",
+      "seed1-records.jsonl": "89e4192a25957e6a37628347cc7ada7e9a263b14638a79cffb4cb62894c45dd7",
+      "seed2-records.jsonl": "044825232baf6358ac293b92acf709badcccb5b8c0a609bb16bc2141c71f7dab"
+    },
+    "passed": true
+  }
+}

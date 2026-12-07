@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "attempted": 200,
+  "matched_states": 200,
+  "branches": 1200,
+  "prefix_decisions": 53686,
+  "continuation_decisions": 240000,
+  "checks": "File hashes; six branches per eligible source episode; exact indexed starting states; scheduled controllers; shared episode clock; forced serves; primary outcomes; returns; life losses; trajectory digests; administrative horizon; K=100 matches its starting solo through the first 100 decisions"
+}

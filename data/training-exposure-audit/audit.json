@@ -1,0 +1,175 @@
+{
+  "scope": "The three exact local checkpoints used in the evaluation; not an exhaustive search for unpublished training data",
+  "implementation_sha256": "f75711752072a8459ab88c7c5732d34abc86ef075a86b60bec0104f1349534a5",
+  "checkpoints": [
+    {
+      "agent": "seed0",
+      "checkpoint": "checkpoints/Breakout/0/model_50000000.gz",
+      "sha256": "728ecfcf0c41f9b2da289861af01fa80f28080ec7ca947ca71c448c4c8342ba9",
+      "top_level_keys": [
+        "step",
+        "estimator_state"
+      ],
+      "training_step": 50000000,
+      "parameter_shapes": {
+        "_AtariNet__features.0.weight": [
+          32,
+          4,
+          8,
+          8
+        ],
+        "_AtariNet__features.0.bias": [
+          32
+        ],
+        "_AtariNet__features.2.weight": [
+          64,
+          32,
+          4,
+          4
+        ],
+        "_AtariNet__features.2.bias": [
+          64
+        ],
+        "_AtariNet__features.4.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "_AtariNet__features.4.bias": [
+          64
+        ],
+        "_AtariNet__head.0.weight": [
+          512,
+          3136
+        ],
+        "_AtariNet__head.0.bias": [
+          512
+        ],
+        "_AtariNet__head.2.weight": [
+          4,
+          512
+        ],
+        "_AtariNet__head.2.bias": [
+          4
+        ]
+      },
+      "contains_training_observation_history": false,
+      "contains_replay_buffer": false
+    },
+    {
+      "agent": "seed1",
+      "checkpoint": "checkpoints/Breakout/1/model_50000000.gz",
+      "sha256": "e4c1b9bb80ec335e17c495e8d25b4be8c88cf08f7319aac6a92f49354023a955",
+      "top_level_keys": [
+        "step",
+        "estimator_state"
+      ],
+      "training_step": 50000000,
+      "parameter_shapes": {
+        "_AtariNet__features.0.weight": [
+          32,
+          4,
+          8,
+          8
+        ],
+        "_AtariNet__features.0.bias": [
+          32
+        ],
+        "_AtariNet__features.2.weight": [
+          64,
+          32,
+          4,
+          4
+        ],
+        "_AtariNet__features.2.bias": [
+          64
+        ],
+        "_AtariNet__features.4.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "_AtariNet__features.4.bias": [
+          64
+        ],
+        "_AtariNet__head.0.weight": [
+          512,
+          3136
+        ],
+        "_AtariNet__head.0.bias": [
+          512
+        ],
+        "_AtariNet__head.2.weight": [
+          4,
+          512
+        ],
+        "_AtariNet__head.2.bias": [
+          4
+        ]
+      },
+      "contains_training_observation_history": false,
+      "contains_replay_buffer": false
+    },
+    {
+      "agent": "seed2",
+      "checkpoint": "checkpoints/Breakout/2/model_50000000.gz",
+      "sha256": "47ee766e4d701c1f7ca1de7dd1c99c9058b93b455df011e28c98b696e53e8cc4",
+      "top_level_keys": [
+        "step",
+        "estimator_state"
+      ],
+      "training_step": 50000000,
+      "parameter_shapes": {
+        "_AtariNet__features.0.weight": [
+          32,
+          4,
+          8,
+          8
+        ],
+        "_AtariNet__features.0.bias": [
+          32
+        ],
+        "_AtariNet__features.2.weight": [
+          64,
+          32,
+          4,
+          4
+        ],
+        "_AtariNet__features.2.bias": [
+          64
+        ],
+        "_AtariNet__features.4.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "_AtariNet__features.4.bias": [
+          64
+        ],
+        "_AtariNet__head.0.weight": [
+          512,
+          3136
+        ],
+        "_AtariNet__head.0.bias": [
+          512
+        ],
+        "_AtariNet__head.2.weight": [
+          4,
+          512
+        ],
+        "_AtariNet__head.2.bias": [
+          4
+        ]
+      },
+      "contains_training_observation_history": false,
+      "contains_replay_buffer": false
+    }
+  ],
+  "direct_training_exposure_test_possible_from_these_artifacts": false,
+  "reason": "Only training step and estimator parameters are stored. Evaluation trajectories cannot identify original training-state membership.",
+  "new_training_started": false,
+  "authors_contacted": false
+}

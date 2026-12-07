@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "eligible_midgame_states": 6,
+  "midgame_copy_comparisons": 6,
+  "durable_replays": 6,
+  "periodic_copy_comparisons": 24
+}

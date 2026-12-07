@@ -63,6 +63,8 @@ There is no confirmed general penalty from frequent switching here, and no proof
 
 ## Reproduction
 
+For post hoc movement, recovery, disagreement, and life-loss timing diagnostics on these same trajectories, see the [exploratory inspection](breakout-frequency-inspection.md). It does not change the primary estimates or their adjusted intervals.
+
 ```sh
 python -m switching.serve_frequency run \
   --plan configs/breakout-serve-frequency-final-plan.json \

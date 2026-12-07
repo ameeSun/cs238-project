@@ -1,0 +1,12 @@
+{
+  "rule": "seaquest-row172-x49:112-known-palette-contiguous-remaining-width-v2",
+  "verified_episodes": 75,
+  "decisions": 208779,
+  "pixel_checks": 8384,
+  "pixel_matches": 8384,
+  "original_white_only_mismatches": 801,
+  "dark_warning_checks": 801,
+  "source_run_sha256": "c7849c2a0a59fa965fa934e2e7b66e2da36f8cffa3b8e6be9ccb3204b453ae8a",
+  "implementation_sha256": "98a4fee614828fab1f54a5c87640ec95f502b74f2b563ae26a1b91cac0472f26",
+  "interpretation": "The remaining oxygen segment can render black in its warning phase. Width is the contiguous white-or-black prefix before depleted brown pixels. Original frozen pilot results and labels were not changed; this is separate measurement validation without new policy outcomes."
+}

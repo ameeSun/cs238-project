@@ -1,0 +1,272 @@
+{
+  "selection": "Within each direction and nonzero sign, effect nearest the sign-cohort median; tie by source episode ID",
+  "interpretation": "Conditional descriptive illustrations, not representative prevalence or additional tests; frames verified by exact action replay",
+  "playback": "One frame per agent decision at 15 fps; terminated panels hold their final frame and are marked",
+  "paired_results_sha256": "729cd333c14f73f044cf0de1447ec5ad77b671644876680f5ba8e5775d7610c5",
+  "cases": [
+    {
+      "episode_id": "paired-seed0-165012",
+      "source": "seed0",
+      "receiver": "seed1",
+      "sign": "negative",
+      "delta": -440.0,
+      "oxygen_context": "normal",
+      "source_return": 3140.0,
+      "receiver_return": 2700.0,
+      "sign_cohort_episodes": 46,
+      "sign_cohort_median": -445.0,
+      "shard": "shards/paired-seed0-0010",
+      "environment_seed": 165012,
+      "video": "results/seaquest-switching-videos/seed0-to-seed1-negative-165012.mp4",
+      "video_sha256": "e6e0fb4442f507eef1c56836c1e2c9c2ad311a07c9529af1f0435e2beb4bb51c",
+      "still": "results/seaquest-switching-videos/seed0-to-seed1-negative-165012.png",
+      "verified_prefix_decisions": 1000,
+      "verified_continuation_decisions": {
+        "seed0": 1000,
+        "seed1": 1000
+      }
+    },
+    {
+      "episode_id": "paired-seed0-165094",
+      "source": "seed0",
+      "receiver": "seed1",
+      "sign": "positive",
+      "delta": 420.0,
+      "oxygen_context": "normal",
+      "source_return": 1140.0,
+      "receiver_return": 1560.0,
+      "sign_cohort_episodes": 49,
+      "sign_cohort_median": 420.0,
+      "shard": "shards/paired-seed0-0090",
+      "environment_seed": 165094,
+      "video": "results/seaquest-switching-videos/seed0-to-seed1-positive-165094.mp4",
+      "video_sha256": "2360f790f48f40a35078fd886357b226b2132355aa58f8e8d81941caf7fcb34d",
+      "still": "results/seaquest-switching-videos/seed0-to-seed1-positive-165094.png",
+      "verified_prefix_decisions": 1000,
+      "verified_continuation_decisions": {
+        "seed0": 824,
+        "seed1": 1000
+      }
+    },
+    {
+      "episode_id": "paired-seed0-165063",
+      "source": "seed0",
+      "receiver": "seed2",
+      "sign": "negative",
+      "delta": -240.0,
+      "oxygen_context": "normal",
+      "source_return": 1770.0,
+      "receiver_return": 1530.0,
+      "sign_cohort_episodes": 55,
+      "sign_cohort_median": -240.0,
+      "shard": "shards/paired-seed0-0060",
+      "environment_seed": 165063,
+      "video": "results/seaquest-switching-videos/seed0-to-seed2-negative-165063.mp4",
+      "video_sha256": "0bdfca714f9afd9b921d8f06fbb29b7a244a0b6a207fd25d6c45c7e45029a314",
+      "still": "results/seaquest-switching-videos/seed0-to-seed2-negative-165063.png",
+      "verified_prefix_decisions": 1000,
+      "verified_continuation_decisions": {
+        "seed0": 1000,
+        "seed2": 1000
+      }
+    },
+    {
+      "episode_id": "paired-seed0-165048",
+      "source": "seed0",
+      "receiver": "seed2",
+      "sign": "positive",
+      "delta": 450.0,
+      "oxygen_context": "normal",
+      "source_return": 1020.0,
+      "receiver_return": 1470.0,
+      "sign_cohort_episodes": 40,
+      "sign_cohort_median": 420.0,
+      "shard": "shards/paired-seed0-0040",
+      "environment_seed": 165048,
+      "video": "results/seaquest-switching-videos/seed0-to-seed2-positive-165048.mp4",
+      "video_sha256": "462a4fc54b56fd2d42f8f60b4c257b191c8b17639505fdb9cc50a1920428e18e",
+      "still": "results/seaquest-switching-videos/seed0-to-seed2-positive-165048.png",
+      "verified_prefix_decisions": 1000,
+      "verified_continuation_decisions": {
+        "seed0": 824,
+        "seed2": 1000
+      }
+    },
+    {
+      "episode_id": "paired-seed1-166045",
+      "source": "seed1",
+      "receiver": "seed0",
+      "sign": "negative",
+      "delta": -900.0,
+      "oxygen_context": "normal",
+      "source_return": 2520.0,
+      "receiver_return": 1620.0,
+      "sign_cohort_episodes": 93,
+      "sign_cohort_median": -900.0,
+      "shard": "shards/paired-seed1-0040",
+      "environment_seed": 166045,
+      "video": "results/seaquest-switching-videos/seed1-to-seed0-negative-166045.mp4",
+      "video_sha256": "4c471dd12bca08d15dcddbe1bd5736956ba96cfed1f3d26a343e7ce5043c0bac",
+      "still": "results/seaquest-switching-videos/seed1-to-seed0-negative-166045.png",
+      "verified_prefix_decisions": 1000,
+      "verified_continuation_decisions": {
+        "seed1": 1000,
+        "seed0": 956
+      }
+    },
+    {
+      "episode_id": "paired-seed1-166071",
+      "source": "seed1",
+      "receiver": "seed0",
+      "sign": "positive",
+      "delta": 480.0,
+      "oxygen_context": "low",
+      "source_return": 1180.0,
+      "receiver_return": 1660.0,
+      "sign_cohort_episodes": 7,
+      "sign_cohort_median": 480.0,
+      "shard": "shards/paired-seed1-0070",
+      "environment_seed": 166071,
+      "video": "results/seaquest-switching-videos/seed1-to-seed0-positive-166071.mp4",
+      "video_sha256": "b19d0fc15e8c0f8fae98727fce0b15429dea9b8d1ae6ab8717e68beac6a8451a",
+      "still": "results/seaquest-switching-videos/seed1-to-seed0-positive-166071.png",
+      "verified_prefix_decisions": 1000,
+      "verified_continuation_decisions": {
+        "seed1": 600,
+        "seed0": 1000
+      }
+    },
+    {
+      "episode_id": "paired-seed1-166009",
+      "source": "seed1",
+      "receiver": "seed2",
+      "sign": "negative",
+      "delta": -60.0,
+      "oxygen_context": "normal",
+      "source_return": 2400.0,
+      "receiver_return": 2340.0,
+      "sign_cohort_episodes": 24,
+      "sign_cohort_median": -60.0,
+      "shard": "shards/paired-seed1-0000",
+      "environment_seed": 166009,
+      "video": "results/seaquest-switching-videos/seed1-to-seed2-negative-166009.mp4",
+      "video_sha256": "fb034d849b0ac4e22862b3bbe1a4976becd2d2c11b53d5c5073080082cb8959a",
+      "still": "results/seaquest-switching-videos/seed1-to-seed2-negative-166009.png",
+      "verified_prefix_decisions": 1000,
+      "verified_continuation_decisions": {
+        "seed1": 1000,
+        "seed2": 1000
+      }
+    },
+    {
+      "episode_id": "paired-seed1-166011",
+      "source": "seed1",
+      "receiver": "seed2",
+      "sign": "positive",
+      "delta": 140.0,
+      "oxygen_context": "normal",
+      "source_return": 2380.0,
+      "receiver_return": 2520.0,
+      "sign_cohort_episodes": 69,
+      "sign_cohort_median": 140.0,
+      "shard": "shards/paired-seed1-0010",
+      "environment_seed": 166011,
+      "video": "results/seaquest-switching-videos/seed1-to-seed2-positive-166011.mp4",
+      "video_sha256": "7bd822af0d4548889eddb29839bf4d64b6d9f802273c2446be05ff4d5f35330c",
+      "still": "results/seaquest-switching-videos/seed1-to-seed2-positive-166011.png",
+      "verified_prefix_decisions": 1000,
+      "verified_continuation_decisions": {
+        "seed1": 1000,
+        "seed2": 1000
+      }
+    },
+    {
+      "episode_id": "paired-seed2-167032",
+      "source": "seed2",
+      "receiver": "seed0",
+      "sign": "negative",
+      "delta": -840.0,
+      "oxygen_context": "normal",
+      "source_return": 2620.0,
+      "receiver_return": 1780.0,
+      "sign_cohort_episodes": 98,
+      "sign_cohort_median": -840.0,
+      "shard": "shards/paired-seed2-0030",
+      "environment_seed": 167032,
+      "video": "results/seaquest-switching-videos/seed2-to-seed0-negative-167032.mp4",
+      "video_sha256": "5f314690f3a021766c62a31557cae49253a8575ec4f6bd4c16217fa508cb15f1",
+      "still": "results/seaquest-switching-videos/seed2-to-seed0-negative-167032.png",
+      "verified_prefix_decisions": 1000,
+      "verified_continuation_decisions": {
+        "seed2": 1000,
+        "seed0": 1000
+      }
+    },
+    {
+      "episode_id": "paired-seed2-167006",
+      "source": "seed2",
+      "receiver": "seed0",
+      "sign": "positive",
+      "delta": 220.0,
+      "oxygen_context": "normal",
+      "source_return": 2340.0,
+      "receiver_return": 2560.0,
+      "sign_cohort_episodes": 2,
+      "sign_cohort_median": 270.0,
+      "shard": "shards/paired-seed2-0000",
+      "environment_seed": 167006,
+      "video": "results/seaquest-switching-videos/seed2-to-seed0-positive-167006.mp4",
+      "video_sha256": "4eef38b3126c2d7ebdb165c7d8cd2cef89f9b3b0fabcd721fa5f35682c954c87",
+      "still": "results/seaquest-switching-videos/seed2-to-seed0-positive-167006.png",
+      "verified_prefix_decisions": 1000,
+      "verified_continuation_decisions": {
+        "seed2": 1000,
+        "seed0": 1000
+      }
+    },
+    {
+      "episode_id": "paired-seed2-167053",
+      "source": "seed2",
+      "receiver": "seed1",
+      "sign": "negative",
+      "delta": -180.0,
+      "oxygen_context": "normal",
+      "source_return": 2800.0,
+      "receiver_return": 2620.0,
+      "sign_cohort_episodes": 55,
+      "sign_cohort_median": -180.0,
+      "shard": "shards/paired-seed2-0050",
+      "environment_seed": 167053,
+      "video": "results/seaquest-switching-videos/seed2-to-seed1-negative-167053.mp4",
+      "video_sha256": "df6f3c50dd376b4a8b4a1478c07e0b5216d521b928cb13a976c700734d151e6d",
+      "still": "results/seaquest-switching-videos/seed2-to-seed1-negative-167053.png",
+      "verified_prefix_decisions": 1000,
+      "verified_continuation_decisions": {
+        "seed2": 1000,
+        "seed1": 1000
+      }
+    },
+    {
+      "episode_id": "paired-seed2-167099",
+      "source": "seed2",
+      "receiver": "seed1",
+      "sign": "positive",
+      "delta": 160.0,
+      "oxygen_context": "normal",
+      "source_return": 2420.0,
+      "receiver_return": 2580.0,
+      "sign_cohort_episodes": 41,
+      "sign_cohort_median": 160.0,
+      "shard": "shards/paired-seed2-0090",
+      "environment_seed": 167099,
+      "video": "results/seaquest-switching-videos/seed2-to-seed1-positive-167099.mp4",
+      "video_sha256": "d001f7b64173c227cbecfd9461f4b58a574ab1be3435754f1991125d28c758d1",
+      "still": "results/seaquest-switching-videos/seed2-to-seed1-positive-167099.png",
+      "verified_prefix_decisions": 1000,
+      "verified_continuation_decisions": {
+        "seed2": 1000,
+        "seed1": 1000
+      }
+    }
+  ]
+}

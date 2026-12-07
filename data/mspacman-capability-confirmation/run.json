@@ -1,0 +1,353 @@
+{
+  "assessment_gate_hashes": {
+    "episodes.jsonl": "c7e2d62a0f2e9b10d565edd4da35434b3f7052db9e382cf6891ef6d078d7947f",
+    "run.json": "9ee2a30edb2c5122837bfbd51ef39299cc40250bc525c2b5700b0546dc062bc3",
+    "statistics.json": "7621a7786251d493b6d020ad25ee61e9834a4a98982f6d43178c1070a4a08e9c",
+    "trace-audit.json": "c7803b312f25791f5f30b6817c4bd48032ba933e3db4dd9d9d889772cb2bd7cb"
+  },
+  "checkpoint_hashes": {
+    "seed0": "73c6b671ee54f9aec8eac114b78fd0baaee9fef383a4d5463f2fba3322e08474",
+    "seed1": "1a766fc8433c64b14d944f04e8c223eaff422bd3d19484f1402c61074b3bb128",
+    "seed2": "ab56bfcc18575514608274c26da211b7af1a602058b433733c03ad3710eec102"
+  },
+  "completed_episodes": 400,
+  "completed_tasks": 10,
+  "completed_utc": "2026-12-07T05:46:39Z",
+  "configuration": {
+    "agents": [
+      "seed0",
+      "seed1"
+    ],
+    "bootstrap_repetitions": 100000,
+    "bootstrap_seed": 20261209,
+    "candidate_agents": [
+      "seed0",
+      "seed1",
+      "seed2"
+    ],
+    "control_attempts_per_agent": 3,
+    "control_horizon": 301,
+    "control_seed_start": 239300,
+    "episode_seed_start": 243000,
+    "episodes_per_agent": 100,
+    "epsilon": 0.001,
+    "event_window": 10,
+    "game": "MsPacman",
+    "intervals": [
+      1,
+      100
+    ],
+    "manifest": "configs/mspacman-checkpoints.json",
+    "max_bytes_per_shard": 2147483648,
+    "max_frames": 108000,
+    "max_seconds": 3600,
+    "observation_stride": 37,
+    "shard_seed_blocks": 10,
+    "stage": "switching",
+    "study_stage": "confirmation",
+    "workers": 2
+  },
+  "dependencies": {
+    "all_installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "atari-policy-switching": "0.1.0",
+      "autocommand": "2.2.2",
+      "backports.tarfile": "1.2.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "click": "8.1.8",
+      "cloudpickle": "3.1.2",
+      "contourpy": "1.1.1",
+      "cycler": "0.12.1",
+      "fonttools": "4.60.2",
+      "gym": "0.23.1",
+      "gym-notices": "0.1.0",
+      "idna": "3.20",
+      "imageio": "2.34.2",
+      "imageio-ffmpeg": "0.6.0",
+      "importlib_metadata": "8.0.0",
+      "importlib_resources": "6.5.2",
+      "inflect": "7.3.1",
+      "jaraco.collections": "5.1.0",
+      "jaraco.context": "5.3.0",
+      "jaraco.functools": "4.0.1",
+      "jaraco.text": "3.12.1",
+      "kiwisolver": "1.4.7",
+      "librt": "0.16.0",
+      "matplotlib": "3.7.5",
+      "more-itertools": "10.3.0",
+      "mypy": "1.19.1",
+      "mypy_extensions": "1.1.0",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "packaging": "24.2",
+      "pathspec": "1.1.1",
+      "pillow": "11.3.0",
+      "pip": "25.2",
+      "platformdirs": "4.2.2",
+      "psutil": "7.2.2",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "3.0.0",
+      "requests": "2.32.5",
+      "setuptools": "79.0.1",
+      "six": "1.17.0",
+      "tomli": "2.0.1",
+      "torch": "1.11.0+cpu",
+      "tqdm": "4.70.1",
+      "typeguard": "4.3.0",
+      "typing_extensions": "4.12.2",
+      "tzdata": "2026.6",
+      "urllib3": "2.6.3",
+      "wheel": "0.45.1",
+      "zipp": "3.19.2"
+    },
+    "compatible": true,
+    "expected": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0"
+    },
+    "installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0+cpu"
+    },
+    "matches": {
+      "AutoROM": true,
+      "ale-py": true,
+      "gym": true,
+      "numpy": true,
+      "opencv-python": true,
+      "torch": true
+    },
+    "matches_original_versions": true,
+    "note": "Version equality alone does not verify ALE build, inference, or snapshot fidelity.",
+    "python": "3.9.25 (main, Oct 31 2025, 23:17:52) \n[GCC 12.2.0]",
+    "runtime_import_errors": {}
+  },
+  "elapsed_seconds": 547.5868913650047,
+  "environment": {
+    "action_mapping": {
+      "0": 0,
+      "1": 2,
+      "2": 3,
+      "3": 4,
+      "4": 5,
+      "5": 6,
+      "6": 7,
+      "7": 8,
+      "8": 9
+    },
+    "action_repeat": 4,
+    "device": "cpu",
+    "game": "MsPacman",
+    "history_length": 4,
+    "max_frames": 108000,
+    "reward_clipping": false,
+    "rom_name": "ms_pacman.bin",
+    "rom_sha256": "dde0b43c5dee7ce1a35ac8e2f625b32a16118512d9be4064115053b972280b14",
+    "sticky_action_probability": 0.25,
+    "upstream_revision": "263f877a3a77b37481af657415e53fa694035726"
+  },
+  "equivalence_margin": 400,
+  "output_sha256": {
+    "controls/records.jsonl": "044b4749310d1ac87dbeb48de61d9af3e58878a26fe21f98a484f98cfc4272d8",
+    "controls/validation.json": "7a18e2f48a53e9e38cb459016ab5c22fe431cd01e01b3dd75f118cae202bc99b",
+    "episodes.jsonl": "c2d93aa0057925a252c5fb860ad36896b682b5fd42e182a66f483533f9d15b11",
+    "shards/blocks-0000/episodes.jsonl": "a26bac5472faa7f54be23659acd514f8e79c445b2a225b4c73611255919d1940",
+    "shards/blocks-0000/records.jsonl": "ef5e5d5964f118bcf7b4def1c4c75bd611ac3d0f4363161b9856173ba865c30f",
+    "shards/blocks-0000/run.json": "34eec698e0c6c3b030dbc57180bb84679875f39523b09e8f627c4f8697b4f5b5",
+    "shards/blocks-0010/episodes.jsonl": "d33fff3b94eecbfdb887c46d8cb507d72abf960d520e761c24317c4cc2aea6a9",
+    "shards/blocks-0010/records.jsonl": "5f09c9005e2dc0fbf277165c94577ec00f27847f244ae965142e806255fd42f2",
+    "shards/blocks-0010/run.json": "8e686f26d2462656c20517787b1472f4033597a29c7ee1a83ac0acfa06c7f3a6",
+    "shards/blocks-0020/episodes.jsonl": "a83308b13a5bf05fb77090711585d13366c512ac2e581fe9f22e49fccdcc2143",
+    "shards/blocks-0020/records.jsonl": "b09cf807767a36c63313e5c84a517832619039786ad05cc5a18586a01987b75d",
+    "shards/blocks-0020/run.json": "4d81ed5cba706298649c3d1067b9b6ca65815b1b399b1e57a706b96e6fc78b3a",
+    "shards/blocks-0030/episodes.jsonl": "555bf291c2454c4d92166e63a81ceb2b4d76dee21f614fabfa7425aa8d0f824c",
+    "shards/blocks-0030/records.jsonl": "b8f24d6bef0eec6c0b376743608f89d852cf7e88f56fe6c78e1bf52331ecfd27",
+    "shards/blocks-0030/run.json": "121b014d8aa29cb0b3907b387909447b88c790bd1fe962f7fb2b8c72f0a874e7",
+    "shards/blocks-0040/episodes.jsonl": "a4265cacb855d0d7b7fa8a9aace2958daccc6ba2346f66961edd1269f25419a3",
+    "shards/blocks-0040/records.jsonl": "a5db49ab8f10204a4c79502ec7e0fb929b563cd0752f52e138358ab368b24122",
+    "shards/blocks-0040/run.json": "d782e5cbb0adb91f2f75e03440fa09db778b6283c43e44edfdb2d93b4861906f",
+    "shards/blocks-0050/episodes.jsonl": "a99f9ce72108d569f9f02b11f4a3759af2d248aef4145e3aef1c67a1b0cf1ce0",
+    "shards/blocks-0050/records.jsonl": "860c9eaae5b50aaa7c2757c57c03ee079ba36e40481a1576779f6eab06c0afcc",
+    "shards/blocks-0050/run.json": "7554db3df23013ae9258cebe90a100e01d6250a69c18a46e5b318011cf7de29c",
+    "shards/blocks-0060/episodes.jsonl": "5fa21d7ff2af826afbf0627f20bc841559bdd6cdac303d8f78a25116bfc0fcc9",
+    "shards/blocks-0060/records.jsonl": "e1204713db471d2c19ea843346c8027f0ea038dfae7ec4d6c7d73d0ba2650fb8",
+    "shards/blocks-0060/run.json": "764e65492438e2a285a9929b28d45a79a82da72379280adbab3926f6d6fe2896",
+    "shards/blocks-0070/episodes.jsonl": "2ce46ee270a279fe8c0146e9d1b106efc6ba89cfbe6166bcfed98c9cb4e77706",
+    "shards/blocks-0070/records.jsonl": "05026608aa7cee2872bdfa6ec1c92cb86972e1fa6515c97d88fdba963a80d9fe",
+    "shards/blocks-0070/run.json": "178b045f531cfad4624969205c0811d54ce49007228e24893adf67a495f5ca1d",
+    "shards/blocks-0080/episodes.jsonl": "a91af768e3fc2eb6fd174b628f47d5cd7c54a1909b9d7102058bde33c4548858",
+    "shards/blocks-0080/records.jsonl": "96177a0a7fa7760d4d79f8108b896ad66f7d6f5116abdde6c3f367a1bff38f7d",
+    "shards/blocks-0080/run.json": "c2a74522d0351fd02f105ee9aa776745fe312d2b2afd689a9237d2ceb0442c0d",
+    "shards/blocks-0090/episodes.jsonl": "25a2a8eb11a557d6e0a6a39ceb4d2d24f90c423d94adff577cfc6730a3a5ed8b",
+    "shards/blocks-0090/records.jsonl": "aa82de3835c03669fa1f7546153c5eafc45db678033e674f3fc940a5186b053c",
+    "shards/blocks-0090/run.json": "503079394fc00212ba9c42e428819fb747acb827c7df7780beb7445127dbbe1b"
+  },
+  "phase": "complete",
+  "plan_sha256": "793b368650147083040ba13223fe0c1f4ff71f1d5c6b562bd4c935d6abf322c0",
+  "project": {
+    "diff_sha256": "671706889224bf1d4f3e6dcf5cb806b29296e301819556fddc7f561f8cd2e5e6",
+    "dirty": true,
+    "revision": "e172ea8b5d3dfa43f658287f1c2d7c9839873f6d"
+  },
+  "started_utc": "2026-12-07T05:37:31Z",
+  "status": "complete",
+  "validation": {
+    "agents": [
+      {
+        "agent": "seed0",
+        "copies": [
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": true
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": true
+          }
+        ],
+        "decisions": 301,
+        "eligible": true,
+        "passed": true,
+        "replay": {
+          "compared_decisions": 237,
+          "environment_seed": 239300,
+          "exploration_seed": 1239300,
+          "passed": true
+        },
+        "seed": 239300,
+        "trace_sha256": "20fe5c98d362db6072b11fc96a0368891907fc3fa23e9d595912ea8a036bd907"
+      },
+      {
+        "agent": "seed1",
+        "copies": [
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": true
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": true
+          }
+        ],
+        "decisions": 301,
+        "eligible": true,
+        "passed": true,
+        "replay": {
+          "compared_decisions": 237,
+          "environment_seed": 239310,
+          "exploration_seed": 1239310,
+          "passed": true
+        },
+        "seed": 239310,
+        "trace_sha256": "a24a23c2bbdc349b2a5a2030dd99b82ca62ad08e0bcd824ceb546660c278d9f2"
+      },
+      {
+        "agent": "seed2",
+        "copies": [
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": true
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": true
+          }
+        ],
+        "decisions": 301,
+        "eligible": true,
+        "passed": true,
+        "replay": {
+          "compared_decisions": 237,
+          "environment_seed": 239320,
+          "exploration_seed": 1239320,
+          "passed": true
+        },
+        "seed": 239320,
+        "trace_sha256": "062f864d29fb8ab1d370f7bcde4d4dd0315d193b6a21cb13cffd4d20b0d81cc4"
+      }
+    ],
+    "environment": {
+      "action_mapping": {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 6,
+        "6": 7,
+        "7": 8,
+        "8": 9
+      },
+      "action_repeat": 4,
+      "device": "cpu",
+      "game": "MsPacman",
+      "history_length": 4,
+      "max_frames": 108000,
+      "reward_clipping": false,
+      "rom_name": "ms_pacman.bin",
+      "rom_sha256": "dde0b43c5dee7ce1a35ac8e2f625b32a16118512d9be4064115053b972280b14",
+      "sticky_action_probability": 0.25,
+      "upstream_revision": "263f877a3a77b37481af657415e53fa694035726"
+    },
+    "passed": true,
+    "records_sha256": "044b4749310d1ac87dbeb48de61d9af3e58878a26fe21f98a484f98cfc4272d8"
+  }
+}

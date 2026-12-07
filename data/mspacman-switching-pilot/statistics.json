@@ -1,0 +1,379 @@
+{
+  "conditions": {
+    "periodic-seed0-seed1-K1": {
+      "ci_high": 2117.0,
+      "ci_low": 1709.5,
+      "constant": false,
+      "episodes": 20,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 20,
+      "mean": 1886.5,
+      "mean_decisions": 1022.1,
+      "reward_per_1000_decisions": 1845.7098131298308,
+      "starts": {
+        "seed0": 10,
+        "seed1": 10,
+        "seed2": 0
+      }
+    },
+    "periodic-seed0-seed1-K100": {
+      "ci_high": 2158.5,
+      "ci_low": 1679.5,
+      "constant": false,
+      "episodes": 20,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 20,
+      "mean": 1913.0,
+      "mean_decisions": 926.1,
+      "reward_per_1000_decisions": 2065.651657488392,
+      "starts": {
+        "seed0": 10,
+        "seed1": 10,
+        "seed2": 0
+      }
+    },
+    "periodic-seed0-seed2-K1": {
+      "ci_high": 2343.0,
+      "ci_low": 1904.0,
+      "constant": false,
+      "episodes": 20,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 20,
+      "mean": 2111.0,
+      "mean_decisions": 964.5,
+      "reward_per_1000_decisions": 2188.698807672369,
+      "starts": {
+        "seed0": 10,
+        "seed1": 0,
+        "seed2": 10
+      }
+    },
+    "periodic-seed0-seed2-K100": {
+      "ci_high": 2081.5,
+      "ci_low": 1639.5,
+      "constant": false,
+      "episodes": 20,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 20,
+      "mean": 1853.0,
+      "mean_decisions": 907.2,
+      "reward_per_1000_decisions": 2042.5485008818341,
+      "starts": {
+        "seed0": 10,
+        "seed1": 0,
+        "seed2": 10
+      }
+    },
+    "periodic-seed1-seed2-K1": {
+      "ci_high": 2119.0,
+      "ci_low": 1818.5,
+      "constant": false,
+      "episodes": 20,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 20,
+      "mean": 1962.0,
+      "mean_decisions": 999.5,
+      "reward_per_1000_decisions": 1962.9814907453726,
+      "starts": {
+        "seed0": 0,
+        "seed1": 10,
+        "seed2": 10
+      }
+    },
+    "periodic-seed1-seed2-K100": {
+      "ci_high": 2119.5,
+      "ci_low": 1869.0,
+      "constant": false,
+      "episodes": 20,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 20,
+      "mean": 1993.0,
+      "mean_decisions": 1001.6,
+      "reward_per_1000_decisions": 1989.8162939297124,
+      "starts": {
+        "seed0": 0,
+        "seed1": 10,
+        "seed2": 10
+      }
+    },
+    "solo-seed0": {
+      "ci_high": 4637.0,
+      "ci_low": 3665.5,
+      "constant": false,
+      "episodes": 20,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 0,
+      "mean": 4156.0,
+      "mean_decisions": 1536.3,
+      "reward_per_1000_decisions": 2705.2008071340233,
+      "starts": {
+        "seed0": 20,
+        "seed1": 0,
+        "seed2": 0
+      }
+    },
+    "solo-seed1": {
+      "ci_high": 4592.5,
+      "ci_low": 3808.0,
+      "constant": false,
+      "episodes": 20,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 0,
+      "mean": 4208.5,
+      "mean_decisions": 1526.7,
+      "reward_per_1000_decisions": 2756.59920089081,
+      "starts": {
+        "seed0": 0,
+        "seed1": 20,
+        "seed2": 0
+      }
+    },
+    "solo-seed2": {
+      "ci_high": 3753.0,
+      "ci_low": 2697.0,
+      "constant": false,
+      "episodes": 20,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 0,
+      "mean": 3208.0,
+      "mean_decisions": 1277.4,
+      "reward_per_1000_decisions": 2511.3511820886174,
+      "starts": {
+        "seed0": 0,
+        "seed1": 0,
+        "seed2": 20
+      }
+    }
+  },
+  "direct_comparisons": [
+    {
+      "k1_minus_k100": {
+        "ci_high": 343.0,
+        "ci_low": -402.5,
+        "constant": false,
+        "episodes": 20,
+        "mean": -26.5
+      },
+      "pair": [
+        "seed0",
+        "seed1"
+      ]
+    },
+    {
+      "k1_minus_k100": {
+        "ci_high": 683.3375000000015,
+        "ci_low": -177.0,
+        "constant": false,
+        "episodes": 20,
+        "mean": 258.0
+      },
+      "pair": [
+        "seed0",
+        "seed2"
+      ]
+    },
+    {
+      "k1_minus_k100": {
+        "ci_high": 217.5,
+        "ci_low": -276.0,
+        "constant": false,
+        "episodes": 20,
+        "mean": -31.0
+      },
+      "pair": [
+        "seed1",
+        "seed2"
+      ]
+    }
+  ],
+  "episodes": 180,
+  "interpretation": "Prospective focused pilot; direct family across selected pairs; solo contrasts and diagnostics pointwise/descriptive; no skill-equivalence claim",
+  "ready_agents": [
+    "seed0",
+    "seed1",
+    "seed2"
+  ],
+  "secondary_solo_comparisons": [
+    {
+      "baseline": "seed0",
+      "interval": 1,
+      "pair": [
+        "seed0",
+        "seed1"
+      ],
+      "pointwise": {
+        "ci_high": -1723.487500000003,
+        "ci_low": -2819.5,
+        "constant": false,
+        "episodes": 20,
+        "mean": -2269.5
+      }
+    },
+    {
+      "baseline": "seed1",
+      "interval": 1,
+      "pair": [
+        "seed0",
+        "seed1"
+      ],
+      "pointwise": {
+        "ci_high": -1952.5,
+        "ci_low": -2695.5,
+        "constant": false,
+        "episodes": 20,
+        "mean": -2322.0
+      }
+    },
+    {
+      "baseline": "seed0",
+      "interval": 100,
+      "pair": [
+        "seed0",
+        "seed1"
+      ],
+      "pointwise": {
+        "ci_high": -1628.5,
+        "ci_low": -2809.0125,
+        "constant": false,
+        "episodes": 20,
+        "mean": -2243.0
+      }
+    },
+    {
+      "baseline": "seed1",
+      "interval": 100,
+      "pair": [
+        "seed0",
+        "seed1"
+      ],
+      "pointwise": {
+        "ci_high": -1807.5,
+        "ci_low": -2723.5,
+        "constant": false,
+        "episodes": 20,
+        "mean": -2295.5
+      }
+    },
+    {
+      "baseline": "seed0",
+      "interval": 1,
+      "pair": [
+        "seed0",
+        "seed2"
+      ],
+      "pointwise": {
+        "ci_high": -1527.0,
+        "ci_low": -2567.0,
+        "constant": false,
+        "episodes": 20,
+        "mean": -2045.0
+      }
+    },
+    {
+      "baseline": "seed2",
+      "interval": 1,
+      "pair": [
+        "seed0",
+        "seed2"
+      ],
+      "pointwise": {
+        "ci_high": -494.0,
+        "ci_low": -1706.0,
+        "constant": false,
+        "episodes": 20,
+        "mean": -1097.0
+      }
+    },
+    {
+      "baseline": "seed0",
+      "interval": 100,
+      "pair": [
+        "seed0",
+        "seed2"
+      ],
+      "pointwise": {
+        "ci_high": -1782.0,
+        "ci_low": -2853.0,
+        "constant": false,
+        "episodes": 20,
+        "mean": -2303.0
+      }
+    },
+    {
+      "baseline": "seed2",
+      "interval": 100,
+      "pair": [
+        "seed0",
+        "seed2"
+      ],
+      "pointwise": {
+        "ci_high": -843.0,
+        "ci_low": -1904.0,
+        "constant": false,
+        "episodes": 20,
+        "mean": -1355.0
+      }
+    },
+    {
+      "baseline": "seed1",
+      "interval": 1,
+      "pair": [
+        "seed1",
+        "seed2"
+      ],
+      "pointwise": {
+        "ci_high": -1841.0,
+        "ci_low": -2632.0,
+        "constant": false,
+        "episodes": 20,
+        "mean": -2246.5
+      }
+    },
+    {
+      "baseline": "seed2",
+      "interval": 1,
+      "pair": [
+        "seed1",
+        "seed2"
+      ],
+      "pointwise": {
+        "ci_high": -782.0,
+        "ci_low": -1742.5,
+        "constant": false,
+        "episodes": 20,
+        "mean": -1246.0
+      }
+    },
+    {
+      "baseline": "seed1",
+      "interval": 100,
+      "pair": [
+        "seed1",
+        "seed2"
+      ],
+      "pointwise": {
+        "ci_high": -1772.5,
+        "ci_low": -2663.5,
+        "constant": false,
+        "episodes": 20,
+        "mean": -2215.5
+      }
+    },
+    {
+      "baseline": "seed2",
+      "interval": 100,
+      "pair": [
+        "seed1",
+        "seed2"
+      ],
+      "pointwise": {
+        "ci_high": -706.5,
+        "ci_low": -1754.5124999999998,
+        "constant": false,
+        "episodes": 20,
+        "mean": -1215.0
+      }
+    }
+  ],
+  "stage": "switching"
+}

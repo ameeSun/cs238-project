@@ -1,0 +1,29 @@
+{
+  "selection": "One final checkpoint per independent training run; only range-requested member payloads retrieved",
+  "records": [
+    {
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/MsPacman/0.tar",
+      "member": "DQN_modern/MsPacman/0/model_50000000.gz",
+      "sha256": "73c6b671ee54f9aec8eac114b78fd0baaee9fef383a4d5463f2fba3322e08474",
+      "path": "checkpoints/MsPacman/0/model_50000000.gz",
+      "bytes_transferred": 6381747,
+      "archive_etag": "\"54bfb3eb9aca5cd0ce775da44ad5abb2\""
+    },
+    {
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/MsPacman/1.tar",
+      "member": "DQN_modern/MsPacman/1/model_50000000.gz",
+      "sha256": "1a766fc8433c64b14d944f04e8c223eaff422bd3d19484f1402c61074b3bb128",
+      "path": "checkpoints/MsPacman/1/model_50000000.gz",
+      "bytes_transferred": 6382703,
+      "archive_etag": "\"7d469a8c2244b7da18b950a58f2287c8\""
+    },
+    {
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/MsPacman/2.tar",
+      "member": "DQN_modern/MsPacman/2/model_50000000.gz",
+      "sha256": "ab56bfcc18575514608274c26da211b7af1a602058b433733c03ad3710eec102",
+      "path": "checkpoints/MsPacman/2/model_50000000.gz",
+      "bytes_transferred": 6383295,
+      "archive_etag": "\"d86a980a120f536c361187cc435105c2\""
+    }
+  ]
+}

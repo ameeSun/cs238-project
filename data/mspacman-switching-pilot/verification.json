@@ -1,0 +1,64 @@
+{
+  "checks_run_before_collection": true,
+  "frozen_inputs_unchanged": true,
+  "frozen_plans": {
+    "configs/breakout-recovery-final-plan.json": {
+      "files_checked": 41,
+      "sha256": "533c2a4ab9ca925bea2b19588b155a5c3987e54597f64b2e1f3b96bfe3378b60",
+      "unchanged": true
+    },
+    "configs/breakout-recovery-panel-final-plan.json": {
+      "files_checked": 44,
+      "sha256": "19533dbfab0d1f548ca2392333b9ded32c74be76033e6cbd24bb9fa7427f8f7f",
+      "unchanged": true
+    },
+    "configs/mspacman-calibration-plan.json": {
+      "files_checked": 47,
+      "sha256": "057cad55cf375c5d67bb6bbcc99a5dc6bf1c9d976804ab624b1b49a1b07f0439",
+      "unchanged": true
+    },
+    "configs/mspacman-switching-pilot-plan.json": {
+      "files_checked": 49,
+      "sha256": "3008e0c39d981fcb3989f7357036fd243fb3235d4e97b66995afe1416379f98b",
+      "unchanged": true
+    },
+    "configs/seaquest-pilot-plan.json": {
+      "files_checked": 44,
+      "sha256": "68b4dabb7c6a7c67ea4d59a9af1f19a3a6cdf08b42a692fcdb8be702625797a6",
+      "unchanged": true
+    },
+    "configs/seaquest-switching-final-plan.json": {
+      "files_checked": 49,
+      "sha256": "c726ec8c3e90cad3b4fa6766cd0bdf21c6b84bd81a8329b2214ab8abe1952e06",
+      "unchanged": true
+    }
+  },
+  "limits": "Numerical reproduction uses compact outcomes; emulator evidence requires the local raw traces. No skill-equivalence or mechanistic claim.",
+  "linux_unit_tests": 120,
+  "mypy_source_files": 42,
+  "new_unit_tests": 7,
+  "passed": true,
+  "raw_audit": {
+    "checks": "Artifact hashes, clocks, actual controller assignments, requested actions, shared input hashes, rewards, termination, copy digests and post-handoff windows",
+    "decisions": 203228,
+    "episodes": 180,
+    "identical_copy_comparisons": 12,
+    "passed": true,
+    "shared_observations": 5583,
+    "snapshot_replays": 3
+  },
+  "scripts_sha256": {
+    "scripts/audit-mspacman-pilot.py": "e1d80cb6d03a02b8c883dd165c1c98bb535ebcbb6de1d45d6a0288da7781f0d8",
+    "scripts/report-mspacman-pilot.py": "7a772a4499e317c3fa58893f63e6635eb0b4d3615fb8b2e1cf6a2b97ac0b5e4f"
+  },
+  "statistics_byte_reproduced": true,
+  "statistics_sha256": "a0088288c41e8f53842cde3f83a7e89006a472ff3c1b7f70a8a56410969eb522",
+  "verification_files_sha256": {
+    "bundle.json": "4dd655b124032a7242d9086056889dbdfeac0f6a49cc4b13d79de84232f0a65e",
+    "diagnostic-episodes.jsonl": "2ae313ae6383b14ee1eb1c5f2084fd1a3fdb82a7a4f2307ac643f904d5508387",
+    "episodes.jsonl": "6aa6e83815c3ba48863d1ddac0f290f162dd7b278e2d5363fdbf089679380676",
+    "run.json": "202c9338211462edc347e298e3807e451b1d6ab7045b38e600e18247065f90f1",
+    "statistics.json": "a0088288c41e8f53842cde3f83a7e89006a472ff3c1b7f70a8a56410969eb522",
+    "trace-audit.json": "47d7e59a2d5f1c8186e57f018aa61b209452f3bfd753f9cd6568e20809a26d58"
+  }
+}

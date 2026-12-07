@@ -1,0 +1,329 @@
+{
+  "checkpoint_hashes": {
+    "seed0": "73c6b671ee54f9aec8eac114b78fd0baaee9fef383a4d5463f2fba3322e08474",
+    "seed1": "1a766fc8433c64b14d944f04e8c223eaff422bd3d19484f1402c61074b3bb128",
+    "seed2": "ab56bfcc18575514608274c26da211b7af1a602058b433733c03ad3710eec102"
+  },
+  "completed_episodes": 180,
+  "completed_tasks": 4,
+  "completed_utc": "2026-12-07T04:58:54Z",
+  "configuration": {
+    "agents": [
+      "seed0",
+      "seed1",
+      "seed2"
+    ],
+    "bootstrap_repetitions": 100000,
+    "bootstrap_seed": 20261207,
+    "calibration_statistics": "data/mspacman-calibration/statistics.json",
+    "candidate_agents": [
+      "seed0",
+      "seed1",
+      "seed2"
+    ],
+    "control_attempts_per_agent": 3,
+    "control_horizon": 301,
+    "control_seed_start": 239100,
+    "episode_seed_start": 241000,
+    "episodes_per_agent": 20,
+    "epsilon": 0.001,
+    "event_window": 10,
+    "game": "MsPacman",
+    "intervals": [
+      1,
+      100
+    ],
+    "manifest": "configs/mspacman-checkpoints.json",
+    "max_bytes_per_shard": 2147483648,
+    "max_frames": 108000,
+    "max_seconds": 7200,
+    "observation_stride": 37,
+    "shard_seed_blocks": 5,
+    "stage": "switching",
+    "workers": 2
+  },
+  "dependencies": {
+    "all_installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "atari-policy-switching": "0.1.0",
+      "autocommand": "2.2.2",
+      "backports.tarfile": "1.2.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "click": "8.1.8",
+      "cloudpickle": "3.1.2",
+      "contourpy": "1.1.1",
+      "cycler": "0.12.1",
+      "fonttools": "4.60.2",
+      "gym": "0.23.1",
+      "gym-notices": "0.1.0",
+      "idna": "3.20",
+      "imageio": "2.34.2",
+      "imageio-ffmpeg": "0.6.0",
+      "importlib_metadata": "8.0.0",
+      "importlib_resources": "6.5.2",
+      "inflect": "7.3.1",
+      "jaraco.collections": "5.1.0",
+      "jaraco.context": "5.3.0",
+      "jaraco.functools": "4.0.1",
+      "jaraco.text": "3.12.1",
+      "kiwisolver": "1.4.7",
+      "librt": "0.16.0",
+      "matplotlib": "3.7.5",
+      "more-itertools": "10.3.0",
+      "mypy": "1.19.1",
+      "mypy_extensions": "1.1.0",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "packaging": "24.2",
+      "pathspec": "1.1.1",
+      "pillow": "11.3.0",
+      "pip": "25.2",
+      "platformdirs": "4.2.2",
+      "psutil": "7.2.2",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "3.0.0",
+      "requests": "2.32.5",
+      "setuptools": "79.0.1",
+      "six": "1.17.0",
+      "tomli": "2.0.1",
+      "torch": "1.11.0+cpu",
+      "tqdm": "4.70.1",
+      "typeguard": "4.3.0",
+      "typing_extensions": "4.12.2",
+      "tzdata": "2026.6",
+      "urllib3": "2.6.3",
+      "wheel": "0.45.1",
+      "zipp": "3.19.2"
+    },
+    "compatible": true,
+    "expected": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0"
+    },
+    "installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0+cpu"
+    },
+    "matches": {
+      "AutoROM": true,
+      "ale-py": true,
+      "gym": true,
+      "numpy": true,
+      "opencv-python": true,
+      "torch": true
+    },
+    "matches_original_versions": true,
+    "note": "Version equality alone does not verify ALE build, inference, or snapshot fidelity.",
+    "python": "3.9.25 (main, Oct 31 2025, 23:17:52) \n[GCC 12.2.0]",
+    "runtime_import_errors": {}
+  },
+  "elapsed_seconds": 228.80726347399468,
+  "environment": {
+    "action_mapping": {
+      "0": 0,
+      "1": 2,
+      "2": 3,
+      "3": 4,
+      "4": 5,
+      "5": 6,
+      "6": 7,
+      "7": 8,
+      "8": 9
+    },
+    "action_repeat": 4,
+    "device": "cpu",
+    "game": "MsPacman",
+    "history_length": 4,
+    "max_frames": 108000,
+    "reward_clipping": false,
+    "rom_name": "ms_pacman.bin",
+    "rom_sha256": "dde0b43c5dee7ce1a35ac8e2f625b32a16118512d9be4064115053b972280b14",
+    "sticky_action_probability": 0.25,
+    "upstream_revision": "263f877a3a77b37481af657415e53fa694035726"
+  },
+  "output_sha256": {
+    "controls/records.jsonl": "6f9dcc26dcb96c097b76d060c8a8821a17a8cc7b6c7bfcd1ba67f71695e85144",
+    "controls/validation.json": "d272a1a4692b20672b64cc2c07c95a7501753440d1a81436d7332d7642770ed1",
+    "episodes.jsonl": "6aa6e83815c3ba48863d1ddac0f290f162dd7b278e2d5363fdbf089679380676",
+    "shards/blocks-0000/episodes.jsonl": "586d07666655158f67581570d9f1037827fc300be40464aed99e0600c1508ac0",
+    "shards/blocks-0000/records.jsonl": "dab70b1804cc3f748d29027d3ff923464c5575158f4009d6180eded7495c7e13",
+    "shards/blocks-0000/run.json": "45776d9d4712df871a0df2ee024fbcad0ede59fe78cbd90b3f2776ed0f4d2854",
+    "shards/blocks-0005/episodes.jsonl": "446e8cbb8d1b47e2268acb88c1baa8ee1bc987423f6b045c2ae40663663df5b9",
+    "shards/blocks-0005/records.jsonl": "c965e5c6899b3e7e0a99b117b9139b7c032a9e7bfcc1ba898bca7dda02634f3c",
+    "shards/blocks-0005/run.json": "5d7de3e9e6600a0e6d89e9a876581716adb9610a9a89352311c505e120c4f880",
+    "shards/blocks-0010/episodes.jsonl": "2ca9451f1656fdc8ff767497f9cd668478189b952b0859d26a1e6f114402ef8f",
+    "shards/blocks-0010/records.jsonl": "a9bc0e5b77446b762044c4f171e056aec122377c78b0437edec3176343e2512b",
+    "shards/blocks-0010/run.json": "329330d4e92f29b511fccbedef7799200d526ac05272f7a3dfee7f4e81d1da30",
+    "shards/blocks-0015/episodes.jsonl": "4c7ee7f835b07b41f9777fd36d4eb74257394eac8bd653b8c17f30552cc1e28b",
+    "shards/blocks-0015/records.jsonl": "0acbc92612301b3d08e39b4614c6a7aff59d11e1152c52de108ccaf8aeac069a",
+    "shards/blocks-0015/run.json": "59cfda51edcc754e0a232ec2f08db4ea460eeea3415ef226adc957816611f02f"
+  },
+  "phase": "complete",
+  "plan_sha256": "3008e0c39d981fcb3989f7357036fd243fb3235d4e97b66995afe1416379f98b",
+  "project": {
+    "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dirty": true,
+    "revision": "e172ea8b5d3dfa43f658287f1c2d7c9839873f6d"
+  },
+  "started_utc": "2026-12-07T04:45:45Z",
+  "status": "complete",
+  "validation": {
+    "agents": [
+      {
+        "agent": "seed0",
+        "copies": [
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": true
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": true
+          }
+        ],
+        "decisions": 301,
+        "eligible": true,
+        "passed": true,
+        "replay": {
+          "compared_decisions": 237,
+          "environment_seed": 239100,
+          "exploration_seed": 1239100,
+          "passed": true
+        },
+        "seed": 239100,
+        "trace_sha256": "a7f08f1ea466505bd41bdd61d8b6f133aa55f6667e2c012d31a642f424ecb91a"
+      },
+      {
+        "agent": "seed1",
+        "copies": [
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": true
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": true
+          }
+        ],
+        "decisions": 301,
+        "eligible": true,
+        "passed": true,
+        "replay": {
+          "compared_decisions": 237,
+          "environment_seed": 239110,
+          "exploration_seed": 1239110,
+          "passed": true
+        },
+        "seed": 239110,
+        "trace_sha256": "e5df304d3a58bb17288cff9a9cf4e1887e7e9921a41b0df09f360bddd569c6cd"
+      },
+      {
+        "agent": "seed2",
+        "copies": [
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": true
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": true
+          }
+        ],
+        "decisions": 301,
+        "eligible": true,
+        "passed": true,
+        "replay": {
+          "compared_decisions": 237,
+          "environment_seed": 239120,
+          "exploration_seed": 1239120,
+          "passed": true
+        },
+        "seed": 239120,
+        "trace_sha256": "a5d1bbf0249e7bf99504c53492402ce361cd51a30710f6a20333bc6060c7aa46"
+      }
+    ],
+    "environment": {
+      "action_mapping": {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 6,
+        "6": 7,
+        "7": 8,
+        "8": 9
+      },
+      "action_repeat": 4,
+      "device": "cpu",
+      "game": "MsPacman",
+      "history_length": 4,
+      "max_frames": 108000,
+      "reward_clipping": false,
+      "rom_name": "ms_pacman.bin",
+      "rom_sha256": "dde0b43c5dee7ce1a35ac8e2f625b32a16118512d9be4064115053b972280b14",
+      "sticky_action_probability": 0.25,
+      "upstream_revision": "263f877a3a77b37481af657415e53fa694035726"
+    },
+    "passed": true,
+    "records_sha256": "6f9dcc26dcb96c097b76d060c8a8821a17a8cc7b6c7bfcd1ba67f71695e85144"
+  }
+}

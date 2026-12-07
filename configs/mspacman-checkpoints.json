@@ -1,0 +1,40 @@
+{
+  "checkpoints": [
+    {
+      "identity": "seed0",
+      "game": "MsPacman",
+      "training_seed": 0,
+      "path": "checkpoints/MsPacman/0/model_50000000.gz",
+      "sha256": "73c6b671ee54f9aec8eac114b78fd0baaee9fef383a4d5463f2fba3322e08474",
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/MsPacman/0.tar#DQN_modern/MsPacman/0/model_50000000.gz",
+      "step": 50000000
+    },
+    {
+      "identity": "seed1",
+      "game": "MsPacman",
+      "training_seed": 1,
+      "path": "checkpoints/MsPacman/1/model_50000000.gz",
+      "sha256": "1a766fc8433c64b14d944f04e8c223eaff422bd3d19484f1402c61074b3bb128",
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/MsPacman/1.tar#DQN_modern/MsPacman/1/model_50000000.gz",
+      "step": 50000000
+    },
+    {
+      "identity": "seed2",
+      "game": "MsPacman",
+      "training_seed": 2,
+      "path": "checkpoints/MsPacman/2/model_50000000.gz",
+      "sha256": "ab56bfcc18575514608274c26da211b7af1a602058b433733c03ad3710eec102",
+      "source": "https://storage.googleapis.com/bitdefender_ml_artifacts/reinforcement_learning/atari_agents/DQN_modern/MsPacman/2.tar#DQN_modern/MsPacman/2/model_50000000.gz",
+      "step": 50000000
+    }
+  ],
+  "identical_policy_aliases": {
+    "seed0-copy": "seed0",
+    "seed1-copy": "seed1",
+    "seed2-copy": "seed2"
+  },
+  "candidate_selection": {
+    "rule": "Final step 50000000 per independent modern-DQN run; fixed before MsPacman outcomes",
+    "status": "candidates; no skill-equivalence claim"
+  }
+}

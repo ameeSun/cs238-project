@@ -1,0 +1,53 @@
+{
+  "bootstrap_repetitions": 100000,
+  "bootstrap_seed": 20261208,
+  "conditions": {
+    "solo-seed0": {
+      "ci_high": 4118.7,
+      "ci_low": 3838.8658333333333,
+      "constant": false,
+      "episodes": 300,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 0,
+      "mean": 3980.1,
+      "mean_decisions": 1470.92,
+      "reward_per_1000_decisions": 2705.8575585347944,
+      "starts": {
+        "seed0": 300,
+        "seed1": 0
+      }
+    },
+    "solo-seed1": {
+      "ci_high": 4314.1675000000005,
+      "ci_low": 4055.366666666667,
+      "constant": false,
+      "episodes": 300,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 0,
+      "mean": 4184.733333333334,
+      "mean_decisions": 1559.4466666666667,
+      "reward_per_1000_decisions": 2683.473197758179,
+      "starts": {
+        "seed0": 0,
+        "seed1": 300
+      }
+    }
+  },
+  "episodes": 600,
+  "family_confidence": 0.95,
+  "family_size": 0,
+  "gate_passed": true,
+  "limits": "Equivalence concerns mean full-game return under this exact protocol; it does not imply equal statewise ability, identical behavior, or memorization. Bootstrap coverage is approximate.",
+  "margin": 400,
+  "primary_contrasts": [],
+  "seed_blocks": 300,
+  "solo_gap_seed0_minus_seed1": {
+    "ci_high": -13.499166666666861,
+    "ci_low": -398.10083333333336,
+    "constant": false,
+    "episodes": 300,
+    "mean": -204.63333333333333
+  },
+  "solo_gap_verdict": "equivalent_within_margin",
+  "study_stage": "assessment"
+}

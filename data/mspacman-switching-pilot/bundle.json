@@ -1,0 +1,8 @@
+{
+  "excluded": "Raw per-decision traces remain local; this reproduces numerical results, not emulator validation",
+  "files_sha256": {
+    "episodes.jsonl": "6aa6e83815c3ba48863d1ddac0f290f162dd7b278e2d5363fdbf089679380676",
+    "run.json": "202c9338211462edc347e298e3807e451b1d6ab7045b38e600e18247065f90f1",
+    "statistics.json": "a0088288c41e8f53842cde3f83a7e89006a472ff3c1b7f70a8a56410969eb522"
+  }
+}

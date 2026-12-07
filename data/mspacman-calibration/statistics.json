@@ -1,0 +1,74 @@
+{
+  "conditions": {
+    "solo-seed0": {
+      "ci_high": 4606.4,
+      "ci_low": 3670.4,
+      "constant": false,
+      "episodes": 25,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 0,
+      "mean": 4151.6,
+      "mean_decisions": 1520.04,
+      "median": 4410.0,
+      "positive": 25,
+      "reach250": 25,
+      "reward_per_1000_decisions": 2731.2439146338256,
+      "starts": {
+        "seed0": 25,
+        "seed1": 0,
+        "seed2": 0
+      },
+      "usable": true
+    },
+    "solo-seed1": {
+      "ci_high": 4815.2,
+      "ci_low": 3740.0,
+      "constant": false,
+      "episodes": 25,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 0,
+      "mean": 4289.2,
+      "mean_decisions": 1581.8,
+      "median": 4530.0,
+      "positive": 25,
+      "reach250": 25,
+      "reward_per_1000_decisions": 2711.5943861423693,
+      "starts": {
+        "seed0": 0,
+        "seed1": 25,
+        "seed2": 0
+      },
+      "usable": true
+    },
+    "solo-seed2": {
+      "ci_high": 3898.8,
+      "ci_low": 2955.6,
+      "constant": false,
+      "episodes": 25,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 0,
+      "mean": 3415.6,
+      "mean_decisions": 1312.28,
+      "median": 3070.0,
+      "positive": 25,
+      "reach250": 25,
+      "reward_per_1000_decisions": 2602.7981833145363,
+      "starts": {
+        "seed0": 0,
+        "seed1": 0,
+        "seed2": 25
+      },
+      "usable": true
+    }
+  },
+  "direct_comparisons": [],
+  "episodes": 75,
+  "interpretation": "Prospective focused pilot; direct family across selected pairs; solo contrasts and diagnostics pointwise/descriptive; no skill-equivalence claim",
+  "ready_agents": [
+    "seed0",
+    "seed1",
+    "seed2"
+  ],
+  "secondary_solo_comparisons": [],
+  "stage": "calibration"
+}

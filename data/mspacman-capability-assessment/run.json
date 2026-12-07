@@ -1,0 +1,408 @@
+{
+  "assessment_gate_hashes": null,
+  "checkpoint_hashes": {
+    "seed0": "73c6b671ee54f9aec8eac114b78fd0baaee9fef383a4d5463f2fba3322e08474",
+    "seed1": "1a766fc8433c64b14d944f04e8c223eaff422bd3d19484f1402c61074b3bb128",
+    "seed2": "ab56bfcc18575514608274c26da211b7af1a602058b433733c03ad3710eec102"
+  },
+  "completed_episodes": 600,
+  "completed_tasks": 30,
+  "completed_utc": "2026-12-07T05:37:03Z",
+  "configuration": {
+    "agents": [
+      "seed0",
+      "seed1"
+    ],
+    "bootstrap_repetitions": 100000,
+    "bootstrap_seed": 20261208,
+    "candidate_agents": [
+      "seed0",
+      "seed1",
+      "seed2"
+    ],
+    "control_attempts_per_agent": 3,
+    "control_horizon": 301,
+    "control_seed_start": 239200,
+    "episode_seed_start": 242000,
+    "episodes_per_agent": 300,
+    "epsilon": 0.001,
+    "event_window": 10,
+    "game": "MsPacman",
+    "intervals": [
+      1,
+      100
+    ],
+    "manifest": "configs/mspacman-checkpoints.json",
+    "max_bytes_per_shard": 2147483648,
+    "max_frames": 108000,
+    "max_seconds": 3600,
+    "observation_stride": 37,
+    "shard_seed_blocks": 10,
+    "stage": "calibration",
+    "study_stage": "assessment",
+    "workers": 2
+  },
+  "dependencies": {
+    "all_installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "atari-policy-switching": "0.1.0",
+      "autocommand": "2.2.2",
+      "backports.tarfile": "1.2.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "click": "8.1.8",
+      "cloudpickle": "3.1.2",
+      "contourpy": "1.1.1",
+      "cycler": "0.12.1",
+      "fonttools": "4.60.2",
+      "gym": "0.23.1",
+      "gym-notices": "0.1.0",
+      "idna": "3.20",
+      "imageio": "2.34.2",
+      "imageio-ffmpeg": "0.6.0",
+      "importlib_metadata": "8.0.0",
+      "importlib_resources": "6.5.2",
+      "inflect": "7.3.1",
+      "jaraco.collections": "5.1.0",
+      "jaraco.context": "5.3.0",
+      "jaraco.functools": "4.0.1",
+      "jaraco.text": "3.12.1",
+      "kiwisolver": "1.4.7",
+      "librt": "0.16.0",
+      "matplotlib": "3.7.5",
+      "more-itertools": "10.3.0",
+      "mypy": "1.19.1",
+      "mypy_extensions": "1.1.0",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "packaging": "24.2",
+      "pathspec": "1.1.1",
+      "pillow": "11.3.0",
+      "pip": "25.2",
+      "platformdirs": "4.2.2",
+      "psutil": "7.2.2",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "3.0.0",
+      "requests": "2.32.5",
+      "setuptools": "79.0.1",
+      "six": "1.17.0",
+      "tomli": "2.0.1",
+      "torch": "1.11.0+cpu",
+      "tqdm": "4.70.1",
+      "typeguard": "4.3.0",
+      "typing_extensions": "4.12.2",
+      "tzdata": "2026.6",
+      "urllib3": "2.6.3",
+      "wheel": "0.45.1",
+      "zipp": "3.19.2"
+    },
+    "compatible": true,
+    "expected": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0"
+    },
+    "installed": {
+      "AutoROM": "0.4.2",
+      "ale-py": "0.7.4",
+      "gym": "0.23.1",
+      "numpy": "1.22.3",
+      "opencv-python": "4.5.3.56",
+      "torch": "1.11.0+cpu"
+    },
+    "matches": {
+      "AutoROM": true,
+      "ale-py": true,
+      "gym": true,
+      "numpy": true,
+      "opencv-python": true,
+      "torch": true
+    },
+    "matches_original_versions": true,
+    "note": "Version equality alone does not verify ALE build, inference, or snapshot fidelity.",
+    "python": "3.9.25 (main, Oct 31 2025, 23:17:52) \n[GCC 12.2.0]",
+    "runtime_import_errors": {}
+  },
+  "elapsed_seconds": 980.720572412014,
+  "environment": {
+    "action_mapping": {
+      "0": 0,
+      "1": 2,
+      "2": 3,
+      "3": 4,
+      "4": 5,
+      "5": 6,
+      "6": 7,
+      "7": 8,
+      "8": 9
+    },
+    "action_repeat": 4,
+    "device": "cpu",
+    "game": "MsPacman",
+    "history_length": 4,
+    "max_frames": 108000,
+    "reward_clipping": false,
+    "rom_name": "ms_pacman.bin",
+    "rom_sha256": "dde0b43c5dee7ce1a35ac8e2f625b32a16118512d9be4064115053b972280b14",
+    "sticky_action_probability": 0.25,
+    "upstream_revision": "263f877a3a77b37481af657415e53fa694035726"
+  },
+  "equivalence_margin": 400,
+  "output_sha256": {
+    "controls/records.jsonl": "69fd750d4bd41ee2ab06d1999277265f8245a80d1669b3131a1b0531e0f9980b",
+    "controls/validation.json": "1578d25758542a0af95c2c26feb3a58592f91976b8c4c6190ce49452ff8246c8",
+    "episodes.jsonl": "c7e2d62a0f2e9b10d565edd4da35434b3f7052db9e382cf6891ef6d078d7947f",
+    "shards/blocks-0000/episodes.jsonl": "10b781f8c9bb044af142c385233302576809915e9b09bc76632145771175cca1",
+    "shards/blocks-0000/records.jsonl": "2a888a6f6c9196b9eab8f139ed4fd9032e710b4b297943e1e23ee0287737101d",
+    "shards/blocks-0000/run.json": "72049d59aa11e49cc64419e7e468acf17ba1638790ff3e5a1810f0308b743fc0",
+    "shards/blocks-0010/episodes.jsonl": "31ac56afa17cb3b76a5e5e696ab757fc371fe1a4bf4394376e275b0ca2ee1cb1",
+    "shards/blocks-0010/records.jsonl": "bf350a275254e3da51bf6e170c0b7a38c8c9ca121dab38dda98e1217b5b14849",
+    "shards/blocks-0010/run.json": "a612856483a4ada2d37e38674713ece410c0dc1d6d2fdab519f81f7509646fe6",
+    "shards/blocks-0020/episodes.jsonl": "2a8555e74f82eafee2dfdff3c0a6dcab84a3febb41e53bdeb80c4f150832cb96",
+    "shards/blocks-0020/records.jsonl": "658793f21bbc46f152820ffdf1f6c9505da024f3e5c90b04b21f43f5000298b1",
+    "shards/blocks-0020/run.json": "0a92e47a5a0bc738124ebb11e20b4caf48875a4f99d63744bfddb05555af548c",
+    "shards/blocks-0030/episodes.jsonl": "d921deaf237287e5ec9a0b8bbd910960db4dd431c984d0d0ff98ffee8c2daee8",
+    "shards/blocks-0030/records.jsonl": "70ca17098766b04cfb69c857964a8ccd91ad9558c6ec2690743c2dd38d005637",
+    "shards/blocks-0030/run.json": "4ba0579e8682671ac6de96abfc17054d4a1276d7bc6f35ffb14953686e1fd13b",
+    "shards/blocks-0040/episodes.jsonl": "201f0253853d69bed68d0e417263bb7de04289a946e016e9d5cf9f81ca663184",
+    "shards/blocks-0040/records.jsonl": "40bb7df3c30f97cc3673794c47056c8c7fe3a2e3f70ac2c078a044875c0bae33",
+    "shards/blocks-0040/run.json": "6683aa1ba5d6a67bcdb4a4e1a38b37aae051ce7226bd9076564b217680d9dbfa",
+    "shards/blocks-0050/episodes.jsonl": "6cb623ec35f2c1b83c6737afb46b420558c2997840d6f69b816f953659150e9e",
+    "shards/blocks-0050/records.jsonl": "c3526da19d1a91abb7590d84c0f9f52c9d259b7e73de1b7110ca220daf0efa3a",
+    "shards/blocks-0050/run.json": "88d71660836d4b70fa92d0f225107d758eeb5bd366545f89fba39fa1aede3f2f",
+    "shards/blocks-0060/episodes.jsonl": "ea6a9e2e16ed96b912b057b43445f0e69688cf0853e08a1bdab3c73363a5b778",
+    "shards/blocks-0060/records.jsonl": "d6226c82b2f9814ff5a281005f333aeab07c8a35421a2a0ea58feb6f1cd6b45d",
+    "shards/blocks-0060/run.json": "7c9e1ade94701c4ead2c073cae859f5bde9fedf63c1bb8115246face8824517c",
+    "shards/blocks-0070/episodes.jsonl": "091e4f9622dcac6705ce1a54a9b2c827e3d6c4d81f4721c725166d63a79b7cd3",
+    "shards/blocks-0070/records.jsonl": "2650d7fb6bf92f09a6f29eb8d0c34c685154f5871142d51d44373b78fecf9364",
+    "shards/blocks-0070/run.json": "2df5a3825ed7cfb412aa4297d4fcd1bc1b63c533f5d3ae98caba92f3e72fe8b9",
+    "shards/blocks-0080/episodes.jsonl": "edbe83139a36db42ff6dbf6a12f0eb8f5544eefc8d951a1b55cc03a371975caf",
+    "shards/blocks-0080/records.jsonl": "efe322c67bad9c22b659ea6530da48ebc3c79d325ddc04afc62f3d6276cdad4f",
+    "shards/blocks-0080/run.json": "b069e4f46e8ec5cdc44eae971d062dfee8096f926296f5b2c05aeaa094aa27ba",
+    "shards/blocks-0090/episodes.jsonl": "dcbf385596d8da2b1069dab5b83ea490f3547e57157ad9fac45836a38c9a03d8",
+    "shards/blocks-0090/records.jsonl": "0e85ebafb63c0e16461379b890464957d34d03895cdf277dbfd5059f147ce814",
+    "shards/blocks-0090/run.json": "9e064d6fc4572c9c4e50977adc77a8fb12dee06afb255b225abf2fab208eac7b",
+    "shards/blocks-0100/episodes.jsonl": "de2668eaf980f74250478099e8ef7cd382f04d8e0f73bb9eb3fae890e3c49d06",
+    "shards/blocks-0100/records.jsonl": "842877ae3465e4499e4a4862b23dfe84f66a2304647077474e66a19ee2073575",
+    "shards/blocks-0100/run.json": "a7f9a6f68bdb132c0c9c698319fa489a87d4d6da5087d462993c62d40b1e17fc",
+    "shards/blocks-0110/episodes.jsonl": "21f0ca809ab5ff828810a66dc47dcc727f79c533ba975baf04ab776ae97ae0b5",
+    "shards/blocks-0110/records.jsonl": "3889ec7c219766dc079d0bebe3f7be3468b083104709ab5172d6714a16d78cf8",
+    "shards/blocks-0110/run.json": "c38f17316bf904975783ffe9e9c87c1fd0266816fd6242239121f2e1829cb49a",
+    "shards/blocks-0120/episodes.jsonl": "2ab221389b728218adaa60eee2495f2062b5b91bef93c06c1c744e0ac48a7d3c",
+    "shards/blocks-0120/records.jsonl": "896beaab5b9fc994366b9541e3b6362c9c3d8a7a4b1ce9c341c232e4dbd5d187",
+    "shards/blocks-0120/run.json": "1bbc7b5035fc750d9867eaf0c0c03a36756fad9ddb247b85f117454577713537",
+    "shards/blocks-0130/episodes.jsonl": "9a2732a09e8a66c947fb017d08e7d9445d9bb4e5eed0e2c6f13208f675cb6062",
+    "shards/blocks-0130/records.jsonl": "e3dcaeb6cc8e11f49988a5d1310836047adaebfc5bf367df2553dde831c08ebb",
+    "shards/blocks-0130/run.json": "df86d25280fc986a8309036829f1ae5434e9c9d327529613f47b685a26aed57d",
+    "shards/blocks-0140/episodes.jsonl": "a73b5d7abdf48a6f67406c9227dea4ac81c83a87b0d5b058468544cdd84074ad",
+    "shards/blocks-0140/records.jsonl": "7c1126408aab3ad54671b1ccaa00f5ce6c7566601c305317623d699c3b9bcae2",
+    "shards/blocks-0140/run.json": "49917c0473badcc79d888b935912f37c45ac1eb7738717766952b5065ccbaff1",
+    "shards/blocks-0150/episodes.jsonl": "48434dfbf1b15c094bf6b683d187f1b3792c25c7835941e481404fd300a9ba8e",
+    "shards/blocks-0150/records.jsonl": "cae4c4b5d7c3bf31059844a1702ca009f5e38cc3cff510f1ce18fa6d26fbd64e",
+    "shards/blocks-0150/run.json": "cfa73e1f3da0c1dfde64cf46f8c54e1199c5cf01bf4e4ab2674c30f95b361dab",
+    "shards/blocks-0160/episodes.jsonl": "520494927aeb992ddb94becb1d155dacbdfcec625586f697a9e8ec0e6559b0d5",
+    "shards/blocks-0160/records.jsonl": "5cdafe65b3272580d8a107ca0f6257905feaa901da8efe87438081475514adf6",
+    "shards/blocks-0160/run.json": "66d4de684a5f18091fb4bfec6be3a46941bc60cac7cec44a9cb8eac3c46652d3",
+    "shards/blocks-0170/episodes.jsonl": "181be9bafac7baaa91f8752933020e841b72592a2c16c5c3a0dac5b9e94bdb56",
+    "shards/blocks-0170/records.jsonl": "7b6c1d684560164837005cb9b8e624f9539bfe1e196efe4db702167c78baa9d3",
+    "shards/blocks-0170/run.json": "2f15c9ef557c729f954011f9cbe8d39b85ff53167f78214eb182ca47e78caeed",
+    "shards/blocks-0180/episodes.jsonl": "fdf2bbf6dadf1c68c92cf89ff0427945b39885d2db5a0e505f03bcbcb3ada4cf",
+    "shards/blocks-0180/records.jsonl": "43b6715d9b0988821decc570f9dcdc242557bff6e88b888df44c97c52d67828c",
+    "shards/blocks-0180/run.json": "4db59633e60686a83ac6afb3960e7f9d168593caa5560e0555047bf10debd5c4",
+    "shards/blocks-0190/episodes.jsonl": "319ccc7da754876e609683d54c8326dc70b9937290a5867a017f784956d2a726",
+    "shards/blocks-0190/records.jsonl": "abe5e5df1af4ae9c1469b98b48e70871789e2590f1c88df4aaaf1ec9e3a9d899",
+    "shards/blocks-0190/run.json": "7cf9507178c7e174f01a4cc872966aebce15a3a800c5fb47e7f369b87abdb04d",
+    "shards/blocks-0200/episodes.jsonl": "90884114b4598944ff1ce0f378e20b1a67077ab1740981975d7bf5daabf2866d",
+    "shards/blocks-0200/records.jsonl": "4ef1a3e8cd82249ff205ad71f4c24bd2caa8b746b6c408f75719030dc95a594d",
+    "shards/blocks-0200/run.json": "3bbf14c08e50b013a60c98412d3a6343abc0b1005976cef9c8feb26e6708d9e1",
+    "shards/blocks-0210/episodes.jsonl": "e70578e4790418d3e36a25060c88b1f3249f18409c38151b391fb29eb60503a8",
+    "shards/blocks-0210/records.jsonl": "9d6d5fa59c9c5fb200dba04acb023e07121d0ce04df4eede193c3fed0384e8b7",
+    "shards/blocks-0210/run.json": "5c420550c896d65d7814652494d25995e4b35ba94fbc0f154d260f31501d5afe",
+    "shards/blocks-0220/episodes.jsonl": "0929c06900a4e09c0f6211dc64287b88a0177da9efef8d58a9c06cbeaadea90f",
+    "shards/blocks-0220/records.jsonl": "dbc4c14e896127af231deaa78f13fedb414606e16461511758a7e77416f9e0c3",
+    "shards/blocks-0220/run.json": "e8be20d837aa1221182c16733762313a5222360241b78ba659958279eec50acb",
+    "shards/blocks-0230/episodes.jsonl": "06da15e7fb74494e9f29a9b5d9f45a142bbc5ed064ca3a3ff662844761d92ac6",
+    "shards/blocks-0230/records.jsonl": "a11edd1422fde4622ed4356b4e1e678daec602bea764a2479f85319eb703dc9b",
+    "shards/blocks-0230/run.json": "288ce6d79a24fe9d30bd9871f387285f657dfaaead135f46c68d625a51e474ae",
+    "shards/blocks-0240/episodes.jsonl": "f2825b03bda326a4a74d797e0bd4a6efa0ceca0df0b32a173a21b6ac92b1bab5",
+    "shards/blocks-0240/records.jsonl": "baf8adad418cc8720ef413a40d66ab5fd59aed99f7a404cbd27a1abae1cf0df8",
+    "shards/blocks-0240/run.json": "51e687ac85b1945a68d74ba8b5e2eb3ac3f1edb95ac424f454a356eb2e42ecd5",
+    "shards/blocks-0250/episodes.jsonl": "8437709d960c148d67188bfe86e42de5a53e5553503e9d770db1c1ee9932f163",
+    "shards/blocks-0250/records.jsonl": "c5ff0d3849e0c2f2adc861c9b53a2d072ac3ad1b742487850bb8e89a4e388ba6",
+    "shards/blocks-0250/run.json": "90da19294c6182dee529fd4a154beee75a07af49ff44cc39f12c0bba5c7a3e23",
+    "shards/blocks-0260/episodes.jsonl": "218fb62a578be39f2a136f9b7668755d821f7fbfa16f6332094f3775fcc01e04",
+    "shards/blocks-0260/records.jsonl": "7eb90f441b6a6993e66a96098861b7600df53aa6f172953807cb0011437cc9ad",
+    "shards/blocks-0260/run.json": "5cad2a571debb83a1f3746b2d3aba233443f00d2fe8b24d8c4f306dafbfc50c6",
+    "shards/blocks-0270/episodes.jsonl": "c6f838c918f97ba3afbfd4a01b9c393b563af08a55d2e4d2e58b92a36c8cd10b",
+    "shards/blocks-0270/records.jsonl": "5b31a8bf8cc68803f0849ee25144c94c7167044288c75f6b237f9181218d161b",
+    "shards/blocks-0270/run.json": "1837b2761bbc3cfca8c30140d4ff6df9c54f0b5246ae573fa99a6045a7268b4a",
+    "shards/blocks-0280/episodes.jsonl": "7ae7e04af1034efb1b6986f1345b94edcbc6a1fa484199d446dfeaf47739a62b",
+    "shards/blocks-0280/records.jsonl": "014420e621feb00df67fd071ae693b61c9366e47886d72004f71c3c12c89f7c7",
+    "shards/blocks-0280/run.json": "52630cd2b75859f8e62284050d8c8bbd92e0fd857608ede2d21da96ad98f01a4",
+    "shards/blocks-0290/episodes.jsonl": "f4bd82b92f937817c32bd584504e9191bdf06c147ccf455e7b9fd60388ab78cb",
+    "shards/blocks-0290/records.jsonl": "006add8eff92ee51b1346002b42f3551eee76f522640ecd67d9330dac1832343",
+    "shards/blocks-0290/run.json": "2e3d0361940499fef79743e168bfb80002e937ec35a9aa24baeb7f7adddd5589"
+  },
+  "phase": "complete",
+  "plan_sha256": "793b368650147083040ba13223fe0c1f4ff71f1d5c6b562bd4c935d6abf322c0",
+  "project": {
+    "diff_sha256": "671706889224bf1d4f3e6dcf5cb806b29296e301819556fddc7f561f8cd2e5e6",
+    "dirty": true,
+    "revision": "e172ea8b5d3dfa43f658287f1c2d7c9839873f6d"
+  },
+  "started_utc": "2026-12-07T05:20:43Z",
+  "status": "complete",
+  "validation": {
+    "agents": [
+      {
+        "agent": "seed0",
+        "copies": [
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": true
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": true
+          }
+        ],
+        "decisions": 301,
+        "eligible": true,
+        "passed": true,
+        "replay": {
+          "compared_decisions": 237,
+          "environment_seed": 239200,
+          "exploration_seed": 1239200,
+          "passed": true
+        },
+        "seed": 239200,
+        "trace_sha256": "e2e7474bb2fe0a1d80f2bacb4b0845eee44ed415747c6a9eff4673e9f8773d58"
+      },
+      {
+        "agent": "seed1",
+        "copies": [
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": true
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": true
+          }
+        ],
+        "decisions": 301,
+        "eligible": true,
+        "passed": true,
+        "replay": {
+          "compared_decisions": 237,
+          "environment_seed": 239210,
+          "exploration_seed": 1239210,
+          "passed": true
+        },
+        "seed": 239210,
+        "trace_sha256": "48116109513605da3dabeaec27dcc46410d98bdd68a155e49da6eecf2ad2e840"
+      },
+      {
+        "agent": "seed2",
+        "copies": [
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 300,
+            "interval": 1,
+            "passed": true,
+            "reverse": true
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": false
+          },
+          {
+            "handoffs": 3,
+            "interval": 100,
+            "passed": true,
+            "reverse": true
+          }
+        ],
+        "decisions": 301,
+        "eligible": true,
+        "passed": true,
+        "replay": {
+          "compared_decisions": 237,
+          "environment_seed": 239220,
+          "exploration_seed": 1239220,
+          "passed": true
+        },
+        "seed": 239220,
+        "trace_sha256": "7a9e3eb3e0490cdd1f75b514f2408c2bb256c0ab74ece83021a91d3068ccb368"
+      }
+    ],
+    "environment": {
+      "action_mapping": {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 6,
+        "6": 7,
+        "7": 8,
+        "8": 9
+      },
+      "action_repeat": 4,
+      "device": "cpu",
+      "game": "MsPacman",
+      "history_length": 4,
+      "max_frames": 108000,
+      "reward_clipping": false,
+      "rom_name": "ms_pacman.bin",
+      "rom_sha256": "dde0b43c5dee7ce1a35ac8e2f625b32a16118512d9be4064115053b972280b14",
+      "sticky_action_probability": 0.25,
+      "upstream_revision": "263f877a3a77b37481af657415e53fa694035726"
+    },
+    "passed": true,
+    "records_sha256": "69fd750d4bd41ee2ab06d1999277265f8245a80d1669b3131a1b0531e0f9980b"
+  }
+}

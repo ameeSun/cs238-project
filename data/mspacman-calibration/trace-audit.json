@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "episodes": 75,
+  "decisions": 110353,
+  "shared_observations": 3015,
+  "identical_copy_comparisons": 12,
+  "snapshot_replays": 3,
+  "checks": "Artifact hashes, clocks, actual controller assignments, requested actions, shared input hashes, rewards, termination, copy digests and post-handoff windows"
+}

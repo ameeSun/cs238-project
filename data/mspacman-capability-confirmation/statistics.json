@@ -1,0 +1,147 @@
+{
+  "bootstrap_repetitions": 100000,
+  "bootstrap_seed": 20261209,
+  "conditions": {
+    "periodic-seed0-seed1-K1": {
+      "ci_high": 1971.6,
+      "ci_low": 1813.4,
+      "constant": false,
+      "episodes": 100,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 100,
+      "mean": 1892.1,
+      "mean_decisions": 1032.34,
+      "reward_per_1000_decisions": 1832.826394404944,
+      "starts": {
+        "seed0": 50,
+        "seed1": 50
+      }
+    },
+    "periodic-seed0-seed1-K100": {
+      "ci_high": 2045.0,
+      "ci_low": 1825.1975,
+      "constant": false,
+      "episodes": 100,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 100,
+      "mean": 1931.9,
+      "mean_decisions": 970.22,
+      "reward_per_1000_decisions": 1991.1978726474408,
+      "starts": {
+        "seed0": 50,
+        "seed1": 50
+      }
+    },
+    "solo-seed0": {
+      "ci_high": 4444.3,
+      "ci_low": 3955.7,
+      "constant": false,
+      "episodes": 100,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 0,
+      "mean": 4202.5,
+      "mean_decisions": 1541.08,
+      "reward_per_1000_decisions": 2726.9836737872142,
+      "starts": {
+        "seed0": 100,
+        "seed1": 0
+      }
+    },
+    "solo-seed1": {
+      "ci_high": 4501.1,
+      "ci_low": 4061.4,
+      "constant": false,
+      "episodes": 100,
+      "frame_cap_episodes": 0,
+      "handoff_episodes": 0,
+      "mean": 4281.6,
+      "mean_decisions": 1559.82,
+      "reward_per_1000_decisions": 2744.9321075508715,
+      "starts": {
+        "seed0": 0,
+        "seed1": 100
+      }
+    }
+  },
+  "episodes": 400,
+  "family_confidence": 0.95,
+  "family_size": 5,
+  "gate_passed": false,
+  "limits": "Equivalence concerns mean full-game return under this exact protocol; it does not imply equal statewise ability, identical behavior, or memorization. Bootstrap coverage is approximate.",
+  "margin": 400,
+  "primary_contrasts": [
+    {
+      "baseline": "seed0",
+      "effect": {
+        "ci_high": -1960.798999999999,
+        "ci_low": -2640.8,
+        "constant": false,
+        "episodes": 100,
+        "mean": -2310.4
+      },
+      "interval": 1,
+      "kind": "switching_minus_solo",
+      "name": "K1-minus-seed0"
+    },
+    {
+      "baseline": "seed1",
+      "effect": {
+        "ci_high": -2101.5984999999987,
+        "ci_low": -2677.5005,
+        "constant": false,
+        "episodes": 100,
+        "mean": -2389.5
+      },
+      "interval": 1,
+      "kind": "switching_minus_solo",
+      "name": "K1-minus-seed1"
+    },
+    {
+      "baseline": "seed0",
+      "effect": {
+        "ci_high": -1945.5,
+        "ci_low": -2589.8005000000003,
+        "constant": false,
+        "episodes": 100,
+        "mean": -2270.6
+      },
+      "interval": 100,
+      "kind": "switching_minus_solo",
+      "name": "K100-minus-seed0"
+    },
+    {
+      "baseline": "seed1",
+      "effect": {
+        "ci_high": -2038.9994999999994,
+        "ci_low": -2655.2,
+        "constant": false,
+        "episodes": 100,
+        "mean": -2349.7
+      },
+      "interval": 100,
+      "kind": "switching_minus_solo",
+      "name": "K100-minus-seed1"
+    },
+    {
+      "effect": {
+        "ci_high": 132.8,
+        "ci_low": -216.3,
+        "constant": false,
+        "episodes": 100,
+        "mean": -39.8
+      },
+      "kind": "frequency",
+      "name": "K1-minus-K100"
+    }
+  ],
+  "seed_blocks": 100,
+  "solo_gap_seed0_minus_seed1": {
+    "ci_high": 219.6,
+    "ci_low": -382.4,
+    "constant": false,
+    "episodes": 100,
+    "mean": -79.1
+  },
+  "solo_gap_verdict": "equivalent_within_margin",
+  "study_stage": "confirmation"
+}

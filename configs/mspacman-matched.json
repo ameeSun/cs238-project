@@ -1,0 +1,72 @@
+{
+  "reference_score": 4000,
+  "equivalence_margin": 400,
+  "assessment": {
+    "game": "MsPacman",
+    "manifest": "configs/mspacman-checkpoints.json",
+    "candidate_agents": [
+      "seed0",
+      "seed1",
+      "seed2"
+    ],
+    "agents": [
+      "seed0",
+      "seed1"
+    ],
+    "intervals": [
+      1,
+      100
+    ],
+    "epsilon": 0.001,
+    "max_frames": 108000,
+    "workers": 2,
+    "control_attempts_per_agent": 3,
+    "control_horizon": 301,
+    "observation_stride": 37,
+    "event_window": 10,
+    "shard_seed_blocks": 10,
+    "max_bytes_per_shard": 2147483648,
+    "max_seconds": 3600,
+    "bootstrap_repetitions": 100000,
+    "stage": "calibration",
+    "study_stage": "assessment",
+    "episodes_per_agent": 300,
+    "episode_seed_start": 242000,
+    "control_seed_start": 239200,
+    "bootstrap_seed": 20261208
+  },
+  "confirmation": {
+    "game": "MsPacman",
+    "manifest": "configs/mspacman-checkpoints.json",
+    "candidate_agents": [
+      "seed0",
+      "seed1",
+      "seed2"
+    ],
+    "agents": [
+      "seed0",
+      "seed1"
+    ],
+    "intervals": [
+      1,
+      100
+    ],
+    "epsilon": 0.001,
+    "max_frames": 108000,
+    "workers": 2,
+    "control_attempts_per_agent": 3,
+    "control_horizon": 301,
+    "observation_stride": 37,
+    "event_window": 10,
+    "shard_seed_blocks": 10,
+    "max_bytes_per_shard": 2147483648,
+    "max_seconds": 3600,
+    "bootstrap_repetitions": 100000,
+    "stage": "switching",
+    "study_stage": "confirmation",
+    "episodes_per_agent": 100,
+    "episode_seed_start": 243000,
+    "control_seed_start": 239300,
+    "bootstrap_seed": 20261209
+  }
+}

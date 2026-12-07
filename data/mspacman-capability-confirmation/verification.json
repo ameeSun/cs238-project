@@ -1,0 +1,65 @@
+{
+  "artifacts_sha256": {
+    "bundle.json": "1d00ed2049d1d61f64f875b102a602a3501489e592f34b89eb00936179689725",
+    "episodes.jsonl": "c2d93aa0057925a252c5fb860ad36896b682b5fd42e182a66f483533f9d15b11",
+    "run.json": "7994221a06054f198fb4990d6068fb2e7c7f39376b6b09050f43b8fd1e97b532",
+    "statistics.json": "b51eb803a52574a2eecccc8ed1e6cf7bf2cfcbd93d49592a1f07a6046ebbecf0",
+    "trace-audit.json": "4e0a29ed01fa5d1145ea21d2ed01c5004b769257ac153abb35d32311c68daee6"
+  },
+  "episodes": 400,
+  "fixed_grid_independently_checked": true,
+  "frozen_inputs_unchanged": true,
+  "limits": "Independent numerical verification does not rerun the emulator. The separate raw audit reconciles recorded transitions; capability is restricted to the declared score margin and evaluation protocol.",
+  "linux_unit_tests": 126,
+  "means_and_all_intervals_independently_reproduced": true,
+  "mypy_source_files": 43,
+  "new_unit_tests": 6,
+  "passed": true,
+  "plan_sha256": "793b368650147083040ba13223fe0c1f4ff71f1d5c6b562bd4c935d6abf322c0",
+  "previous_freezes": {
+    "configs/breakout-recovery-final-plan.json": {
+      "files_checked": 41,
+      "sha256": "533c2a4ab9ca925bea2b19588b155a5c3987e54597f64b2e1f3b96bfe3378b60",
+      "unchanged": true
+    },
+    "configs/breakout-recovery-panel-final-plan.json": {
+      "files_checked": 44,
+      "sha256": "19533dbfab0d1f548ca2392333b9ded32c74be76033e6cbd24bb9fa7427f8f7f",
+      "unchanged": true
+    },
+    "configs/mspacman-calibration-plan.json": {
+      "files_checked": 47,
+      "sha256": "057cad55cf375c5d67bb6bbcc99a5dc6bf1c9d976804ab624b1b49a1b07f0439",
+      "unchanged": true
+    },
+    "configs/mspacman-switching-pilot-plan.json": {
+      "files_checked": 49,
+      "sha256": "3008e0c39d981fcb3989f7357036fd243fb3235d4e97b66995afe1416379f98b",
+      "unchanged": true
+    },
+    "configs/seaquest-pilot-plan.json": {
+      "files_checked": 44,
+      "sha256": "68b4dabb7c6a7c67ea4d59a9af1f19a3a6cdf08b42a692fcdb8be702625797a6",
+      "unchanged": true
+    },
+    "configs/seaquest-switching-final-plan.json": {
+      "files_checked": 49,
+      "sha256": "c726ec8c3e90cad3b4fa6766cd0bdf21c6b84bd81a8329b2214ab8abe1952e06",
+      "unchanged": true
+    }
+  },
+  "raw_audit": {
+    "checks": "Artifact hashes, clocks, actual controller assignments, requested actions, shared input hashes, rewards, termination, copy digests and post-handoff windows",
+    "decisions": 510346,
+    "episodes": 400,
+    "identical_copy_comparisons": 12,
+    "passed": true,
+    "shared_observations": 13982,
+    "snapshot_replays": 3
+  },
+  "scripts_sha256": {
+    "scripts/audit-mspacman-pilot.py": "e1d80cb6d03a02b8c883dd165c1c98bb535ebcbb6de1d45d6a0288da7781f0d8",
+    "scripts/report-mspacman-matched.py": "0a8e9012c5cee138fa002a0b20ba9950524d1ec667c39656ee40e3cc83ee152a",
+    "scripts/verify-mspacman-matched.py": "facaed0c797f5d948d93a0540f9d28947b81c67e1bc36da2e5aa9488938d3c69"
+  }
+}

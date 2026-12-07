@@ -1,0 +1,23 @@
+{
+  "game": "MsPacman",
+  "rom_sha256": "dde0b43c5dee7ce1a35ac8e2f625b32a16118512d9be4064115053b972280b14",
+  "rom_name": "ms_pacman.bin",
+  "action_mapping": {
+    "0": 0,
+    "1": 2,
+    "2": 3,
+    "3": 4,
+    "4": 5,
+    "5": 6,
+    "6": 7,
+    "7": 8,
+    "8": 9
+  },
+  "sticky_action_probability": 0.25,
+  "history_length": 4,
+  "action_repeat": 4,
+  "max_frames": 108000,
+  "reward_clipping": false,
+  "upstream_revision": "263f877a3a77b37481af657415e53fa694035726",
+  "device": "cpu"
+}
